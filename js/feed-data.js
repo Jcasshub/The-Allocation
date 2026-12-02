@@ -2,16 +2,33 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T09:14:25Z",
+ "updated": "2026-12-02T09:47:16Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+   "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+   "published": "2026-12-02T09:31:56Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.6,
+   "change": -2.49,
    "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
    "source": "Cointelegraph",
@@ -238,7 +255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.6,
+   "change": -2.49,
    "headline": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
    "source": "CoinDesk",
@@ -255,7 +272,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -1.16,
+   "change": -2.41,
    "headline": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
    "source": "CoinDesk",
@@ -757,7 +774,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.6,
+   "change": -2.49,
    "headline": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
    "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
    "source": "Cointelegraph",
@@ -839,7 +856,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -1.16,
+   "change": -2.41,
    "headline": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
    "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
    "source": "CoinDesk",
