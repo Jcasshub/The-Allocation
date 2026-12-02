@@ -2,10 +2,173 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T09:47:16Z",
+ "updated": "2026-12-02T12:14:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Russia's top stock exchange logs only 50 crypto trades on day one",
+   "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+   "published": "2026-12-02T12:09:21Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run",
+   "summary": "Wells Fargo upgraded Amgen to overweight and raised its target to $550, citing stronger revenue growth and multiple product catalysts.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
+   "published": "2026-12-02T12:08:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "summary": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "published": "2026-12-02T11:45:51Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.7,
+   "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "published": "2026-12-02T11:34:16Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 1.45,
+   "headline": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+   "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+   "published": "2026-12-02T11:22:38Z",
+   "tags": [
+    "AMZN",
+    "Crypto"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.1,
+   "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
+   "published": "2026-12-02T11:05:55Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Buffett’s death mourned by business world: ‘We lost a legend’: Live updates",
+   "summary": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "published": "2026-12-02T10:38:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+   "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny",
+   "published": "2026-12-02T10:32:23Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Women feared for colleagues as company ignored workplace safety, inquest hears",
+   "summary": "A former ExpressX employee tells a coronial inquest examining the death of a taxi driver and his passenger that her concerns for staff safety were ignored by her manager.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
+   "published": "2026-12-02T10:00:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.1,
+   "headline": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95",
+   "published": "2026-12-02T09:51:47Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
    "type": "markets",
@@ -28,7 +191,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.49,
+   "change": -2.1,
    "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
    "source": "Cointelegraph",
@@ -255,7 +418,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.49,
+   "change": -2.1,
    "headline": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
    "source": "CoinDesk",
@@ -272,7 +435,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -2.41,
+   "change": -1.71,
    "headline": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
    "source": "CoinDesk",
@@ -774,7 +937,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.49,
+   "change": -2.1,
    "headline": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
    "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
    "source": "Cointelegraph",
@@ -856,7 +1019,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -2.41,
+   "change": -1.71,
    "headline": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
    "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
    "source": "CoinDesk",
