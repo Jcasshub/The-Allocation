@@ -2,16 +2,193 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T15:20:24Z",
+ "updated": "2026-12-02T17:56:01Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
+   "summary": "Holiday spending hit records, but deal-conscious shoppers are separating retail winners from laggards, analysts say.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
+   "published": "2026-12-02T17:54:59Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -2.56,
+   "headline": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+   "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "published": "2026-12-02T17:44:52Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Frozen USD1 from Binance hack returned to exchange",
+   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
+   "published": "2026-12-02T17:41:57Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+   "summary": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+   "published": "2026-12-02T17:35:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+   "summary": "Sandisk shares have fallen more than 70% from their June peak, but signs of improving momentum suggest the stock could be poised for a rebound.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
+   "published": "2026-12-02T17:34:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -2.56,
+   "headline": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+   "summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "published": "2026-12-02T17:26:38Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.82,
+   "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+   "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
+   "published": "2026-12-02T17:10:07Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+   "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "published": "2026-12-02T16:54:36Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin…",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+   "published": "2026-12-02T16:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "published": "2026-12-02T15:52:58Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+   "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+   "published": "2026-12-02T15:36:49Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 1.22,
+   "change": 0.75,
    "headline": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
    "summary": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
    "source": "CNBC",
@@ -43,7 +220,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.61,
+   "change": -1.17,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -60,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "F",
    "name": "Ford",
-   "change": -2.28,
+   "change": -4.66,
    "headline": "Ford recalls 704,000 U.S. SUVs for carbon monoxide leaks following two deaths",
    "summary": "The recall for a cracked catalyst inlet cone covers some 2021-2024 model year Bronco Sport models and 2020-2022 Escape models equipped with 1.5L engines.",
    "source": "CNBC",
@@ -109,7 +286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.97,
+   "change": -2.56,
    "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
    "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
    "source": "CNBC",
@@ -206,7 +383,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "source": "Cointelegraph",
@@ -223,7 +400,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
    "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
    "source": "CoinDesk",
@@ -256,7 +433,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
    "summary": "Your day-ahead look for Dec. 2, 2026",
    "source": "CoinDesk",
@@ -337,7 +514,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.97,
+   "change": -2.56,
    "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
    "source": "CNBC",
@@ -353,7 +530,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.54,
+   "change": -0.01,
    "headline": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
    "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
    "source": "CoinDesk",
@@ -370,7 +547,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
    "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
    "source": "Cointelegraph",
@@ -435,7 +612,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
    "source": "Cointelegraph",
@@ -469,7 +646,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
    "source": "Cointelegraph",
@@ -600,7 +777,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.54,
+   "change": -0.01,
    "headline": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
    "source": "CNBC",
@@ -664,7 +841,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 0.7,
+   "change": 0.44,
    "headline": "In this Uber, a loud buzzer is being used as a 'ride-along debt collector'",
    "summary": "Splend helps rideshare drivers who don't qualify for traditional finance to access cars. Some customers say they're trapped by its unaffordable contracts with onerous clauses, sending them into a debt spiral they're unable to escape.",
    "source": "ABC News",
@@ -696,7 +873,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.04,
+   "change": -1.82,
    "headline": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
    "source": "CoinDesk",
@@ -713,7 +890,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -1.52,
+   "change": -1.77,
    "headline": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
    "source": "CoinDesk",
@@ -746,7 +923,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.97,
+   "change": -2.56,
    "headline": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
    "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
    "source": "CNBC",
@@ -762,7 +939,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.97,
+   "change": -2.56,
    "headline": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
    "source": "CNBC",
@@ -810,7 +987,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.97,
+   "change": -2.56,
    "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
    "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
    "source": "CNBC",
@@ -890,7 +1067,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.54,
+   "change": -0.01,
    "headline": "Amazon enters open-weight AI race with first frontier model, Ergo",
    "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
    "source": "Cointelegraph",
@@ -988,7 +1165,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BRK.B",
    "name": "Berkshire Hathaway",
-   "change": -0.19,
+   "change": -0.06,
    "headline": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
    "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
    "source": "Cointelegraph",
@@ -1124,187 +1301,6 @@ window.TA_FEED = {
    "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
    "published": "2026-12-01T22:13:01Z",
    "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/do-i-think-the-droneshield-share-price-is-undervalued-following-this-news/",
-   "type": "stock",
-   "ticker": "DRO",
-   "name": "DroneShield",
-   "change": 4.35,
-   "headline": "Do I think the DroneShield share price is undervalued following this news?",
-   "summary": "The latest contract wins have given me another reason to take a closer look at the company's valuation.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/do-i-think-the-droneshield-share-price-is-undervalued-following-this-news/",
-   "published": "2026-12-01T21:37:47Z",
-   "tags": [
-    "DRO"
-   ],
-   "quote": "DRO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-   "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
-   "published": "2026-12-01T20:23:20Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "published": "2026-12-01T19:57:38Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Cypherpunk brings Zcash mining home with $8M data center deal",
-   "summary": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal",
-   "published": "2026-12-01T19:26:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.97,
-   "headline": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-   "summary": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns",
-   "published": "2026-12-01T17:19:37Z",
-   "tags": [
-    "NVDA",
-    "Crypto"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.04,
-   "headline": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-   "summary": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
-   "published": "2026-12-01T17:09:16Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Job openings rose in October to highest level in more than two years",
-   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-   "published": "2026-12-01T17:01:17Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-   "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-   "published": "2026-12-01T16:50:53Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-   "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-   "published": "2026-12-01T16:17:59Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.97,
-   "headline": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-   "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-   "published": "2026-12-01T15:38:03Z",
-   "tags": [
-    "NVDA",
-    "Crypto"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-   "type": "crypto",
-   "ticker": "XRP",
-   "name": "XRP",
-   "change": -1.52,
-   "headline": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-   "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-   "published": "2026-12-01T15:06:18Z",
-   "tags": [
-    "XRP",
     "Crypto"
    ],
    "quote": null
