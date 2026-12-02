@@ -2,10 +2,172 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T17:56:01Z",
+ "updated": "2026-12-02T19:57:07Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+   "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+   "published": "2026-12-02T19:48:01Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+   "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+   "published": "2026-12-02T19:41:58Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic gives the encryption industry a scare. What investors need to know",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "published": "2026-12-02T19:35:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
+   "summary": "Jenny Van Leeuwen Harrington names three stocks she believes can weather market uncertainty.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
+   "published": "2026-12-02T19:29:56Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+   "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "published": "2026-12-02T19:20:34Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "A pullback gives us a chance to buy more of this rallying retail stock",
+   "summary": "We thought we had missed our chance to get back in, but a little patience has paid off.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
+   "published": "2026-12-02T19:15:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "South Korean parliament passes bill delaying crypto tax until 2029",
+   "summary": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+   "published": "2026-12-02T19:13:27Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 'VIX' just did something it hasn't done in 40 years",
+   "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+   "published": "2026-12-02T19:11:13Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -2.03,
+   "headline": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+   "summary": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+   "published": "2026-12-02T18:57:56Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Households could pay hundreds more on annual power bills as data centres surge",
+   "summary": "Households could be slugged hundreds of dollars more in power bills by 2030 if an explosion of data centres across the country continues, according to new economic modelling.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+   "published": "2026-12-02T18:22:23Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
    "type": "markets",
@@ -27,7 +189,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
    "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
    "source": "CNBC",
@@ -91,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
    "summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed.",
    "source": "CNBC",
@@ -107,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "source": "Cointelegraph",
@@ -188,7 +350,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 0.75,
+   "change": 0.63,
    "headline": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
    "summary": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
    "source": "CNBC",
@@ -220,7 +382,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.17,
+   "change": -0.7,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -237,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "F",
    "name": "Ford",
-   "change": -4.66,
+   "change": -5.6,
    "headline": "Ford recalls 704,000 U.S. SUVs for carbon monoxide leaks following two deaths",
    "summary": "The recall for a cracked catalyst inlet cone covers some 2021-2024 model year Bronco Sport models and 2020-2022 Escape models equipped with 1.5L engines.",
    "source": "CNBC",
@@ -286,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
    "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
    "source": "CNBC",
@@ -383,7 +545,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "source": "Cointelegraph",
@@ -400,7 +562,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
    "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
    "source": "CoinDesk",
@@ -433,7 +595,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
    "summary": "Your day-ahead look for Dec. 2, 2026",
    "source": "CoinDesk",
@@ -514,7 +676,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
    "source": "CNBC",
@@ -530,7 +692,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.01,
+   "change": -0.43,
    "headline": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
    "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
    "source": "CoinDesk",
@@ -547,7 +709,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
    "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
    "source": "Cointelegraph",
@@ -612,7 +774,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
    "source": "Cointelegraph",
@@ -646,7 +808,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
    "source": "Cointelegraph",
@@ -777,7 +939,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.01,
+   "change": -0.43,
    "headline": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
    "source": "CNBC",
@@ -841,7 +1003,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 0.44,
+   "change": 0.55,
    "headline": "In this Uber, a loud buzzer is being used as a 'ride-along debt collector'",
    "summary": "Splend helps rideshare drivers who don't qualify for traditional finance to access cars. Some customers say they're trapped by its unaffordable contracts with onerous clauses, sending them into a debt spiral they're unable to escape.",
    "source": "ABC News",
@@ -873,7 +1035,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.82,
+   "change": -1.44,
    "headline": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
    "source": "CoinDesk",
@@ -890,7 +1052,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -1.77,
+   "change": -1.76,
    "headline": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
    "source": "CoinDesk",
@@ -923,7 +1085,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
    "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
    "source": "CNBC",
@@ -939,7 +1101,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
    "source": "CNBC",
@@ -987,7 +1149,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.56,
+   "change": -2.03,
    "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
    "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
    "source": "CNBC",
@@ -1067,7 +1229,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.01,
+   "change": -0.43,
    "headline": "Amazon enters open-weight AI race with first frontier model, Ergo",
    "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
    "source": "Cointelegraph",
@@ -1141,167 +1303,6 @@ window.TA_FEED = {
    "published": "2026-12-02T00:12:43Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/santos-shares-jump-16-to-fresh-multi-year-high-could-they-break-the-11-mark-before-the-end-of-2026/",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": 11.91,
-   "headline": "Santos shares jump 16% to fresh multi-year high: Could they break the $11-mark before the end of 2026?",
-   "summary": "Investors are rushing to buy Santos shares this morning.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/santos-shares-jump-16-to-fresh-multi-year-high-could-they-break-the-11-mark-before-the-end-of-2026/",
-   "published": "2026-12-02T00:05:04Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96",
-   "type": "stock",
-   "ticker": "BRK.B",
-   "name": "Berkshire Hathaway",
-   "change": -0.06,
-   "headline": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-   "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96",
-   "published": "2026-12-01T23:23:33Z",
-   "tags": [
-    "BRK.B",
-    "Crypto"
-   ],
-   "quote": "BRK-B"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Legendary investor Warren Buffett dies aged 96",
-   "summary": "Warren Buffett, a US philanthropist and one of the best known-investors in the world, has died aged 96.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
-   "published": "2026-12-01T23:20:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/zip-shares-could-a-nasdaq-listing-unlock-even-more-value/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": -9.05,
-   "headline": "Zip shares: Could a Nasdaq listing unlock even more value?",
-   "summary": "I think there is a good argument for separating the two businesses.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/zip-shares-could-a-nasdaq-listing-unlock-even-more-value/",
-   "published": "2026-12-01T23:14:35Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/why-i-rate-resmed-and-xero-shares-as-strong-buys-this-month/",
-   "type": "stock",
-   "ticker": "RMD",
-   "name": "ResMed",
-   "change": -1.74,
-   "headline": "Why I rate ResMed and Xero shares as strong buys this month",
-   "summary": "I think the market could be underestimating the long-term earnings potential of these two growth shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/why-i-rate-resmed-and-xero-shares-as-strong-buys-this-month/",
-   "published": "2026-12-01T22:54:59Z",
-   "tags": [
-    "RMD"
-   ],
-   "quote": "RMD.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/how-much-must-i-invest-in-anz-shares-to-earn-2000-of-dividend-income/",
-   "type": "stock",
-   "ticker": "ANZ",
-   "name": "ANZ",
-   "change": 1.34,
-   "headline": "How much must I invest in ANZ shares to earn $2,000 of dividend income?",
-   "summary": "What would it take to generate $2,000 of dividends from the bank?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/how-much-must-i-invest-in-anz-shares-to-earn-2000-of-dividend-income/",
-   "published": "2026-12-01T22:32:28Z",
-   "tags": [
-    "ANZ"
-   ],
-   "quote": "ANZ.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-   "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
-   "published": "2026-12-01T22:25:41Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-   "published": "2026-12-01T22:21:42Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/want-spacex-shares-this-asx-etf-invests-1-of-every-3/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Want SpaceX shares? This ASX ETF invests $1 of every $3",
-   "summary": "There are many ways to own SpaceX stock from Australia.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/want-spacex-shares-this-asx-etf-invests-1-of-every-3/",
-   "published": "2026-12-01T22:14:35Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance admits delay in firing executive over suspicious transfers",
-   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
-   "published": "2026-12-01T22:13:01Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
