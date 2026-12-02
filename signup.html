@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create your account | The Allocation</title>
+  <meta name="description" content="Create your The Allocation account. Start free with the market news feed, or try Plus or Private free for 14 days.">
+  <meta name="theme-color" content="#0B0D10">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-body">
+
+<header class="auth-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="The Allocation home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14 L20 5.5 L35 14 Z" fill="#C9A45C"/><rect x="8.5" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="17.75" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="27" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="5" y="33" width="30" height="3" rx="1" fill="#C9A45C"/></svg>
+      <span>The Allocation</span>
+    </a>
+    <span class="switch"><span>Already a member? </span><a class="text-link" href="login.html">Log in</a></span>
+  </div>
+</header>
+
+<main class="auth-main">
+  <div class="signup-grid">
+    <div class="auth-card">
+      <ol class="stepper" aria-label="Sign-up steps">
+        <li class="on" aria-current="step"><b>1</b>Account</li>
+        <li><b>2</b>Plan and payment</li>
+        <li><b>3</b>Import your portfolio</li>
+      </ol>
+      <div>
+        <h1>Create your account.</h1>
+        <p class="sub">Takes about a minute. Paid plans start with a 14-day free trial.</p>
+      </div>
+
+      <!-- Demo: opens the dashboard without creating an account. Connect this form to sign-up and payment services before launch. -->
+      <form class="form" action="#" method="post" data-go="dashboard.html">
+        <fieldset>
+          <legend>Choose your plan</legend>
+          <div class="plan-picks">
+            <label class="plan-pick">
+              <input type="radio" name="plan" value="free" id="plan-free">
+              <span class="card"><strong>Free</strong><span>Markets, news, one watchlist</span><em>A$0</em></span>
+            </label>
+            <label class="plan-pick">
+              <input type="radio" name="plan" value="plus" id="plan-plus">
+              <span class="card"><strong>Plus</strong><span>Your portfolio, tracked</span><em>From A$10 / month</em></span>
+            </label>
+            <label class="plan-pick">
+              <input type="radio" name="plan" value="private" id="plan-private" checked>
+              <span class="card"><strong>Private</strong><span>Everything, plus Allo</span><em>From A$24 / month</em></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="two">
+          <div class="field">
+            <label for="first">First name</label>
+            <input class="input" id="first" name="first_name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="last">Last name</label>
+            <input class="input" id="last" name="last_name" type="text" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" id="password" name="password" type="password" autocomplete="new-password" minlength="10" required aria-describedby="pw-hint">
+          <span class="hint" id="pw-hint">At least 10 characters.</span>
+        </div>
+        <label class="check"><input type="checkbox" name="terms" required> <span>I agree to the <a class="text-link" href="terms.html" target="_blank" rel="noopener">Terms</a> and <a class="text-link" href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>, and I understand The Allocation gives general information, not personal financial advice.</span></label>
+        <label class="check"><input type="checkbox" name="updates"> <span>Send me The Allocation's market updates by email.</span></label>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Continue <span class="arrow" aria-hidden="true">→</span></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </div>
+
+    <aside class="next-card" aria-labelledby="next-title">
+      <h2 id="next-title">What happens next</h2>
+      <ol class="next-steps">
+        <li><span class="n">01</span><div><strong>Confirm your plan</strong><p>Start your 14-day trial, or go straight in on Free. Cancel any time.</p></div></li>
+        <li><span class="n">02</span><div><strong>Import your portfolio</strong><p>Upload the CSV trade history from your broker or exchange, or add holdings by hand.</p></div></li>
+        <li><span class="n">03</span><div><strong>Open your dashboard</strong><p>See your allocation, today's news for what you own and your first AI insight.</p></div></li>
+      </ol>
+      <div>
+        <p class="muted" style="font-size:15px;margin-bottom:10px">Works with exports from most platforms:</p>
+        <div class="import-logos"><span>CSV</span><span>Brokers</span><span>Exchanges</span><span>Manual entry</span></div>
+      </div>
+      <p class="secure-note" style="justify-content:flex-start">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        Read-only. We never hold your money or place trades.
+      </p>
+    </aside>
+  </div>
+</main>
+
+<p class="auth-legal">The Allocation provides general information and education only, not personal financial advice. © 2026 The Allocation.</p>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

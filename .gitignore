@@ -1,0 +1,15 @@
+# Mac and editor files
+.DS_Store
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+
+# Private: the weekly newsletter template (kept off the public repository)
+*.zip
+
+# Never commit API keys. They live in GitHub > Settings > Secrets.
+.env
+*.key

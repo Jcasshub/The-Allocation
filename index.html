@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Allocation | Your whole portfolio, understood</title>
+  <meta name="description" content="The Allocation is a private dashboard for your whole portfolio: tracking, market overview, news about what you own, and Allo, your AI market guide.">
+  <meta name="theme-color" content="#0B0D10">
+  <meta property="og:title" content="The Allocation | Your whole portfolio, understood">
+  <meta property="og:description" content="One private dashboard for your portfolio, the markets that move it and the news that matters to you. With Allo, your AI market guide.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= Header (floating bar) ================= -->
+<header class="b-header">
+  <div class="b-bar">
+    <a class="brand" href="index.html" aria-label="The Allocation home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14 L20 5.5 L35 14 Z" fill="#C9A45C"/><rect x="8.5" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="17.75" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="27" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="5" y="33" width="30" height="3" rx="1" fill="#C9A45C"/></svg>
+      <span>The Allocation</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#holdings">Insights</a>
+      <a href="#allo">Allo</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn login" href="login.html">Log in</a>
+      <a class="btn btn-primary" href="signup.html">Start free</a>
+      <details class="menu">
+        <summary aria-label="Open menu"><span></span></summary>
+        <div class="menu-panel">
+          <a href="#features">Features</a>
+          <a href="#holdings">Insights</a>
+          <a href="#allo">Allo</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <hr>
+          <a href="login.html">Log in to your dashboard</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= Hero / welcome ================= -->
+<section class="b-hero" aria-labelledby="hero-title">
+  <div class="wrap b-hero-copy">
+    <a class="b-announce" href="#allo"><span class="allo-dot" aria-hidden="true">A</span>Meet Allo, your AI market guide <span class="arrow" aria-hidden="true">→</span></a>
+    <h1 class="display" id="hero-title">Everything <span class="nowrap">you own.</span><br> <em>Understood.</em></h1>
+    <p class="lead">Track your whole portfolio, follow the markets that move it, and get the news and AI insight that matter to you. All in one private dashboard.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary btn-lg" href="signup.html">Create your account <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn-lg" href="#pricing">See plans</a>
+    </div>
+    <p class="b-member">Already a member? <a class="text-link" href="login.html">Log in to your dashboard →</a></p>
+  </div>
+
+  <div class="wrap b-stage">
+    <div class="b-app" role="img" aria-label="Preview of The Allocation dashboard: portfolio value and chart, allocation, today's news for your holdings, markets and an Allo insight.">
+      <div class="b-chrome" aria-hidden="true"><i></i><i></i><i></i><span>theallocation · Dashboard</span></div>
+      <div class="b-body" aria-hidden="true">
+        <div class="b-side">
+          <span class="on"><b></b>Dashboard</span>
+          <span><b></b>Portfolio</span>
+          <span><b></b>Watchlist</span>
+          <span><b></b>Markets</span>
+          <span><b></b>News</span>
+          <span><b></b>Search</span>
+          <span class="allo"><span class="allo-dot" style="width:20px;height:20px;font-size:10px">A</span>Ask Allo</span>
+        </div>
+        <div class="b-main">
+          <div class="b-greet">
+            <div><h3>Good morning, Alex</h3><p>Here's your morning brief.</p></div>
+            <span class="pill live">Markets open</span>
+          </div>
+          <div class="b-grid">
+            <div class="b-card b-wide">
+              <h4>Portfolio value</h4>
+              <div class="value">$248,310.42</div>
+              <div class="value-change up">+$1,284.10 (+0.52%) today</div>
+              <svg class="spark" viewBox="0 0 300 90" preserveAspectRatio="none">
+                <defs><linearGradient id="bspark" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C9A45C" stop-opacity=".28"/><stop offset="1" stop-color="#C9A45C" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0,70 L18,66 L36,68 L54,60 L72,62 L90,55 L108,58 L126,48 L144,51 L162,42 L180,45 L198,37 L216,40 L234,30 L252,33 L270,24 L288,26 L300,18 L300,90 L0,90 Z" fill="url(#bspark)"/>
+                <path d="M0,70 L18,66 L36,68 L54,60 L72,62 L90,55 L108,58 L126,48 L144,51 L162,42 L180,45 L198,37 L216,40 L234,30 L252,33 L270,24 L288,26 L300,18" fill="none" stroke="#C9A45C" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+              </svg>
+              <div class="b-periods"><span>1D</span><span>1W</span><span class="on">1M</span><span>1Y</span><span>All</span></div>
+            </div>
+            <div class="b-card">
+              <h4>Allocation</h4>
+              <div class="b-donut-wrap">
+                <div class="b-donut"></div>
+                <div class="b-legend">
+                  <span><b style="background:var(--brass)"></b>Shares<em>46%</em></span>
+                  <span><b style="background:var(--sand)"></b>ETFs<em>26%</em></span>
+                  <span><b style="background:var(--steel)"></b>Crypto<em>12%</em></span>
+                  <span><b style="background:var(--slate)"></b>Metals<em>9%</em></span>
+                  <span><b style="background:var(--stone)"></b>Cash<em>7%</em></span>
+                </div>
+              </div>
+            </div>
+            <div class="b-card">
+              <h4>Today for you</h4>
+              <div class="news-item"><span class="meta"><span class="chip">You own this</span>7:42 am</span><span class="hl">Chipmakers rally as cloud spending forecasts rise</span></div>
+              <div class="news-item"><span class="meta"><span class="chip">Watchlist</span>6:15 am</span><span class="hl">Energy group lifts dividend after strong quarter</span></div>
+            </div>
+            <div class="b-card b-hide-sm">
+              <h4>Markets</h4>
+              <div class="b-mkt"><span>Global shares</span><span class="mono up">+0.6%</span></div>
+              <div class="b-mkt"><span>Tech</span><span class="mono up">+1.4%</span></div>
+              <div class="b-mkt"><span>Gold</span><span class="mono down">−0.3%</span></div>
+              <div class="b-mkt"><span>Bitcoin</span><span class="mono down">−0.8%</span></div>
+            </div>
+            <div class="b-card">
+              <h4>Allo insight</h4>
+              <div class="allo-note"><span class="allo-dot">A</span><span>Tech is now 31% of your portfolio, above the 25% limit you set.</span></div>
+              <div class="b-ask"><span>Ask Allo a question…</span><b>→</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="mock-caption">Sample portfolio. Figures are illustrative.</p>
+  </div>
+</section>
+
+<!-- ================= Three promises ================= -->
+<section class="promises-band" aria-label="Why The Allocation">
+  <div class="wrap promises">
+  <div class="promise">
+    <h3>One view of everything.</h3>
+    <p>Shares, ETFs, crypto, metals and cash, from every broker you use, in one place.</p>
+  </div>
+  <div class="promise">
+    <h3>Only what matters to you.</h3>
+    <p>Your morning brief is built around what you hold and watch, not around what's trending.</p>
+  </div>
+  <div class="promise">
+    <h3>Answers, not noise.</h3>
+    <p>Clear analysis of every holding, and Allo to explain anything in plain English.</p>
+  </div>
+  </div>
+</section>
+
+<!-- ================= How it works ================= -->
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2 class="display" id="how-title">Set up in minutes. Clearer for years.</h2>
+    </div>
+    <ol class="steps" style="list-style:none;padding:0;margin:0">
+      <li class="step">
+        <span class="num">01</span>
+        <h3>Create your account</h3>
+        <p>Pick a plan and sign up with your email. Start free, then upgrade whenever you're ready.</p>
+      </li>
+      <li class="step">
+        <span class="num">02</span>
+        <h3>Import your holdings</h3>
+        <p>Upload the trade history your broker already gives you, or add positions by hand. Read-only: we never touch your money.</p>
+      </li>
+      <li class="step">
+        <span class="num">03</span>
+        <h3>Open your dashboard</h3>
+        <p>Your portfolio, market overview, today's news for what you own and AI insight, waiting every morning.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= Features (drop-downs) ================= -->
+<section class="section" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Features</span>
+      <h2 class="display" id="features-title">All of your investing, in one place.</h2>
+      <p class="lead">Open any of these to see what's inside.</p>
+    </div>
+
+    <div class="accordion">
+      <details open>
+        <summary><span class="idx">01</span><span class="ttl">Your personal dashboard</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>Log in to a calm overview of your money every day: total value, today's move, where it's allocated, and the handful of things worth your attention this morning.</p>
+            <ul class="ticks">
+              <li>Total value, daily change and performance over any period</li>
+              <li>Allocation by asset class, sector and region</li>
+              <li>Today's important news, filtered to what you own</li>
+              <li>A daily AI insight written about your portfolio</li>
+            </ul>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-row"><span>Today</span><span class="mono up">+$1,284.10</span></div>
+            <div class="mini-row"><span>This month</span><span class="mono up">+$6,912.55</span></div>
+            <div class="mini-row"><span>Since you started</span><span class="mono up">+$31,408.20</span></div>
+            <div class="mini-row"><span>Largest holding</span><span class="mono">18.4%</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="idx">02</span><span class="ttl">Portfolio tracking</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>Bring every account together. Import your trades once and The Allocation works out your holdings, average cost, gains and losses, and how concentrated you are.</p>
+            <ul class="ticks">
+              <li>Import CSV trade history from most brokers and exchanges</li>
+              <li>Shares, ETFs, crypto, precious metals and cash</li>
+              <li>Realised and unrealised returns, including fees</li>
+              <li>Concentration alerts when one holding gets too big</li>
+            </ul>
+            <span class="tier-tag">Plus and Private plans</span>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-row"><span>Average cost</span><span class="mono">$142.18</span></div>
+            <div class="mini-row"><span>Unrealised return</span><span class="mono up">+18.6%</span></div>
+            <div class="mini-row"><span>Realised this year</span><span class="mono up">+$2,140.00</span></div>
+            <div class="mini-row"><span>Fees paid</span><span class="mono">$96.40</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="idx">03</span><span class="ttl">Stock search and stock pages</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>Search any company, ETF or coin by name or ticker. Every stock page puts the price, the business, the numbers and the latest news on one clean screen.</p>
+            <ul class="ticks">
+              <li>Fast search across global exchanges</li>
+              <li>Price charts, key figures and company profile</li>
+              <li>Growth, valuation, future potential and risks</li>
+              <li>Add to a watchlist in one tap</li>
+            </ul>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="search-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              Search a company, ETF or coin
+            </div>
+            <div class="mini-row"><span>Northwind Semiconductor</span><span class="mono muted">NWND</span></div>
+            <div class="mini-row"><span>Harbour Global Shares ETF</span><span class="mono muted">HGSE</span></div>
+            <div class="mini-row"><span>Meridian Energy Group</span><span class="mono muted">MRDN</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="idx">04</span><span class="ttl">Watchlists</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>Keep an eye on the companies you're curious about before you commit. Watchlist names feed straight into your news and your morning brief.</p>
+            <ul class="ticks">
+              <li>Several watchlists, named your way</li>
+              <li>Price alerts when a stock crosses your level</li>
+              <li>News and AI notes for watched names, too</li>
+            </ul>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-row"><span>Northwind Semiconductor</span><span class="mono up">+2.4%</span></div>
+            <div class="mini-row"><span>Meridian Energy Group</span><span class="mono down">−1.1%</span></div>
+            <div class="mini-row"><span>Atlas Robotics</span><span class="mono up">+0.7%</span></div>
+            <div class="mini-row"><span>Alert</span><span>Atlas crossed $40.00</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="idx">05</span><span class="ttl">Markets and news feed</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>A market overview at a glance, and a news feed ranked by what affects your portfolio. Each story comes with a one-line "why it matters to you".</p>
+            <ul class="ticks">
+              <li>Major indices, rates, currencies, commodities and crypto</li>
+              <li>Today's important news, personalised to your holdings</li>
+              <li>Short summaries, with the source a tap away</li>
+            </ul>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="news-item"><span class="meta"><span class="chip">You own this</span>7:42 am</span><span class="hl">Chipmakers rally as cloud spending forecasts rise</span></div>
+            <div class="news-item"><span class="meta"><span class="chip">Watchlist</span>6:15 am</span><span class="hl">Energy group lifts dividend after strong quarter</span></div>
+            <div class="news-item"><span class="meta"><span class="chip">Markets</span>Yesterday</span><span class="hl">Central bank holds rates and signals patience</span></div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="idx">06</span><span class="ttl">AI insight, every day</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body split">
+          <div style="display:grid;gap:18px">
+            <p>Every morning, a short note written about your portfolio: what moved, why, and what's coming up this week for the things you own.</p>
+            <ul class="ticks">
+              <li>Daily summary of your portfolio's moves</li>
+              <li>Upcoming earnings and events for your holdings</li>
+              <li>Plain-English explanations, never hype</li>
+            </ul>
+            <span class="tier-tag">Plus and Private plans</span>
+          </div>
+          <div class="allo-note" aria-hidden="true" style="margin:0">
+            <span class="allo-dot">A</span>
+            <span>Your portfolio rose 0.5% yesterday, led by your tech ETF. Northwind reports earnings on Thursday, and it's your second-largest holding.</span>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Every holding, six ways ================= -->
+<section class="section" id="holdings" aria-labelledby="holdings-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insights</span>
+      <h2 class="display" id="holdings-title">Every holding, seen six ways.</h2>
+      <p class="lead">For everything you own or watch, choose a view: News, Growth, Valuation, Future potential, Risks, or Ask Allo. Try it below.</p>
+    </div>
+
+    <input class="sr-only" type="radio" name="lens" id="lens-news" checked>
+    <input class="sr-only" type="radio" name="lens" id="lens-growth">
+    <input class="sr-only" type="radio" name="lens" id="lens-value">
+    <input class="sr-only" type="radio" name="lens" id="lens-future">
+    <input class="sr-only" type="radio" name="lens" id="lens-risk">
+    <input class="sr-only" type="radio" name="lens" id="lens-allo">
+
+    <div class="lens-wrap">
+      <div class="lens-stock">
+        <span class="tkr">NWND · Example company</span>
+        <h3>Northwind Semiconductor</h3>
+        <span class="muted">Chip designer · Technology</span>
+        <span class="px">$184.62 <span class="up" style="font-size:18px">+2.4%</span></span>
+        <div class="stat-grid">
+          <div class="stat"><span>You own</span><b>120 sh</b></div>
+          <div class="stat"><span>Your return</span><b class="up">+29.8%</b></div>
+        </div>
+        <p class="note">Northwind is a made-up company. All figures in this example are illustrative.</p>
+      </div>
+
+      <div>
+        <div class="tabs" role="presentation">
+          <label for="lens-news">News</label>
+          <label for="lens-growth">Growth</label>
+          <label for="lens-value">Valuation</label>
+          <label for="lens-future">Future potential</label>
+          <label for="lens-risk">Risks</label>
+          <label for="lens-allo" class="allo-tab">Ask Allo</label>
+        </div>
+
+        <div class="panel p-news">
+          <h4>What's happening</h4>
+          <p>The stories that matter for this company today, each with a short note on why.</p>
+          <div class="mini">
+            <div class="news-item"><span class="meta">Today · 7:42 am</span><span class="hl">Northwind wins a multi-year supply deal with a major cloud provider</span><span class="muted" style="font-size:15px">Why it matters: locks in demand for its newest chips through 2028.</span></div>
+            <div class="news-item"><span class="meta">Yesterday</span><span class="hl">Sector rallies as data-centre spending forecasts are raised</span><span class="muted" style="font-size:15px">Why it matters: lifts the whole industry, not just Northwind.</span></div>
+            <div class="news-item"><span class="meta">Thursday</span><span class="hl">Quarterly results due after the market closes</span><span class="muted" style="font-size:15px">Why it matters: results often move the price sharply.</span></div>
+          </div>
+        </div>
+
+        <div class="panel p-growth">
+          <h4>How fast it's growing</h4>
+          <p>Revenue by year, with the growth that matters most at a glance.</p>
+          <div class="mini">
+            <div class="bars" aria-label="Revenue by year: 2022 4.1 billion, 2023 5.0, 2024 6.6, 2025 8.3, 2026 10.4" role="img">
+              <div><i style="height:39%"></i><span>2022</span></div>
+              <div><i style="height:48%"></i><span>2023</span></div>
+              <div><i style="height:63%"></i><span>2024</span></div>
+              <div><i style="height:80%"></i><span>2025</span></div>
+              <div><i style="height:100%"></i><span>2026</span></div>
+            </div>
+            <div class="stat-grid" style="margin-top:6px">
+              <div class="stat"><span>Revenue, 3-yr avg</span><b class="up">+27%</b></div>
+              <div class="stat"><span>Earnings, 3-yr avg</span><b class="up">+34%</b></div>
+              <div class="stat"><span>Profit margin</span><b>31%</b></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel p-value">
+          <h4>What you're paying for it</h4>
+          <p>How the price compares with the company's earnings, its own history and its peers.</p>
+          <div class="mini">
+            <div class="stat-grid" style="margin-top:0">
+              <div class="stat"><span>Price / earnings</span><b>28.4×</b></div>
+              <div class="stat"><span>Sector average</span><b>24.1×</b></div>
+              <div class="stat"><span>5-yr average</span><b>31.0×</b></div>
+            </div>
+            <div class="range">
+              <div class="range-track"><span class="range-dot" style="left:58%"></span></div>
+              <div class="range-labels"><span>Cheaper than usual</span><span>Typical</span><span>Richer than usual</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel p-future">
+          <h4>What could come next</h4>
+          <p>The catalysts and long-term drivers that could shape the next few years.</p>
+          <div class="mini">
+            <div class="mini-row"><span>New chip line launches</span><span class="muted">Next year</span></div>
+            <div class="mini-row"><span>Cloud supply deal ramps up</span><span class="muted">2026 to 2028</span></div>
+            <div class="mini-row"><span>Expansion into automotive chips</span><span class="muted">Longer term</span></div>
+            <div class="mini-row"><span>Analyst 12-month range</span><span class="mono">$150 to $240</span></div>
+          </div>
+        </div>
+
+        <div class="panel p-risk">
+          <h4>What could go wrong</h4>
+          <p>The main risks, ranked, so nothing catches you by surprise.</p>
+          <ul class="risk-list">
+            <li><span>Relies on a few very large customers</span><span class="lvl h">Higher</span></li>
+            <li><span>Chip supply depends on one manufacturing region</span><span class="lvl h">Higher</span></li>
+            <li><span>Valuation leaves little room for a miss</span><span class="lvl m">Medium</span></li>
+            <li><span>Debt levels</span><span class="lvl l">Lower</span></li>
+          </ul>
+        </div>
+
+        <div class="panel p-allo">
+          <h4>Ask Allo about Northwind</h4>
+          <p>Ask anything about this holding, and Allo answers using your position and the latest data.</p>
+          <div class="chat">
+            <div class="bubble q">Is Northwind getting too big a part of my portfolio?</div>
+            <div class="bubble a">
+              <span class="who"><span class="allo-dot">A</span>Allo</span>
+              It's now 9% of your portfolio, up from 6% when you bought. Together with your tech ETF, about 31% of your money depends on the chip and cloud cycle. Things worth weighing:
+              <ul>
+                <li>How you'd feel if tech fell 30% in a year</li>
+                <li>The 25% tech limit you set yourself</li>
+                <li>Thursday's results, which could move it either way</li>
+              </ul>
+            </div>
+          </div>
+          <span class="tier-tag" style="margin-top:14px">Included in the Private plan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Allo ================= -->
+<section class="section allo-section" id="allo" aria-labelledby="allo-title">
+  <div class="wrap">
+    <div class="allo-card">
+      <div class="allo-copy">
+        <span class="allo-badge"><span class="allo-dot">A</span>Meet Allo · Private plan</span>
+        <h2 class="display" id="allo-title">Ask <em>Allo.</em> Anything about the market.</h2>
+        <p class="lead">Allo is your AI market guide. It knows your portfolio, reads the day's news and explains it all in plain English, at your level, any time of day.</p>
+        <ul class="ticks">
+          <li>Answers about the market, a stock or your own holdings</li>
+          <li>Explains risks and trade-offs so you can decide for yourself</li>
+          <li>Built into every holding, stock page and news story</li>
+          <li>Quick answers, or a deeper think when you need one</li>
+        </ul>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="signup.html?plan=private">Get Allo with Private <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="chat-window" role="img" aria-label="Example conversation with Allo about why the user's portfolio fell today.">
+        <div class="chat" aria-hidden="true">
+          <div class="bubble q">Why is my portfolio down today?</div>
+          <div class="bubble a">
+            <span class="who"><span class="allo-dot">A</span>Allo</span>
+            You're down 0.8%, and most of it comes from two places:
+            <ul>
+              <li>Bitcoin fell 3% overnight after an exchange outage</li>
+              <li>Your energy shares slipped as oil prices dropped</li>
+            </ul>
+            Your ETFs are flat. Want me to show how today compares with your usual daily swings?
+          </div>
+          <div class="bubble q">Yes, and explain it simply.</div>
+        </div>
+        <div class="prompt-chips" aria-hidden="true">
+          <span>What's driving gold this week?</span>
+          <span>Explain my allocation</span>
+          <span>What is a P/E ratio?</span>
+        </div>
+        <div class="chat-input" aria-hidden="true">
+          <span>Ask Allo a question…</span>
+          <b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Pricing ================= -->
+<section class="section" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Pricing</span>
+      <h2 class="display" id="pricing-title">Choose your plan.</h2>
+      <p class="lead">Start free. Upgrade when you want your whole portfolio tracked, or Allo on call.</p>
+    </div>
+
+    <input class="sr-only" type="radio" name="cur" id="cur-aud" checked>
+    <input class="sr-only" type="radio" name="cur" id="cur-usd">
+    <input class="sr-only" type="radio" name="per" id="per-m">
+    <input class="sr-only" type="radio" name="per" id="per-y" checked>
+
+    <div class="toggles">
+      <div class="seg" role="presentation">
+        <label for="per-m">Monthly</label>
+        <label for="per-y">Annual <small>Save up to 17%</small></label>
+      </div>
+      <div class="seg" role="presentation">
+        <label for="cur-aud">AUD</label>
+        <label for="cur-usd">USD</label>
+      </div>
+    </div>
+
+    <div class="plans">
+      <!-- Free -->
+      <article class="plan">
+        <div>
+          <h3>Free</h3>
+          <p class="pitch">Get to know the market.</p>
+        </div>
+        <div class="price-line">
+          <span class="amt"><span class="v aud m">A$0</span><span class="v aud y">A$0</span><span class="v usd m">US$0</span><span class="v usd y">US$0</span></span>
+          <span class="per">forever</span>
+        </div>
+        <p class="billed">No card needed</p>
+        <ul class="ticks">
+          <li>Market overview and daily news feed</li>
+          <li>Stock search and stock pages</li>
+          <li>One watchlist, up to 15 names</li>
+          <li>News for the names you watch</li>
+        </ul>
+        <a class="btn btn-block btn-lg" href="signup.html?plan=free">Start free</a>
+      </article>
+
+      <!-- Plus -->
+      <article class="plan">
+        <div>
+          <h3>Plus</h3>
+          <p class="pitch">Your whole portfolio, tracked.</p>
+        </div>
+        <div class="price-line">
+          <span class="amt"><span class="v aud m">A$12</span><span class="v aud y">A$10</span><span class="v usd m">US$8</span><span class="v usd y">US$7</span></span>
+          <span class="per">/ month</span>
+        </div>
+        <p class="billed">
+          <span class="per-m-only">Billed monthly. Cancel any time.</span>
+          <span class="per-y-only"><span class="v aud y">A$120</span><span class="v usd y">US$84</span> billed yearly</span>
+        </p>
+        <ul class="ticks">
+          <li><strong>Everything in Free, plus:</strong></li>
+          <li>Portfolio import and tracking</li>
+          <li>Today's news, personalised to what you own</li>
+          <li>Growth, valuation, future potential and risks for every holding</li>
+          <li>Unlimited watchlists and price alerts</li>
+          <li>Daily AI insight on your portfolio</li>
+        </ul>
+        <a class="btn btn-block btn-lg" href="signup.html?plan=plus">Choose Plus</a>
+      </article>
+
+      <!-- Private -->
+      <article class="plan featured">
+        <span class="badge">Includes Allo</span>
+        <div>
+          <h3>Private</h3>
+          <p class="pitch">Your own market analyst, on call.</p>
+        </div>
+        <div class="price-line">
+          <span class="amt"><span class="v aud m">A$29</span><span class="v aud y">A$24</span><span class="v usd m">US$19</span><span class="v usd y">US$16</span></span>
+          <span class="per">/ month</span>
+        </div>
+        <p class="billed">
+          <span class="per-m-only">Billed monthly. Cancel any time.</span>
+          <span class="per-y-only"><span class="v aud y">A$288</span><span class="v usd y">US$192</span> billed yearly</span>
+        </p>
+        <ul class="ticks">
+          <li><strong>Everything in Plus, plus:</strong></li>
+          <li class="star"><strong>Ask Allo, unlimited</strong></li>
+          <li>Allo on every holding, stock page and story</li>
+          <li>Portfolio health check and concentration alerts</li>
+          <li>The Allocation Weekly, our private market report</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn btn-primary btn-block btn-lg" href="signup.html?plan=private">Choose Private</a>
+      </article>
+    </div>
+
+    <p class="pricing-foot">Paid plans start with a 14-day free trial. Change plans or cancel any time.</p>
+
+    <div class="compare accordion">
+      <details>
+        <summary><span class="idx" aria-hidden="true"></span><span class="ttl" style="font-size:clamp(24px,3vw,32px)">Compare every feature</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body" style="padding-left:4px">
+          <div class="compare-table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Plus</th><th scope="col">Private</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Market overview and news feed</th><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Stock search and stock pages</th><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Watchlists</th><td>1, up to 15 names</td><td>Unlimited</td><td>Unlimited</td></tr>
+                <tr><th scope="row">Price alerts</th><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Portfolio import and tracking</th><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Personalised news for your holdings</th><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Growth, valuation, potential and risk views</th><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Daily AI insight</th><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Ask Allo</th><td class="no">—</td><td class="no">—</td><td class="yes">Unlimited</td></tr>
+                <tr><th scope="row">Portfolio health check</th><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">The Allocation Weekly report</th><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+                <tr><th scope="row">Priority support</th><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Questions</span>
+      <h2 class="display" id="faq-title">Good questions, answered.</h2>
+    </div>
+    <div class="accordion">
+      <details>
+        <summary><span class="idx">01</span><span class="ttl">How do I get my portfolio in?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>Most brokers and exchanges let you download your trade history as a CSV file. Upload it and The Allocation works out your holdings, costs and returns. You can also add or edit positions by hand at any time.</p></div>
+      </details>
+      <details>
+        <summary><span class="idx">02</span><span class="ttl">Can you trade or move my money?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>No. The Allocation is read-only. We never hold your money, never connect to your broker with trading access and never place trades. You stay in full control of your accounts.</p></div>
+      </details>
+      <details>
+        <summary><span class="idx">03</span><span class="ttl">What is Allo, and is it financial advice?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>Allo is an AI guide that explains markets, companies and your own portfolio in plain English. It gives general information and education, not personal financial advice, and it won't tell you what to buy or sell. Like any AI it can make mistakes, so check anything important. For a personal recommendation, speak to a licensed financial adviser.</p></div>
+      </details>
+      <details>
+        <summary><span class="idx">04</span><span class="ttl">Which markets and assets are covered?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>Shares and ETFs on major global exchanges, including the US and Australia, plus major cryptocurrencies, precious metals and cash. You can see your portfolio in AUD or USD.</p></div>
+      </details>
+      <details>
+        <summary><span class="idx">05</span><span class="ttl">Can I change plans or cancel?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>Yes, any time from your account settings. Paid plans start with a 14-day free trial, and if you cancel you keep access until the end of the period you've paid for.</p></div>
+      </details>
+      <details>
+        <summary><span class="idx">06</span><span class="ttl">Is my data private?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body"><p>Your portfolio is yours. We use it only to power your dashboard and insights, we don't sell it, and you can export or delete it whenever you like.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Closing CTA ================= -->
+<section class="section closing" aria-labelledby="closing-title">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14 L20 5.5 L35 14 Z" fill="#C9A45C"/><rect x="8.5" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="17.75" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="27" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="5" y="33" width="30" height="3" rx="1" fill="#C9A45C"/></svg>
+    <h2 class="display" id="closing-title">Allocate to <em>elevate.</em></h2>
+    <p class="lead">Create your account, import your portfolio and see your money clearly from tomorrow morning.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary btn-lg" href="signup.html">Create your account <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn-lg" href="login.html">Log in</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="The Allocation home">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14 L20 5.5 L35 14 Z" fill="#C9A45C"/><rect x="8.5" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="17.75" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="27" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="5" y="33" width="30" height="3" rx="1" fill="#C9A45C"/></svg>
+          <span style="color:var(--ivory)">The Allocation</span>
+        </a>
+        <p>Your whole portfolio, the markets and the news that matters to you, in one private dashboard.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#holdings">Insights</a></li>
+          <li><a href="#allo">Allo</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="signup.html">Create account</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>The Allocation provides general information and education only. It is not personal financial advice and does not take into account your objectives, financial situation or needs. Consider whether any information is appropriate for you and seek advice from a licensed financial adviser before making investment decisions. Investments can go down as well as up, and past performance is not a reliable indicator of future performance.</p>
+      <p>Allo is an AI tool and can make mistakes. Companies, tickers and figures shown on this page are examples for illustration only.</p>
+      <p>© 2026 The Allocation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

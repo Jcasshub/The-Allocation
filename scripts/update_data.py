@@ -1,0 +1,482 @@
+#!/usr/bin/env python3
+"""The Allocation — hourly data updater. Free sources only: no sign-ups, no keys.
+
+Runs on GitHub Actions every hour (see .github/workflows/update-and-deploy.yml).
+It reads the latest headlines and prices and rewrites two files the website reads:
+
+  js/feed-data.js    window.TA_FEED     news feed posts
+  js/market-data.js  window.TA_MARKETS  market overview prices
+
+Sources
+  News    Public RSS headlines from CNBC, ABC News (Business), Motley Fool Australia,
+          CoinDesk and Cointelegraph. The feed shows each publisher's headline and short
+          teaser and links out to the full story on their site.
+  Prices  Yahoo Finance public chart data (indices, shares, ETFs, metals, AUD/USD)
+          CoinGecko public API (crypto)
+
+These free sources suit a personal, non-commercial project. Before charging
+customers, move to news and price data licensed for commercial use.
+
+Uses only the Python standard library, so there is nothing to install.
+If a source fails, the script skips it and keeps the existing data; the site
+keeps showing what it had.
+"""
+import datetime as dt
+import email.utils
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = os.environ.get("TA_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FEED_JS = os.path.join(ROOT, "js", "feed-data.js")
+MARKETS_JS = os.path.join(ROOT, "js", "market-data.js")
+
+USER_AGENT = "Mozilla/5.0 (compatible; news-reader/2.0)"
+MAX_POSTS = 80           # posts kept in the feed
+MAX_AGE_HOURS = 72       # older posts drop off
+PER_SOURCE = 12          # newest items taken from each feed per run
+MAX_PRICE_LOOKUPS = 40   # Yahoo lookups per run (one per symbol), kept polite
+
+# ---------------------------------------------------------------- sources
+
+# "kind" is what a story counts as when nothing more specific is found in it.
+FEEDS = [
+    {"source": "CNBC", "kind": "markets", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"},
+    {"source": "CNBC", "kind": "markets", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"},
+    {"source": "ABC News", "kind": "markets", "url": "https://www.abc.net.au/news/feed/51892/rss.xml"},
+    {"source": "Motley Fool Australia", "kind": "markets", "url": "https://www.fool.com.au/feed/"},
+    {"source": "CoinDesk", "kind": "crypto", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+    {"source": "Cointelegraph", "kind": "crypto", "url": "https://cointelegraph.com/rss"},
+]
+CREDITS_NEWS = "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph"
+CREDITS_MARKETS = "Prices from Yahoo Finance and CoinGecko"
+
+# Market overview strip. "prefix" goes before the price; indices are points, so none.
+MARKETS = [
+    {"label": "S&P 500", "symbol": "^GSPC", "prefix": "", "note": "index"},
+    {"label": "Nasdaq", "symbol": "^IXIC", "prefix": "", "note": "index"},
+    {"label": "Dow Jones", "symbol": "^DJI", "prefix": "", "note": "index"},
+    {"label": "ASX 200", "symbol": "^AXJO", "prefix": "", "note": "index"},
+    {"label": "Gold", "symbol": "GC=F", "prefix": "$", "note": "US$ / oz"},
+    {"label": "Silver", "symbol": "SI=F", "prefix": "$", "note": "US$ / oz"},
+    {"label": "AUD/USD", "symbol": "AUDUSD=X", "prefix": "", "note": "US$ per A$", "dp": 4},
+    {"label": "Bitcoin", "coin": "bitcoin", "prefix": "$", "note": "USD"},
+    {"label": "Ether", "coin": "ethereum", "prefix": "$", "note": "USD"},
+]
+
+# ---------------------------------------------------------------- what a story is about
+
+# Company names that mark a story as being about one share.
+# (pattern, ticker shown, company name, Yahoo symbol). Matched in the headline, case-sensitive.
+COMPANIES = [
+    # United States
+    (r"Apple", "AAPL", "Apple", "AAPL"), (r"Microsoft", "MSFT", "Microsoft", "MSFT"),
+    (r"Nvidia|NVIDIA", "NVDA", "Nvidia", "NVDA"), (r"Amazon", "AMZN", "Amazon", "AMZN"),
+    (r"Alphabet|Google", "GOOGL", "Alphabet", "GOOGL"), (r"Meta", "META", "Meta Platforms", "META"),
+    (r"Tesla", "TSLA", "Tesla", "TSLA"), (r"Berkshire", "BRK.B", "Berkshire Hathaway", "BRK-B"),
+    (r"JPMorgan|JP Morgan", "JPM", "JPMorgan Chase", "JPM"), (r"Netflix", "NFLX", "Netflix", "NFLX"),
+    (r"Broadcom", "AVGO", "Broadcom", "AVGO"), (r"AMD", "AMD", "AMD", "AMD"), (r"Intel", "INTC", "Intel", "INTC"),
+    (r"Oracle(?! of)", "ORCL", "Oracle", "ORCL"), (r"Salesforce", "CRM", "Salesforce", "CRM"),
+    (r"Walmart", "WMT", "Walmart", "WMT"), (r"Costco", "COST", "Costco", "COST"), (r"Disney", "DIS", "Disney", "DIS"),
+    (r"Boeing", "BA", "Boeing", "BA"), (r"Nike", "NKE", "Nike", "NKE"), (r"Coca-Cola", "KO", "Coca-Cola", "KO"),
+    (r"PepsiCo|Pepsi", "PEP", "PepsiCo", "PEP"), (r"McDonald's|McDonald’s", "MCD", "McDonald's", "MCD"),
+    (r"Mastercard", "MA", "Mastercard", "MA"), (r"Goldman Sachs|Goldman", "GS", "Goldman Sachs", "GS"),
+    (r"Morgan Stanley", "MS", "Morgan Stanley", "MS"), (r"Bank of America", "BAC", "Bank of America", "BAC"),
+    (r"Exxon|ExxonMobil", "XOM", "ExxonMobil", "XOM"), (r"Chevron", "CVX", "Chevron", "CVX"),
+    (r"Pfizer", "PFE", "Pfizer", "PFE"), (r"Eli Lilly|Lilly", "LLY", "Eli Lilly", "LLY"),
+    (r"Novo Nordisk", "NVO", "Novo Nordisk", "NVO"), (r"UnitedHealth", "UNH", "UnitedHealth", "UNH"),
+    (r"Palantir", "PLTR", "Palantir", "PLTR"), (r"Uber", "UBER", "Uber", "UBER"), (r"Starbucks", "SBUX", "Starbucks", "SBUX"),
+    (r"General Motors|GM", "GM", "General Motors", "GM"), (r"Ford", "F", "Ford", "F"), (r"Micron", "MU", "Micron", "MU"),
+    (r"Qualcomm", "QCOM", "Qualcomm", "QCOM"), (r"Adobe", "ADBE", "Adobe", "ADBE"), (r"IBM", "IBM", "IBM", "IBM"),
+    (r"Coinbase", "COIN", "Coinbase", "COIN"), (r"MicroStrategy", "MSTR", "Strategy", "MSTR"),
+    (r"TSMC|Taiwan Semiconductor", "TSM", "TSMC", "TSM"), (r"Alibaba", "BABA", "Alibaba", "BABA"),
+    (r"Shopify", "SHOP", "Shopify", "SHOP"), (r"Spotify", "SPOT", "Spotify", "SPOT"), (r"Airbnb", "ABNB", "Airbnb", "ABNB"),
+    (r"PayPal", "PYPL", "PayPal", "PYPL"), (r"CrowdStrike", "CRWD", "CrowdStrike", "CRWD"), (r"Dell", "DELL", "Dell", "DELL"),
+    # Australia (ASX)
+    (r"BHP", "BHP", "BHP Group", "BHP.AX"), (r"Commonwealth Bank|CommBank|CBA", "CBA", "Commonwealth Bank", "CBA.AX"),
+    (r"CSL", "CSL", "CSL", "CSL.AX"), (r"Westpac", "WBC", "Westpac", "WBC.AX"), (r"NAB", "NAB", "National Australia Bank", "NAB.AX"),
+    (r"ANZ", "ANZ", "ANZ", "ANZ.AX"), (r"Macquarie", "MQG", "Macquarie Group", "MQG.AX"),
+    (r"Wesfarmers", "WES", "Wesfarmers", "WES.AX"), (r"Woolworths", "WOW", "Woolworths", "WOW.AX"),
+    (r"Coles", "COL", "Coles", "COL.AX"), (r"Fortescue", "FMG", "Fortescue", "FMG.AX"),
+    (r"Rio Tinto", "RIO", "Rio Tinto", "RIO.AX"), (r"Telstra", "TLS", "Telstra", "TLS.AX"),
+    (r"Woodside", "WDS", "Woodside Energy", "WDS.AX"), (r"Santos", "STO", "Santos", "STO.AX"),
+    (r"Qantas", "QAN", "Qantas", "QAN.AX"), (r"WiseTech", "WTC", "WiseTech Global", "WTC.AX"),
+    (r"Xero", "XRO", "Xero", "XRO.AX"), (r"Pilbara Minerals", "PLS", "Pilbara Minerals", "PLS.AX"),
+    (r"Northern Star", "NST", "Northern Star", "NST.AX"), (r"Transurban", "TCL", "Transurban", "TCL.AX"),
+    (r"Goodman Group", "GMG", "Goodman Group", "GMG.AX"), (r"Origin Energy", "ORG", "Origin Energy", "ORG.AX"),
+    (r"Lynas", "LYC", "Lynas Rare Earths", "LYC.AX"), (r"Mineral Resources", "MIN", "Mineral Resources", "MIN.AX"),
+    (r"JB Hi-Fi", "JBH", "JB Hi-Fi", "JBH.AX"), (r"Treasury Wine", "TWE", "Treasury Wine Estates", "TWE.AX"),
+    (r"Aristocrat", "ALL", "Aristocrat Leisure", "ALL.AX"), (r"Computershare", "CPU", "Computershare", "CPU.AX"),
+    (r"Medibank", "MPL", "Medibank", "MPL.AX"), (r"Suncorp", "SUN", "Suncorp", "SUN.AX"), (r"QBE", "QBE", "QBE Insurance", "QBE.AX"),
+    (r"ResMed", "RMD", "ResMed", "RMD.AX"), (r"Lendlease", "LLC", "Lendlease", "LLC.AX"), (r"Zip", "ZIP", "Zip Co", "ZIP.AX"),
+    (r"DroneShield", "DRO", "DroneShield", "DRO.AX"), (r"Pro Medicus", "PME", "Pro Medicus", "PME.AX"),
+    (r"Brambles", "BXB", "Brambles", "BXB.AX"), (r"Cochlear", "COH", "Cochlear", "COH.AX"), (r"Ramsay", "RHC", "Ramsay Health Care", "RHC.AX"),
+    (r"Sonic Healthcare", "SHL", "Sonic Healthcare", "SHL.AX"), (r"Mirvac", "MGR", "Mirvac", "MGR.AX"), (r"Stockland", "SGP", "Stockland", "SGP.AX"),
+    (r"Scentre", "SCG", "Scentre Group", "SCG.AX"), (r"Evolution Mining", "EVN", "Evolution Mining", "EVN.AX"),
+    (r"South32", "S32", "South32", "S32.AX"), (r"IGO", "IGO", "IGO", "IGO.AX"), (r"Liontown", "LTR", "Liontown Resources", "LTR.AX"),
+    (r"Paladin", "PDN", "Paladin Energy", "PDN.AX"), (r"Bendigo", "BEN", "Bendigo and Adelaide Bank", "BEN.AX"),
+    (r"Bank of Queensland", "BOQ", "Bank of Queensland", "BOQ.AX"), (r"Seek", "SEK", "Seek", "SEK.AX"), (r"CAR Group", "CAR", "CAR Group", "CAR.AX"),
+    (r"Domino's|Domino’s", "DMP", "Domino's Pizza Enterprises", "DMP.AX"), (r"Flight Centre", "FLT", "Flight Centre", "FLT.AX"),
+    (r"Temple & Webster", "TPW", "Temple & Webster", "TPW.AX"), (r"Breville", "BRG", "Breville", "BRG.AX"),
+    (r"Orica", "ORI", "Orica", "ORI.AX"), (r"Amcor", "AMC", "Amcor", "AMC.AX"), (r"Iluka", "ILU", "Iluka Resources", "ILU.AX"),
+    (r"Whitehaven", "WHC", "Whitehaven Coal", "WHC.AX"), (r"Life360", "360", "Life360", "360.AX"), (r"NextDC|NEXTDC", "NXT", "NextDC", "NXT.AX"),
+    (r"Ampol", "ALD", "Ampol", "ALD.AX"), (r"a2 Milk", "A2M", "a2 Milk", "A2M.AX"), (r"Endeavour Group", "EDV", "Endeavour Group", "EDV.AX"),
+    (r"AMP", "AMP", "AMP", "AMP.AX"), (r"Magellan", "MFG", "Magellan", "MFG.AX"), (r"HUB24", "HUB", "HUB24", "HUB.AX"),
+    (r"Netwealth", "NWL", "Netwealth", "NWL.AX"), (r"Telix", "TLX", "Telix Pharmaceuticals", "TLX.AX"), (r"Mesoblast", "MSB", "Mesoblast", "MSB.AX"),
+    (r"Newmont", "NEM", "Newmont", "NEM"),
+]
+COMPANY_RES = [(re.compile(r"\b(?:" + p + r")\b"), t, n, y) for p, t, n, y in COMPANIES]
+COMPANY_NAMES = {t: n for _, t, n, _ in COMPANIES}
+
+# "(ASX: BHP)", "(NASDAQ: NVDA)" style tags, common in Motley Fool headlines and teasers.
+EXCHANGE_TAG = re.compile(r"\((ASX|NYSE|NASDAQ|Nasdaq|NYSEARCA|NYSE Arca|CBOE|Cboe)\s*:\s*([A-Z][A-Z0-9.\-]{0,5})\)")
+
+# Coin names -> (ticker, name, CoinGecko id). Matched in the headline.
+COINS = [
+    (r"Bitcoin|BTC", "BTC", "Bitcoin", "bitcoin"), (r"Ether|Ethereum|ETH", "ETH", "Ether", "ethereum"),
+    (r"Solana|SOL", "SOL", "Solana", "solana"), (r"XRP|Ripple", "XRP", "XRP", "ripple"),
+    (r"Cardano", "ADA", "Cardano", "cardano"), (r"Dogecoin|DOGE", "DOGE", "Dogecoin", "dogecoin"),
+    (r"BNB", "BNB", "BNB", "binancecoin"), (r"Polkadot", "DOT", "Polkadot", "polkadot"),
+    (r"Avalanche|AVAX", "AVAX", "Avalanche", "avalanche-2"), (r"Litecoin", "LTC", "Litecoin", "litecoin"),
+    (r"Chainlink", "LINK", "Chainlink", "chainlink"), (r"Tron|TRX", "TRX", "Tron", "tron"),
+    (r"Toncoin|TON", "TON", "Toncoin", "the-open-network"), (r"Hyperliquid|HYPE", "HYPE", "Hyperliquid", "hyperliquid"),
+    (r"Sui", "SUI", "Sui", "sui"),
+]
+COIN_RES = [(re.compile(r"\b(?:" + p + r")\b"), t, n, c) for p, t, n, c in COINS]
+COIN_IDS = {t: c for _, t, _, c in COINS}
+
+# Well-known ETFs (ticker -> name, Yahoo symbol)
+ETFS = {
+    "SPY": ("SPDR S&P 500 ETF", "SPY"), "VOO": ("Vanguard S&P 500 ETF", "VOO"), "IVV": ("iShares Core S&P 500 ETF", "IVV"),
+    "QQQ": ("Invesco QQQ", "QQQ"), "VTI": ("Vanguard Total Stock Market ETF", "VTI"),
+    "VAS": ("Vanguard Australian Shares ETF", "VAS.AX"), "VGS": ("Vanguard International Shares ETF", "VGS.AX"),
+    "A200": ("Betashares Australia 200 ETF", "A200.AX"), "NDQ": ("Betashares Nasdaq 100 ETF", "NDQ.AX"),
+    "IBIT": ("iShares Bitcoin Trust", "IBIT"), "GLD": ("SPDR Gold Shares", "GLD"),
+}
+
+METALS = [(re.compile(r"\bsilver\b", re.I), "XAG", "Silver", "SI=F"),
+          (re.compile(r"\bplatinum\b", re.I), "XPT", "Platinum", "PL=F"),
+          (re.compile(r"\bgold\b", re.I), "XAU", "Gold", "GC=F")]
+
+# A general story only makes the feed if it is about money or markets.
+FINANCE = re.compile(r"\b(shares?|stocks?|markets?|investors?|investing|invest|prices?|profits?|earnings|revenue|dividends?|"
+                     r"banks?|banking|compan(y|ies)|billion|million|ASX|Wall Street|Nasdaq|S&P|Dow|economy|IPO|listing|valuation|"
+                     r"funds?|merger|acquisition|takeover|CEO|tariffs?|bonds?|super|superannuation|property|housing)\b|\$\d", re.I)
+
+# Broad topics for stories that aren't about one holding.
+TOPICS = [
+    (re.compile(r"\b(rate cuts?|rate hikes?|interest rates?|inflation|CPI|Fed|Federal Reserve|RBA|Reserve Bank|central bank|bond yields?|Treasury yields?)\b", re.I), "RATES", "Rates"),
+    (re.compile(r"\b(oil|crude|OPEC|Brent|natural gas|LNG)\b", re.I), "OIL", "Energy"),
+    (re.compile(r"\b(dollar|currency|currencies|yen|euro|forex)\b", re.I), "FX", "Currencies"),
+    (re.compile(r"\b(GDP|economy|economic|jobs|unemployment|payrolls|recession|tariffs?|trade war)\b", re.I), "ECON", "Economy"),
+]
+
+HEADER = """// The Allocation — {what}.
+// Written automatically every hour by scripts/update_data.py (GitHub Actions).
+// Do not edit by hand: changes are overwritten on the next run.
+"""
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def now_utc():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def iso(t):
+    return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_time(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        t = email.utils.parsedate_to_datetime(s)          # RSS: "Wed, 02 Dec 2026 07:04:12 +0000"
+    except (TypeError, ValueError):
+        try:
+            t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def fetch(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def get_json(url, timeout=15):
+    return json.loads(fetch(url, timeout).decode("utf-8"))
+
+
+def read_js(path, var):
+    """Read an existing data file. Returns None for the sample files or anything unreadable."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return None
+    m = re.search(r"window\." + var + r"\s*=\s*(\{.*\})\s*;?\s*$", text, re.S)
+    if not m:
+        return None
+    try:
+        data = json.loads(m.group(1))
+    except ValueError:
+        return None
+    return None if data.get("sample") else data
+
+
+def write_js(path, var, what, data):
+    body = HEADER.format(what=what) + "window." + var + " = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n"
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(body)
+    os.replace(tmp, path)
+
+
+def clean(text, limit):
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    text = re.sub(r"The post .* appeared first on .*$", "", text, flags=re.S)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return cut.rstrip(",.;:") + "…"
+
+
+# ---------------------------------------------------------------- news
+
+def read_feed(feed):
+    """Return [{title, summary, url, published}] from one RSS feed, newest first."""
+    try:
+        root = ET.fromstring(fetch(feed["url"]))
+    except (urllib.error.URLError, TimeoutError, ET.ParseError, ValueError) as e:
+        log("%s feed failed: %s" % (feed["source"], e))
+        return []
+    items = []
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"), 160)
+        link = (it.findtext("link") or "").strip()
+        if not title or not link.startswith("http"):
+            continue
+        link = re.sub(r"[?&]utm_[^&]+", "", link).rstrip("?&")
+        items.append({
+            "title": title,
+            "summary": clean(it.findtext("description"), 280),
+            "url": link,
+            "published": parse_time(it.findtext("pubDate")),
+        })
+    items.sort(key=lambda a: a["published"] or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+    log("%s: %d items" % (feed["source"], len(items)))
+    return items[:PER_SOURCE]
+
+
+def first_match(text, patterns):
+    """Data for the earliest match in text among (regex, *data) patterns."""
+    best = None
+    for rx, *data in patterns:
+        m = rx.search(text)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), data)
+    return best[1] if best else None
+
+
+def classify(feed, a):
+    """Work out what a story is about: (type, ticker, name, quote symbol, tags)."""
+    title, both = a["title"], a["title"] + " " + a["summary"]
+
+    tag = EXCHANGE_TAG.search(both)
+    if tag:
+        exch, code = tag.group(1).upper(), tag.group(2)
+        if code in ETFS:
+            return "etf", code, ETFS[code][0], ETFS[code][1], [code, "ETFs"]
+        quote = code + ".AX" if exch == "ASX" else code.replace(".", "-")
+        return "stock", code, COMPANY_NAMES.get(code, code), quote, [code, exch]
+
+    coin = first_match(title, COIN_RES)
+    if coin:
+        t, n, _ = coin
+        return "crypto", t, n, None, [t, "Crypto"]
+    if feed["kind"] == "crypto":
+        # Crypto sites also cover companies (Nvidia, Coinbase...): file those under the share.
+        company = first_match(title, COMPANY_RES)
+        if company:
+            t, n, q = company
+            return "stock", t, n, q, [t, "Crypto"]
+        return "crypto", "CRYPTO", "Crypto market", None, ["Crypto"]
+
+    if re.search(r"\bETFs?\b", title):
+        code = next((c for c in ETFS if re.search(r"\b" + c + r"\b", title)), None)
+        if code:
+            return "etf", code, ETFS[code][0], ETFS[code][1], [code, "ETFs"]
+        return "etf", "ETFs", "ETFs", None, ["ETFs"]
+
+    metal = first_match(title, METALS)
+    if metal:
+        t, n, q = metal
+        return "metal", t, n, q, [n, "Metals"]
+
+    company = first_match(title, COMPANY_RES)
+    if company:
+        t, n, q = company
+        return "stock", t, n, q, [t]
+
+    topic = next(((t, n) for rx, t, n in TOPICS if rx.search(both)), None)   # first topic in list order wins
+    if topic:
+        t, n = topic
+        return "markets", t, n, None, [n, "Markets"]
+    if not FINANCE.search(both):
+        return None                      # general news (sport, entertainment...): leave it out
+    return "markets", "MKTS", "Markets", None, ["Markets"]
+
+
+def to_post(feed, a, fetched_at):
+    what = classify(feed, a)
+    if not what:
+        return None
+    ptype, ticker, name, quote, tags = what
+    return {
+        "id": a["url"],
+        "type": ptype,
+        "ticker": ticker[:12],
+        "name": clean(name, 60),
+        "change": None,
+        "headline": a["title"],
+        "summary": a["summary"],
+        "source": feed["source"],
+        "url": a["url"],
+        "published": iso(a["published"] or fetched_at),
+        "tags": tags[:3],
+        "quote": quote,
+    }
+
+
+# ---------------------------------------------------------------- prices
+
+def yahoo_quote(symbol):
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) + "?range=1d&interval=1d"
+    try:
+        meta = get_json(url)["chart"]["result"][0]["meta"]
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as e:
+        log("Yahoo %s failed: %s" % (symbol, e))
+        return None
+    price = meta.get("regularMarketPrice")
+    if not price:
+        return None
+    pct = meta.get("regularMarketChangePercent")
+    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    if pct is None and prev:
+        pct = (float(price) / float(prev) - 1) * 100
+    return {"price": float(price), "change": None if pct is None else round(float(pct), 2)}
+
+
+def coingecko_prices(ids):
+    ids = sorted(set(i for i in ids if i))
+    if not ids:
+        return {}
+    url = "https://api.coingecko.com/api/v3/simple/price?" + urllib.parse.urlencode(
+        {"ids": ",".join(ids), "vs_currencies": "usd", "include_24hr_change": "true"})
+    try:
+        data = get_json(url)
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        log("CoinGecko failed: %s" % e)
+        return {}
+    out = {}
+    for cid, v in data.items():
+        if isinstance(v, dict) and v.get("usd") is not None:
+            ch = v.get("usd_24h_change")
+            out[cid] = {"price": float(v["usd"]), "change": None if ch is None else round(float(ch), 2)}
+    return out
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    started = now_utc()
+
+    # ---- news feed: keep recent posts from earlier runs, add new ones
+    old_feed = read_js(FEED_JS, "TA_FEED") or {"posts": []}
+    posts = {p["id"]: p for p in old_feed.get("posts", []) if p.get("id")}
+    seen_titles = {p["headline"].lower() for p in posts.values()}
+    new = 0
+    for feed in FEEDS:
+        for a in read_feed(feed):
+            if a["url"] in posts or a["title"].lower() in seen_titles:
+                continue
+            p = to_post(feed, a, started)
+            if not p:
+                continue
+            posts[p["id"]] = p
+            seen_titles.add(p["headline"].lower())
+            new += 1
+    log("New stories: %d" % new)
+
+    cutoff = started - dt.timedelta(hours=MAX_AGE_HOURS)
+    feed = [p for p in posts.values() if (parse_time(p.get("published")) or started) >= cutoff]
+    feed.sort(key=lambda p: p.get("published", ""), reverse=True)
+    feed = feed[:MAX_POSTS]
+
+    # ---- prices: market overview first, then the holdings the feed mentions
+    wanted = [m["symbol"] for m in MARKETS if m.get("symbol")]
+    wanted += [p["quote"] for p in feed if p.get("quote")]
+    lookups = list(dict.fromkeys(wanted))[:MAX_PRICE_LOOKUPS]
+    quotes = {}
+    for s in lookups:
+        q = yahoo_quote(s)
+        if q:
+            quotes[s] = q
+        time.sleep(0.3)
+    log("Yahoo prices: %d of %d" % (len(quotes), len(lookups)))
+
+    coin_ids = [m["coin"] for m in MARKETS if m.get("coin")]
+    coin_ids += [COIN_IDS.get(p["ticker"]) for p in feed if p["type"] == "crypto"]
+    coins = coingecko_prices(coin_ids)
+    log("CoinGecko prices: %d" % len(coins))
+
+    for p in feed:
+        q = coins.get(COIN_IDS.get(p["ticker"])) if p["type"] == "crypto" else quotes.get(p.get("quote"))
+        if q:
+            p["change"] = q["change"]
+
+    changed = False
+    if feed:
+        write_js(FEED_JS, "TA_FEED", "news feed data", {
+            "updated": iso(started), "sample": False, "credits": CREDITS_NEWS, "posts": feed,
+        })
+        log("Feed written: %d posts" % len(feed))
+        changed = True
+
+    items = []
+    for m in MARKETS:
+        q = quotes.get(m["symbol"]) if m.get("symbol") else coins.get(m.get("coin"))
+        if q:
+            item = {"label": m["label"], "price": round(q["price"], m.get("dp", 2)), "change": q["change"],
+                    "prefix": m["prefix"], "note": m["note"]}
+            if "dp" in m:
+                item["dp"] = m["dp"]
+            items.append(item)
+    if items:
+        write_js(MARKETS_JS, "TA_MARKETS", "market overview data", {
+            "updated": iso(started), "sample": False, "credits": CREDITS_MARKETS, "items": items,
+        })
+        log("Markets written: %d items" % len(items))
+        changed = True
+
+    if not changed:
+        log("Nothing new written; the site keeps its current data.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
