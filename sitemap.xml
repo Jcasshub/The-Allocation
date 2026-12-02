@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Public pages for search engines. Submit in Google Search Console as:
+     https://jcasshub.github.io/The-Allocation/sitemap.xml
+     If the site moves to its own domain, update these addresses (and the og:url / canonical tags). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jcasshub.github.io/The-Allocation/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/signup.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/about.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/contact.html</loc><lastmod>2026-12-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/login.html</loc><lastmod>2026-12-02</lastmod><priority>0.4</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/privacy.html</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://jcasshub.github.io/The-Allocation/terms.html</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+</urlset>

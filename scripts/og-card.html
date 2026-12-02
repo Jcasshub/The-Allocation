@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Source for assets/og-image.png (the preview card shown when the site is shared).
+     To regenerate after editing, from the project folder:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+       --window-size=1200,630 --virtual-time-budget=5000 --screenshot=assets/og-image.png scripts/og-card.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,500&display=block">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background:
+      radial-gradient(900px 520px at 88% -10%, rgba(201,164,92,.20), transparent 60%),
+      radial-gradient(700px 500px at -10% 110%, rgba(40,58,92,.55), transparent 60%),
+      #0B0D10;
+    color: #F1EBDD; font-family: Inter, system-ui, sans-serif;
+    padding: 64px 76px; position: relative;
+  }
+  /* faint exchange-floor grid */
+  body::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(201,164,92,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(201,164,92,.06) 1px, transparent 1px);
+    background-size: 60px 60px; mask-image: linear-gradient(90deg, transparent, #000 55%);
+  }
+  .brand { display: flex; align-items: center; gap: 16px; position: relative; }
+  .brand svg { width: 54px; height: 54px; }
+  .brand span { font-family: Newsreader, Georgia, serif; font-size: 34px; font-weight: 600; letter-spacing: -.01em; }
+  h1 {
+    position: relative; margin-top: 92px;
+    font-family: Newsreader, Georgia, serif; font-weight: 600; font-size: 96px; line-height: .98; letter-spacing: -.03em;
+  }
+  h1 em { font-style: italic; font-weight: 500; color: #DDBE7E; }
+  p { position: relative; margin-top: 26px; font-size: 28px; color: #D9D2C3; }
+  .strip {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 64px;
+    border-top: 1px solid rgba(201,164,92,.35); background: rgba(11,13,16,.75);
+    display: flex; align-items: center; gap: 44px; padding: 0 76px;
+    font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 500; letter-spacing: .04em; color: #A49D90;
+  }
+  .strip b { color: #C9A45C; font-weight: 500; }
+  .rule { position: absolute; right: 76px; top: 64px; width: 220px; height: 1px; background: linear-gradient(90deg, transparent, #C9A45C); }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14 L20 5.5 L35 14 Z" fill="#C9A45C"/><rect x="8.5" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="17.75" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="27" y="17" width="4.5" height="14" rx="1" fill="#C9A45C"/><rect x="5" y="33" width="30" height="3" rx="1" fill="#C9A45C"/></svg>
+    <span>The Allocation</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Everything you own.<br><em>Understood.</em></h1>
+  <p>Your portfolio, the markets and the news that matters, in one calm view.</p>
+  <div class="strip"><span><b>SHARES</b></span><span><b>ETFS</b></span><span><b>CRYPTO</b></span><span><b>METALS</b></span><span>· NEWS · INSIGHTS · ASK ALLO</span></div>
+</body>
+</html>
