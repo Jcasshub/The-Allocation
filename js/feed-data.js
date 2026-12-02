@@ -2,10 +2,141 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T21:59:07Z",
+ "updated": "2026-12-02T23:57:41Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.0,
+   "headline": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+   "summary": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "published": "2026-12-02T23:54:38Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/why-i-think-nextdc-and-megaport-shares-are-top-buy-and-hold-picks/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 1.37,
+   "headline": "Why I think NextDC and Megaport shares are top buy-and-hold picks",
+   "summary": "I've crunched the numbers on what their growing earnings could mean for shareholders.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/why-i-think-nextdc-and-megaport-shares-are-top-buy-and-hold-picks/",
+   "published": "2026-12-02T23:47:50Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+   "summary": "November's highly anticipated jobs report is due on Friday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "published": "2026-12-02T23:28:38Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+   "summary": "Yuga Labs has offered a 10% bounty on the stolen value to the attacker in exchange for the return of the funds.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+   "published": "2026-12-02T23:19:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/should-i-buy-cba-shares-or-the-vgs-etf/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 1.73,
+   "headline": "Should I buy CBA shares or the VGS ETF?",
+   "summary": "Commonwealth Bank of Australia (ASX: CBA) shares and Vanguard MSCI Index International Shares ETF (ASX: VGS) units are well worth …",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/should-i-buy-cba-shares-or-the-vgs-etf/",
+   "published": "2026-12-02T23:12:34Z",
+   "tags": [
+    "CBA",
+    "ASX"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/dead-cat-bounce-or-margin-masterclass-inside-temple-websters-30-monthly-surge/",
+   "type": "stock",
+   "ticker": "TPW",
+   "name": "Temple & Webster",
+   "change": 0.71,
+   "headline": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
+   "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/dead-cat-bounce-or-margin-masterclass-inside-temple-websters-30-monthly-surge/",
+   "published": "2026-12-02T22:30:00Z",
+   "tags": [
+    "TPW"
+   ],
+   "quote": "TPW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/washington-vs-wall-street-will-a-clash-of-politics-and-finance-put-nvidia-on-sale-again-tonight/",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.0,
+   "headline": "Washington vs Wall Street: Will a clash of politics and finance put Nvidia on sale again tonight?",
+   "summary": "Why Jensen's live testimony could trigger the next Nvidia dip.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/washington-vs-wall-street-will-a-clash-of-politics-and-finance-put-nvidia-on-sale-again-tonight/",
+   "published": "2026-12-02T22:15:37Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.23,
+   "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+   "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
+   "published": "2026-12-02T22:04:48Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
    "type": "crypto",
@@ -204,7 +335,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "source": "Cointelegraph",
@@ -495,7 +626,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "source": "Cointelegraph",
@@ -608,7 +739,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.27,
+   "change": -1.06,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -771,7 +902,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "source": "Cointelegraph",
@@ -788,7 +919,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
    "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
    "source": "CoinDesk",
@@ -821,7 +952,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
    "summary": "Your day-ahead look for Dec. 2, 2026",
    "source": "CoinDesk",
@@ -935,7 +1066,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
    "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
    "source": "Cointelegraph",
@@ -1000,7 +1131,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
    "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
    "source": "Cointelegraph",
@@ -1034,7 +1165,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.99,
+   "change": -1.23,
    "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
    "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
    "source": "Cointelegraph",
@@ -1175,136 +1306,6 @@ window.TA_FEED = {
     "AMZN"
    ],
    "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-02T06:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-   "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-   "published": "2026-12-02T05:16:57Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/02/the-3-best-lessons-i-learned-from-warren-buffett/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The 3 best lessons I learned from Warren Buffett",
-   "summary": "Investors can learn a lot from the Oracle of Omaha.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/02/the-3-best-lessons-i-learned-from-warren-buffett/",
-   "published": "2026-12-02T05:14:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-02/splend-rideshare-drivers-rent-to-buy-contract-fees-uber/107430376",
-   "type": "stock",
-   "ticker": "UBER",
-   "name": "Uber",
-   "change": 0.26,
-   "headline": "In this Uber, a loud buzzer is being used as a 'ride-along debt collector'",
-   "summary": "Splend helps rideshare drivers who don't qualify for traditional finance to access cars. Some customers say they're trapped by its unaffordable contracts with onerous clauses, sending them into a debt spiral they're unable to escape.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-02/splend-rideshare-drivers-rent-to-buy-contract-fees-uber/107430376",
-   "published": "2026-12-02T05:00:33Z",
-   "tags": [
-    "UBER"
-   ],
-   "quote": "UBER"
-  },
-  {
-   "id": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "New York judge bars Kalshi from offering sports contracts to under-21s",
-   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
-   "published": "2026-12-02T04:57:34Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.99,
-   "headline": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-   "published": "2026-12-02T04:49:30Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "type": "crypto",
-   "ticker": "XRP",
-   "name": "XRP",
-   "change": -2.53,
-   "headline": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-   "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-   "published": "2026-12-02T04:39:13Z",
-   "tags": [
-    "XRP",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-   "summary": "Berkshire has accumulated paper gains of nearly 130%, excluding dividends, from its investments in five Japanese trading houses.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
-   "published": "2026-12-02T04:21:06Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
