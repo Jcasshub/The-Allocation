@@ -2,10 +2,155 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-02T23:57:41Z",
+ "updated": "2026-12-03T02:21:45Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "published": "2026-12-03T02:09:52Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/sacred-spring-runs-dry-as-andrew-forrests-fortescue-seeks-water/107440704",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": 4.17,
+   "headline": "Indigenous site runs dry as Andrew Forrest's Fortescue seeks more water",
+   "summary": "Billionaire Andrew Forrest's Solomon Hub faces handing out the biggest native title payout in history. But its roots are only burrowing deeper in WA's Pilbara region.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/sacred-spring-runs-dry-as-andrew-forrests-fortescue-seeks-water/107440704",
+   "published": "2026-12-03T02:02:57Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "California becomes 14th state to sue Kalshi over sports contracts",
+   "summary": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
+   "published": "2026-12-03T01:41:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/should-i-buy-the-shares-of-takeover-target-northern-star/",
+   "type": "stock",
+   "ticker": "NST",
+   "name": "Northern Star",
+   "change": 5.37,
+   "headline": "Should I buy the shares of takeover target Northern Star?",
+   "summary": "I think shareholders should consider what the business could be worth if it remains independent.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/should-i-buy-the-shares-of-takeover-target-northern-star/",
+   "published": "2026-12-03T01:20:21Z",
+   "tags": [
+    "NST"
+   ],
+   "quote": "NST.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+   "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
+   "published": "2026-12-03T00:34:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+   "summary": "The US Federal Trade Commission and a group of states sued on Wednesday to block Cintas' ​$5.5 billion acquisition of smaller rival UniFirst.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+   "published": "2026-12-03T00:24:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/is-the-vanguard-vas-etf-worth-buying-when-cba-and-bhp-command-such-large-weights/",
+   "type": "etf",
+   "ticker": "VAS",
+   "name": "Vanguard Australian Shares ETF",
+   "change": 0.6,
+   "headline": "Is the Vanguard VAS ETF worth buying when CBA and BHP command such large weights?",
+   "summary": "There is one aspect of this popular ASX ETF's portfolio that I think investors should pay closer attention to.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/is-the-vanguard-vas-etf-worth-buying-when-cba-and-bhp-command-such-large-weights/",
+   "published": "2026-12-03T00:22:45Z",
+   "tags": [
+    "VAS",
+    "ETFs"
+   ],
+   "quote": "VAS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+   "summary": "The \"Oracle of Omaha\" was famous for his stock-picking skills, but he said individual investors can still get rich with a diversified approach.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+   "published": "2026-12-03T00:13:48Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/down-68-what-on-earth-happened-to-gqg-partners-shares-in-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Down 68%: What on earth happened to GQG Partners shares in 2026?",
+   "summary": "The shares are the worst-performing stock on the ASX 200.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/down-68-what-on-earth-happened-to-gqg-partners-shares-in-2026/",
+   "published": "2026-12-03T00:03:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
    "type": "stock",
@@ -27,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 1.37,
+   "change": 2.43,
    "headline": "Why I think NextDC and Megaport shares are top buy-and-hold picks",
    "summary": "I've crunched the numbers on what their growing earnings could mean for shareholders.",
    "source": "Motley Fool Australia",
@@ -37,6 +182,22 @@ window.TA_FEED = {
     "NXT"
    ],
    "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "type": "stock",
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "change": 0.39,
+   "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+   "summary": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "published": "2026-12-02T23:34:08Z",
+   "tags": [
+    "BRK.B"
+   ],
+   "quote": "BRK-B"
   },
   {
    "id": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
@@ -76,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 1.73,
+   "change": 0.39,
    "headline": "Should I buy CBA shares or the VGS ETF?",
    "summary": "Commonwealth Bank of Australia (ASX: CBA) shares and Vanguard MSCI Index International Shares ETF (ASX: VGS) units are well worth …",
    "source": "Motley Fool Australia",
@@ -93,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TPW",
    "name": "Temple & Webster",
-   "change": 0.71,
+   "change": -0.57,
    "headline": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
    "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.",
    "source": "Motley Fool Australia",
@@ -103,6 +264,22 @@ window.TA_FEED = {
     "TPW"
    ],
    "quote": "TPW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-02T22:18:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.fool.com.au/2026/12/03/washington-vs-wall-street-will-a-clash-of-politics-and-finance-put-nvidia-on-sale-again-tonight/",
@@ -125,7 +302,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
    "source": "Cointelegraph",
@@ -335,7 +512,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "source": "Cointelegraph",
@@ -626,7 +803,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "source": "Cointelegraph",
@@ -739,7 +916,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.06,
+   "change": 0.14,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -902,7 +1079,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "source": "Cointelegraph",
@@ -919,7 +1096,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
    "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
    "source": "CoinDesk",
@@ -952,7 +1129,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
    "summary": "Your day-ahead look for Dec. 2, 2026",
    "source": "CoinDesk",
@@ -1066,7 +1243,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.23,
+   "change": -0.58,
    "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
    "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
    "source": "Cointelegraph",
@@ -1125,187 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.23,
-   "headline": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-   "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95",
-   "published": "2026-12-02T09:51:47Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-   "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-   "published": "2026-12-02T09:31:56Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.23,
-   "headline": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-   "summary": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
-   "published": "2026-12-02T08:32:09Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T08:28:24Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-   "summary": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "published": "2026-12-02T08:24:27Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-   "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-   "published": "2026-12-02T08:14:35Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Kalshi to stop taking sports bets from New Yorkers under 21",
-   "summary": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-   "published": "2026-12-02T07:13:47Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-02/perfection-fresh-price-fixing-cartel-aldi-vegetables/107364684",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Aldi vegetable supplier Perfection Fresh faces $12m price-fixing fine",
-   "summary": "The ACCC has told the Federal Court that one of Australia's largest fresh produce suppliers should be fined $12 million for price-fixing and cartel conduct.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-02/perfection-fresh-price-fixing-cartel-aldi-vegetables/107364684",
-   "published": "2026-12-02T07:04:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-   "published": "2026-12-02T07:03:17Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "published": "2026-12-02T06:43:32Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -0.0,
-   "headline": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-   "published": "2026-12-02T06:00:01Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
   }
  ]
 };
