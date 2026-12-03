@@ -104,6 +104,7 @@
             '<p class="s-chart-msg" id="stock-chart-msg"></p>' +
           '</div>' +
           '<div class="s-axis"><span id="stock-from"></span><span id="stock-to"></span></div>' +
+          '<div class="s-pos" id="stock-pos" hidden></div>' +
           '<dl class="s-stats" id="stock-stats"></dl>' +
           '<div class="s-news"><h3 class="d-label">In the news</h3><div id="stock-news"></div></div>' +
         '</div>' +
@@ -120,6 +121,10 @@
       var r = e.target.closest('[data-range]');
       if (r) { range = r.getAttribute('data-range'); draw(); return; }
       if (e.target.closest('#stock-watch')) { watch(); return; }
+      if (e.target.closest('[data-stock-remove]') && window.TA_PORTFOLIO) {
+        if (window.confirm('Remove ' + cur.n + ' and all its trades from your portfolio?')) window.TA_PORTFOLIO.remove(cur.t);
+        return;
+      }
       if (e.target.closest('[data-stock-plus]')) {
         dlg.close();
         var up = $('[data-open-upgrade="plus"]');
@@ -251,6 +256,26 @@
     }).join('') + '</ul>';
   }
 
+  // "Your position" when the name is in the imported portfolio
+  function position() {
+    var box = $('#stock-pos', dlg), P = window.TA_PORTFOLIO;
+    var h = P && plan !== 'free' ? P.position(cur.t) : null;
+    if (!h) { box.hidden = true; box.innerHTML = ''; return; }
+    var aud = function (n) { return (n < 0 ? '−' : '') + 'A$' + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var units = h.qty.toLocaleString('en-US', { maximumFractionDigits: h.qty < 10 ? 6 : 2 });
+    box.innerHTML = '<div class="s-pos-head"><h3 class="d-label">Your position</h3>' +
+        '<button class="d-link" type="button" data-stock-remove>Remove from portfolio</button></div>' +
+      '<div class="s-pos-grid">' +
+        '<div><span>Units</span><b>' + units + '</b></div>' +
+        '<div><span>Average cost</span><b>' + money(cur, h.avg) + '</b></div>' +
+        '<div><span>Value</span><b>' + aud(h.value) + '</b></div>' +
+        '<div><span>Return</span><b class="' + dir(h.ret) + '">' + (h.ret >= 0 ? '+' : '−') + aud(Math.abs(h.ret)).replace('−', '') +
+          (h.retPct == null ? '' : ' · ' + pct(h.retPct)) + '</b></div>' +
+      '</div>' +
+      '<p class="s-pos-note">' + h.weight.toFixed(1) + '% of your portfolio' + (h.live ? '' : ' · no live price yet, valued at your last trade price') + '</p>';
+    box.hidden = false;
+  }
+
   function watchButton(note) {
     var b = $('#stock-watch', dlg), on = window.TA_WATCH && window.TA_WATCH.has(cur.t);
     b.setAttribute('aria-pressed', String(!!on));
@@ -281,6 +306,7 @@
     today.textContent = i.c == null ? '' : pct(i.c) + ' today';
     $('#stock-stats', dlg).innerHTML = stats(i);
     $('#stock-news', dlg).innerHTML = news(i);
+    position();
     watchButton();
     $('#stock-chart-msg', dlg).textContent = 'Loading chart…';
     draw();
@@ -302,6 +328,8 @@
   });
   // Keep the button in step if the watchlist changes elsewhere
   document.addEventListener('ta-watch', function () { if (dlg && dlg.open && cur) watchButton(); });
+  document.addEventListener('ta-portfolio', function () { if (dlg && dlg.open && cur) position(); });
 
-  window.TA_STOCK = { open: open };
+  // Shared with the portfolio chart (js/portfolio.js)
+  window.TA_STOCK = { open: open, history: loadHistory, points: points };
 })();

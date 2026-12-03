@@ -149,7 +149,7 @@
     el.addEventListener('click', function (e) { e.preventDefault(); setMenu(false); search.focus(); });
   });
 
-  // ---------- Chart period buttons (visual only until data exists) ----------
+  // ---------- Chart period buttons (the portfolio chart redraws itself in js/portfolio-ui.js) ----------
   $$('.d-periods button').forEach(function (b, _, all) {
     b.addEventListener('click', function () { all.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); });
   });
@@ -189,7 +189,7 @@
     });
   });
 
-  // Import — look only for now
+  // Import window: switching tabs here; reading files and saving trades in js/portfolio-ui.js
   var dlg = $('#import'), importNote = $('#import-note');
   function showMethod(m) {
     $$('.d-method', dlg).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-method') === m)); });
@@ -204,21 +204,6 @@
     b.addEventListener('click', function () { showMethod(b.getAttribute('data-method')); });
   });
 
-  function showFile(f) {
-    if (!f) return;
-    $('#file-name').textContent = f.name;
-    $('#file-size').textContent = f.size < 1024 ? f.size + ' B' : (f.size / 1024).toFixed(1) + ' KB';
-    $('#file-row').hidden = false;
-  }
-  $('#file').addEventListener('change', function (e) { showFile(e.target.files[0]); });
-  var drop = $('#drop');
-  ['dragenter', 'dragover'].forEach(function (n) { drop.addEventListener(n, function (e) { e.preventDefault(); drop.classList.add('over'); }); });
-  ['dragleave', 'drop'].forEach(function (n) { drop.addEventListener(n, function (e) { e.preventDefault(); drop.classList.remove('over'); }); });
-  drop.addEventListener('drop', function (e) { showFile(e.dataTransfer && e.dataTransfer.files[0]); });
-
-  $('#import-go').addEventListener('click', function () {
-    importNote.textContent = 'Importing isn’t switched on yet. This screen is a preview of the import flow.';
-  });
 
   // dashboard.html?import opens the import window straight away (used by the feed page)
   if (/[?&]import\b/.test(location.search)) { showMethod('csv'); open(dlg); }

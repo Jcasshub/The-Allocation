@@ -85,6 +85,10 @@
     start: ['How are markets today?', 'What\'s in the news?', 'Tell me about BHP', 'What is an ETF?', 'How\'s my watchlist?'],
     after: ['How are markets today?', 'What\'s in the news?', 'How\'s my watchlist?', 'What is a P/E ratio?']
   };
+  if (window.TA_PORTFOLIO && window.TA_PORTFOLIO.compute().count) {
+    SUGGEST.start = ['How\'s my portfolio?', 'Am I diversified?', 'How are markets today?', 'What\'s in the news?'];
+    SUGGEST.after = ['How\'s my portfolio?', 'How are markets today?', 'What\'s in the news?', 'What is a P/E ratio?'];
+  }
 
   function answerMarkets() {
     var items = markets().filter(function (i) { return i.change != null; });
@@ -164,6 +168,33 @@
     return { html: html, chips: ['What\'s in the news?', 'How are markets today?'] };
   }
 
+  // ---------- The imported portfolio (js/portfolio.js) ----------
+  function answerPortfolio(t) {
+    var P = window.TA_PORTFOLIO;
+    var s = P && P.compute();
+    if (!s || !s.count) return null;
+    var aud = function (n) { return (n < 0 ? '−' : '') + 'A$' + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var signed = function (n) { return '<b class="' + (n >= 0 ? 'up' : 'down') + '">' + (n >= 0 ? '+' : '−') + aud(Math.abs(n)) + '</b>'; };
+    var checks = P.health(s) || [];
+    var html;
+    if (/diversif|concentrat|health|biggest|largest/i.test(t)) {
+      html = '<p>Here\'s this morning\'s health check on your ' + s.count + ' holdings:</p><ul class="a-list">' +
+        checks.map(function (c) { return '<li><b>' + (c.level === 'warn' ? 'Worth a look: ' : '') + { concentration: 'Concentration', diversification: 'Diversification', currency: 'Currency', risk: 'Risk mix' }[c.key] + '.</b> ' + esc(c.text) + '</li>'; }).join('') + '</ul>' +
+        '<p class="a-meta">These are general observations about how your portfolio is spread, not advice on what to change.</p>';
+    } else {
+      html = '<p>Your portfolio is worth <b>' + aud(s.value) + '</b> across ' + s.count + ' holding' + (s.count === 1 ? '' : 's') + '. ' +
+        (s.todayPct != null ? 'Today it\'s ' + signed(s.today) + ' (' + pctHtml(s.todayPct) + '). ' : '') +
+        'Since you bought, it\'s ' + signed(s.ret) + (s.retPct != null ? ' (' + pctHtml(s.retPct) + ')' : '') + ' on a cost base of ' + aud(s.cost) + '.</p>';
+      var top = s.holdings.slice(0, 3).map(function (h) {
+        return '<li><b>' + esc(h.n) + '</b> ' + aud(h.value) + ' · ' + h.weight.toFixed(0) + '% of the total' + (h.c != null && h.k !== 'cash' ? ' · ' + pctHtml(h.c) + ' today' : '') + '</li>';
+      }).join('');
+      html += '<p>Your biggest holdings:</p><ul class="a-list">' + top + '</ul>';
+      var warn = checks.filter(function (c) { return c.level === 'warn'; });
+      if (warn.length) html += '<p class="a-meta">Health check: ' + esc(warn[0].text) + '</p>';
+    }
+    return { html: html, chips: ['Am I diversified?', 'What\'s in the news?', 'How are markets today?'] };
+  }
+
   function answerStory(p) {
     var i = sym(p.ticker);
     var html = '<p><b>The gist</b> (' + esc(p.source) + ', ' + ago(p.published) + '): ' + esc(p.summary || p.headline) + '</p>';
@@ -204,7 +235,9 @@
         chips: ['What is diversification?', 'How are markets today?']
       };
     }
-    if (/\b(my portfolio|my holdings|portfolio|my shares|am i diversified|health check|concentrat)/i.test(t)) {
+    if (/\b(my portfolio|my holdings|portfolio|my shares|my investments|am i diversified|diversified|health check|concentrat|how am i doing|how much have i (made|lost)|my returns?|biggest holding|largest holding)/i.test(t)) {
+      var mine = answerPortfolio(t);
+      if (mine) return mine;
       return {
         html: '<p>I can\'t see a portfolio yet. Once you import your trades, I\'ll check it every morning: how concentrated it is, how it\'s spread across shares, ETFs, crypto, metals and cash, and how much is in A$ versus US$. I\'ll alert you if any single holding grows past 20%.</p>' +
           '<p><button class="a-act" type="button" data-allo-import>Import your portfolio</button></p>',

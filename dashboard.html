@@ -223,15 +223,15 @@
       <section class="d-sec not-free" aria-labelledby="perf-title">
         <div class="d-sec-head">
           <h2 id="perf-title">Performance</h2>
-          <div class="d-periods" role="group" aria-label="Chart period">
-            <button type="button" aria-pressed="false">1D</button>
-            <button type="button" aria-pressed="false">1W</button>
-            <button type="button" aria-pressed="true">1M</button>
-            <button type="button" aria-pressed="false">1Y</button>
-            <button type="button" aria-pressed="false">All</button>
+          <div class="d-periods" role="group" aria-label="Chart period" id="perf-periods">
+            <button type="button" data-days="7" aria-pressed="false">1W</button>
+            <button type="button" data-days="31" aria-pressed="false">1M</button>
+            <button type="button" data-days="92" aria-pressed="false">3M</button>
+            <button type="button" data-days="366" aria-pressed="true">1Y</button>
           </div>
         </div>
-        <div class="d-chart">
+        <p class="d-perf-read" id="perf-read" hidden></p>
+        <div class="d-chart" id="perf-chart">
           <svg viewBox="0 0 600 170" preserveAspectRatio="none" aria-hidden="true">
             <defs>
               <linearGradient id="base-glow" x1="0" x2="1" y1="0" y2="0">
@@ -258,7 +258,8 @@
               <h2 id="holdings-title">Holdings</h2>
               <button class="d-link" type="button" data-open-import="manual">+ Add</button>
             </div>
-            <div aria-hidden="true">
+            <div id="holdings-list" hidden></div>
+            <div aria-hidden="true" id="holdings-ghost">
               <div class="d-hrow head"><span>Holding</span><span class="d-hide-sm">Qty</span><span class="d-hide-sm">Price</span><span>Value</span><span class="d-hide-sm">Today</span><span>Return</span></div>
               <div class="d-ghost-rows">
                 <div class="d-hrow"><span class="d-tk"><i>XXXX</i><span>Holding name<small>Asset class</small></span></span><span class="d-hide-sm">0</span><span class="d-hide-sm">$0.00</span><span>$0.00</span><span class="d-hide-sm">0.00%</span><span>0.00%</span></div>
@@ -266,7 +267,7 @@
                 <div class="d-hrow"><span class="d-tk"><i>XXXX</i><span>Holding name<small>Asset class</small></span></span><span class="d-hide-sm">0</span><span class="d-hide-sm">$0.00</span><span>$0.00</span><span class="d-hide-sm">0.00%</span><span>0.00%</span></div>
               </div>
             </div>
-            <div class="d-empty-line">
+            <div class="d-empty-line" id="holdings-empty">
               <p><strong>No holdings yet.</strong> Import your trades to see each holding with its news, growth, valuation, future potential and risks.</p>
               <button class="btn btn-primary" type="button" data-open-import>Import</button>
             </div>
@@ -283,29 +284,29 @@
               <h2 id="health-title">Health check</h2>
               <span class="d-quiet">Runs every morning</span>
             </div>
-            <div class="d-checks">
-              <div class="d-check">
+            <div class="d-checks" id="health-checks">
+              <div class="d-check" data-check="concentration">
                 <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
                 <div><b>Concentration</b><p>Alerts you when any single holding grows past 20% of your portfolio.</p></div>
                 <em>Waiting</em>
               </div>
-              <div class="d-check">
+              <div class="d-check" data-check="diversification">
                 <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg></span>
                 <div><b>Diversification</b><p>How your money is spread across shares, ETFs, crypto, metals and cash.</p></div>
                 <em>Waiting</em>
               </div>
-              <div class="d-check">
+              <div class="d-check" data-check="currency">
                 <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h6"/></svg></span>
                 <div><b>Currency exposure</b><p>How much of your portfolio rides on the A$ versus the US$.</p></div>
                 <em>Waiting</em>
               </div>
-              <div class="d-check">
+              <div class="d-check" data-check="risk">
                 <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/></svg></span>
                 <div><b>Risk mix</b><p>The share of your money in higher-swing assets like crypto and small companies.</p></div>
                 <em>Waiting</em>
               </div>
             </div>
-            <div class="d-empty-line">
+            <div class="d-empty-line" id="health-empty">
               <p><strong>Run your first health check.</strong> Import your trades and Allo checks your portfolio every morning.</p>
               <button class="btn btn-primary" type="button" data-open-import>Import</button>
             </div>
@@ -346,20 +347,20 @@
 
           <section class="d-sec not-free" aria-labelledby="alloc-title">
             <div class="d-sec-head"><h2 id="alloc-title">Allocation</h2></div>
-            <div class="d-alloc">
+            <div class="d-alloc" id="alloc">
               <div class="d-gauge">
                 <svg viewBox="0 0 220 220" aria-hidden="true">
                   <circle class="g-spin" cx="110" cy="110" r="106" fill="none" stroke="#C9A45C" stroke-opacity=".4" stroke-width="1" stroke-dasharray="2 6"/>
                   <g fill="none" stroke="#1A2230" stroke-width="9">
                     <circle cx="110" cy="110" r="90"/><circle cx="110" cy="110" r="75"/><circle cx="110" cy="110" r="60"/><circle cx="110" cy="110" r="45"/><circle cx="110" cy="110" r="30"/>
                   </g>
-                  <g stroke-width="9" stroke-linecap="round">
+                  <g stroke-width="9" stroke-linecap="round" fill="none" id="alloc-arcs">
                     <circle cx="200" cy="110" r="0.1" stroke="#C9A45C"/><circle cx="185" cy="110" r="0.1" stroke="#E6D6AE"/><circle cx="170" cy="110" r="0.1" stroke="#7C93B5"/><circle cx="155" cy="110" r="0.1" stroke="#4F6180"/><circle cx="140" cy="110" r="0.1" stroke="#8B8679"/>
                   </g>
                 </svg>
-                <div class="d-gauge-c"><b class="d-glow">0%</b></div>
+                <div class="d-gauge-c" id="alloc-center"><b class="d-glow">0%</b></div>
               </div>
-              <div class="d-legend">
+              <div class="d-legend" id="alloc-legend">
                 <div><i style="background:var(--brass)"></i>Shares<em>0%</em></div>
                 <div><i style="background:var(--sand)"></i>ETFs<em>0%</em></div>
                 <div><i style="background:var(--steel)"></i>Crypto<em>0%</em></div>
@@ -387,7 +388,7 @@
             <div class="d-sec-head"><h2 id="insight-title">Daily insight</h2></div>
             <div class="d-insight">
               <div class="d-orb" aria-hidden="true"><i></i><i></i><i></i></div>
-              <p>Your first briefing arrives the morning after you import: what moved, why, and what's coming up for the things you own.</p>
+              <p id="insight-text">Your first briefing arrives the morning after you import: what moved, why, and what's coming up for the things you own.</p>
             </div>
           </section>
 
@@ -469,7 +470,7 @@
   </nav>
 </div>
 
-<!-- ================= Import dialog (look only for now) ================= -->
+<!-- ================= Import dialog (js/portfolio-ui.js) ================= -->
 <dialog class="d-dialog" id="import" aria-labelledby="import-title">
   <div class="d-dlg-inner">
     <div class="d-dlg-head">
@@ -512,7 +513,10 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brass-2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
         <b id="file-name">file.csv</b><span id="file-size"></span>
       </div>
-      <div class="d-cols-read" aria-label="Columns we read"><span>symbol</span><span>side</span><span>quantity</span><span>price</span><span class="opt">date</span><span class="opt">name</span><span class="opt">asset class</span><span class="opt">fees</span></div>
+      <div class="i-preview" id="import-preview" hidden></div>
+      <p class="i-help">Works with trade exports from CommSec, Stake, Selfwealth, Sharesight, CoinSpot and most other brokers. Your file stays on this device. We look for these columns:</p>
+      <div class="d-cols-read" aria-label="Columns we read"><span>symbol</span><span>side</span><span>quantity</span><span>price</span><span class="opt">date</span><span class="opt">fees</span><span class="opt">currency</span></div>
+      <p class="i-links"><button class="d-link" type="button" id="import-sample-file">Download a sample file</button><span aria-hidden="true">·</span><button class="d-link" type="button" id="import-demo">Try a sample portfolio</button></p>
     </div>
 
     <div class="d-pane" data-pane="broker" hidden>
@@ -526,14 +530,19 @@
     </div>
 
     <div class="d-pane" data-pane="manual" hidden>
-      <form class="d-form" id="manual-form" onsubmit="return false">
-        <label class="full">Stock, ETF or coin<input class="input" type="text" placeholder="Search by name or ticker"></label>
-        <label>Asset class
-          <select class="input"><option>Shares</option><option>ETF</option><option>Crypto</option><option>Metals</option><option>Cash</option></select>
+      <form class="d-form" id="manual-form" novalidate>
+        <label class="full">Stock, ETF or coin<input class="input" id="m-sym" type="text" list="m-syms" placeholder="Name or ticker, e.g. BHP" autocomplete="off"></label>
+        <datalist id="m-syms"></datalist>
+        <label>Bought or sold
+          <select class="input" id="m-side"><option value="buy">Bought</option><option value="sell">Sold</option></select>
         </label>
-        <label>Quantity<input class="input" type="text" inputmode="decimal" placeholder="0"></label>
-        <label>Price paid<input class="input" type="text" inputmode="decimal" placeholder="$0.00"></label>
-        <label>Date bought<input class="input" type="date"></label>
+        <label>Asset class
+          <select class="input" id="m-kind"><option value="stock">Shares</option><option value="etf">ETF</option><option value="crypto">Crypto</option><option value="metal">Metals</option><option value="cash">Cash</option></select>
+        </label>
+        <label><span id="m-qty-label">Quantity</span><input class="input" id="m-qty" type="text" inputmode="decimal" placeholder="0"></label>
+        <label id="m-price-wrap"><span id="m-price-label">Price per unit</span><input class="input" id="m-price" type="text" inputmode="decimal" placeholder="0.00"></label>
+        <label>Date<input class="input" id="m-date" type="date"></label>
+        <label id="m-fees-wrap">Fees (optional)<input class="input" id="m-fees" type="text" inputmode="decimal" placeholder="0.00"></label>
       </form>
     </div>
 
@@ -619,9 +628,12 @@
 <script src="js/market-data.js" defer></script>
 <script src="js/symbols-data.js" defer></script>
 <script src="js/markets.js" defer></script>
+<script src="js/portfolio.js" defer></script>
 <script src="js/feed.js" defer></script>
 <script src="js/watchlist.js" defer></script>
 <script src="js/stock.js" defer></script>
+<script src="js/importer.js" defer></script>
+<script src="js/portfolio-ui.js" defer></script>
 <script src="js/allo.js" defer></script>
 <script src="js/dashboard.js" defer></script>
 </body>

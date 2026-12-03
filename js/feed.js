@@ -25,6 +25,7 @@
   // Holdings and watchlist drive "For you". Empty until import / watchlist exists.
   var mine = [];
   try { mine = JSON.parse(localStorage.getItem('ta-mine') || '[]'); } catch (e) {}
+  if (window.TA_PORTFOLIO && document.documentElement.getAttribute('data-plan') !== 'free') mine = mine.concat(window.TA_PORTFOLIO.tickers());
 
   function postTime(p) { return p.published ? new Date(p.published).getTime() : Date.now() - (p.ago || 0) * 60000; }
   function rel(t) {
