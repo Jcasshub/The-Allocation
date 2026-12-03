@@ -1,4 +1,5 @@
 // The Allocation — stock search and watchlist (all plans; Free is capped at 15 names).
+// Choosing a name opens its chart and details (js/stock.js); "+ Watch" adds it straight away.
 // Search reads window.TA_SYMBOLS (js/symbols-data.js, rewritten hourly by the updater).
 // Until accounts exist, the watchlist lives in this browser (localStorage "ta-mine");
 // the feed's "For you" tab reads the same list.
@@ -58,6 +59,7 @@
     else { mine.push(t); note = ''; }
     save();
     renderWatch();
+    try { document.dispatchEvent(new CustomEvent('ta-watch')); } catch (e) {}
     return true;
   }
 
@@ -69,7 +71,7 @@
       var i = bySym[t] || { t: t, n: t };
       var n = stories(t);
       return '<div class="d-row">' +
-        '<span class="d-tk"><i>' + esc(t.slice(0, 4)) + '</i><span>' + esc(i.n) +
+        '<span class="d-tk"><i>' + esc(t.slice(0, 4)) + '</i><span><button class="d-watch-name" type="button" data-stock="' + esc(t) + '">' + esc(i.n) + '</button>' +
           '<small>' + esc(t) + (where(i) ? ' · ' + esc(where(i)) : '') +
           (n ? ' · <a class="d-watch-news" href="feed.html#foryou">' + n + (n > 1 ? ' stories' : ' story') + '</a>' : '') +
         '</small></span></span>' +
@@ -149,13 +151,20 @@
     }
     if (note === 'full') {
       html += '<p class="d-res-note">Your Free watchlist is full (15 names). Remove one, or <button class="d-link" type="button" data-res-plus>try Plus</button> for unlimited watchlists.</p>';
-    } else if (LIMIT !== Infinity && found.length) {
-      html += '<p class="d-res-note">Free plan: ' + mine.length + ' of ' + LIMIT + ' watchlist spots used. Prices refresh hourly.</p>';
+    } else if (found.length) {
+      html += '<p class="d-res-note">Select a name for its chart and details.' +
+        (LIMIT !== Infinity ? ' Free plan: ' + mine.length + ' of ' + LIMIT + ' watchlist spots used.' : '') + '</p>';
     }
     results.innerHTML = html;
     results.hidden = false;
     input.setAttribute('aria-expanded', 'true');
     input.setAttribute('aria-activedescendant', active > -1 ? 'res-' + active : '');
+  }
+  function show(t) {
+    if (!window.TA_STOCK) { toggle(t); render(); return; }
+    close();
+    input.blur();
+    window.TA_STOCK.open(t);
   }
   function close() {
     if (!results) return;
@@ -180,7 +189,7 @@
       } else if (e.key === 'Enter') {
         e.preventDefault();
         var pick = found[active > -1 ? active : 0];
-        if (pick) { toggle(pick.t); render(); }
+        if (pick) show(pick.t);
       } else if (e.key === 'Escape') {
         close();
         input.blur();
@@ -190,7 +199,9 @@
     results.addEventListener('click', function (e) {
       if (e.target.closest('[data-res-plus]')) { close(); openPlus(); return; }
       var row = e.target.closest('[data-pick]');
-      if (row) { toggle(row.getAttribute('data-pick')); render(); }
+      if (!row) return;
+      if (e.target.closest('.d-res-btn')) { toggle(row.getAttribute('data-pick')); render(); }
+      else show(row.getAttribute('data-pick'));
     });
     document.addEventListener('click', function (e) {
       if (!results.hidden && !e.target.closest('.d-search-wrap')) close();

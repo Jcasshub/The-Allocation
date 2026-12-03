@@ -159,7 +159,8 @@
       metal: 'Precious metal prices often respond to interest rates, the US dollar and how nervous investors feel.'
     }[i.k];
     if (context) html += '<p class="a-meta">' + context + '</p>';
-    html += '<p><button class="a-act" type="button" data-allo-watch="' + esc(i.t) + '">' + (on ? 'On your watchlist ✓' : '+ Add to watchlist') + '</button></p>';
+    html += '<p class="a-acts"><button class="a-act" type="button" data-stock="' + esc(i.t) + '">View chart</button>' +
+      '<button class="a-act" type="button" data-allo-watch="' + esc(i.t) + '">' + (on ? 'On your watchlist ✓' : '+ Add to watchlist') + '</button></p>';
     return { html: html, chips: ['What\'s in the news?', 'How are markets today?'] };
   }
 

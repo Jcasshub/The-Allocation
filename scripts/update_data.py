@@ -7,6 +7,8 @@ It reads the latest headlines and prices and rewrites two files the website read
   js/feed-data.js    window.TA_FEED     news feed posts
   js/market-data.js  window.TA_MARKETS  market overview prices
   js/symbols-data.js window.TA_SYMBOLS  everything searchable (shares, ETFs, coins, metals)
+  data/history.json                     a year of daily closes per symbol, for the stock charts
+                                        (refreshed once a day, loaded only when a chart opens)
                                        with its latest price, for search and watchlists
 
 Sources
@@ -40,12 +42,15 @@ ROOT = os.environ.get("TA_ROOT") or os.path.dirname(os.path.dirname(os.path.absp
 FEED_JS = os.path.join(ROOT, "js", "feed-data.js")
 MARKETS_JS = os.path.join(ROOT, "js", "market-data.js")
 SYMBOLS_JS = os.path.join(ROOT, "js", "symbols-data.js")
+HISTORY_JSON = os.path.join(ROOT, "data", "history.json")
 
 USER_AGENT = "Mozilla/5.0 (compatible; news-reader/2.0)"
 MAX_POSTS = 80           # posts kept in the feed
 MAX_AGE_HOURS = 72       # older posts drop off
 PER_SOURCE = 12          # newest items taken from each feed per run
 MAX_PRICE_LOOKUPS = 260  # Yahoo lookups per run (one per symbol, ~1 minute), kept polite
+HISTORY_EVERY_HOURS = 20  # price history is refreshed about once a day
+HISTORY_DAILY_DAYS = 100  # the last ~3 months keep every day; older points are thinned to about weekly
 
 # ---------------------------------------------------------------- sources
 
@@ -399,7 +404,12 @@ def yahoo_quote(symbol):
     prev = meta.get("chartPreviousClose") or meta.get("previousClose")
     if pct is None and prev:
         pct = (float(price) / float(prev) - 1) * 100
-    return {"price": float(price), "change": None if pct is None else round(float(pct), 2)}
+    out = {"price": float(price), "change": None if pct is None else round(float(pct), 2)}
+    for key, field in (("h", "regularMarketDayHigh"), ("l", "regularMarketDayLow"), ("v", "regularMarketVolume"),
+                       ("yh", "fiftyTwoWeekHigh"), ("yl", "fiftyTwoWeekLow")):
+        if meta.get(field) is not None:
+            out[key] = float(meta[field])
+    return out
 
 
 def coingecko_prices(ids):
@@ -407,7 +417,8 @@ def coingecko_prices(ids):
     if not ids:
         return {}
     url = "https://api.coingecko.com/api/v3/simple/price?" + urllib.parse.urlencode(
-        {"ids": ",".join(ids), "vs_currencies": "usd", "include_24hr_change": "true"})
+        {"ids": ",".join(ids), "vs_currencies": "usd", "include_24hr_change": "true",
+         "include_24hr_vol": "true", "include_market_cap": "true"})
     try:
         data = get_json(url)
     except (urllib.error.URLError, TimeoutError, ValueError) as e:
@@ -418,7 +429,140 @@ def coingecko_prices(ids):
         if isinstance(v, dict) and v.get("usd") is not None:
             ch = v.get("usd_24h_change")
             out[cid] = {"price": float(v["usd"]), "change": None if ch is None else round(float(ch), 2)}
+            if v.get("usd_24h_vol"):
+                out[cid]["v"] = float(v["usd_24h_vol"])
+            if v.get("usd_market_cap"):
+                out[cid]["mc"] = float(v["usd_market_cap"])
     return out
+
+
+# ---------------------------------------------------------------- price history (charts)
+
+def sig(x):
+    """Round a price to 5 significant figures: plenty for a chart, and keeps the file small."""
+    return float("%.5g" % x)
+
+
+def chart_points(r):
+    """(day, close) pairs from one Yahoo chart result, dated in the exchange's own time zone."""
+    off = (r.get("meta") or {}).get("gmtoffset") or 0
+    closes = r["indicators"]["quote"][0].get("close") or []
+    return [((ts + off) // 86400, float(c)) for ts, c in zip(r.get("timestamp") or [], closes) if c is not None]
+
+
+def yahoo_history(symbol):
+    url = "https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(symbol) + "?range=1y&interval=1d"
+    return chart_points(get_json(url)["chart"]["result"][0])
+
+
+def yahoo_history_batch(symbols):
+    """A year of daily closes for up to 20 symbols in one request."""
+    url = ("https://query1.finance.yahoo.com/v7/finance/spark?" +
+           urllib.parse.urlencode({"symbols": ",".join(symbols), "range": "1y", "interval": "1d"}))
+    out = {}
+    for r in get_json(url, timeout=30).get("spark", {}).get("result") or []:
+        try:
+            out[r["symbol"]] = chart_points(r["response"][0])
+        except (KeyError, IndexError, TypeError):
+            pass
+    return out
+
+
+def coingecko_history(cid):
+    url = ("https://api.coingecko.com/api/v3/coins/" + urllib.parse.quote(cid) +
+           "/market_chart?vs_currency=usd&days=365&interval=daily")
+    for attempt in (1, 2):
+        try:
+            data = get_json(url)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+            time.sleep(40)                          # free tier rate limit: wait, then try once more
+    return [(int(ms // 1000) // 86400, float(p)) for ms, p in data.get("prices", []) if p is not None]
+
+
+# Yahoo symbols for coins whose symbol isn't simply TICKER-USD (Toncoin isn't on Yahoo: CoinGecko is used)
+YAHOO_COINS = {"HYPE": "HYPE32196-USD", "SUI": "SUI20947-USD", "TON": "TON11419-USD"}
+
+B36 = "0123456789abcdefghijklmnopqrstuvwxyz"
+
+
+def pack_history(points):
+    """Compact form: first day (days since 1970), gaps between days as base-36 characters, and closes."""
+    by_day = {}
+    for d, c in points:
+        by_day[d] = c                               # one close per day; the latest wins
+    days = sorted(by_day)
+    if len(days) < 5:
+        return None
+    hi, lo = max(by_day.values()), min(by_day.values())
+    cut = days[-1] - HISTORY_DAILY_DAYS
+    older = [d for d in days if d < cut]
+    keep = older[::5] + [d for d in days if d >= cut]
+    gaps = [b - a for a, b in zip(keep, keep[1:])]
+    while gaps and max(gaps) > 35:                  # a long trading halt: keep only the part after it
+        i = max(i for i, g in enumerate(gaps) if g > 35)
+        keep, gaps = keep[i + 1:], gaps[i + 1:]
+    if len(keep) < 5:
+        return None
+    return {"d0": keep[0], "dd": "".join(B36[g] for g in gaps), "c": [sig(by_day[d]) for d in keep],
+            "hi": sig(hi), "lo": sig(lo)}
+
+
+def update_history(universe, started):
+    old = None
+    try:
+        with open(HISTORY_JSON, encoding="utf-8") as fh:
+            old = json.load(fh)
+    except (OSError, ValueError):
+        pass
+    last = parse_time(old.get("updated")) if old else None
+    if last and started - last < dt.timedelta(hours=HISTORY_EVERY_HOURS) and not os.environ.get("TA_HISTORY"):
+        log("Price history is fresh (from %s); not refetched." % old.get("updated"))
+        return False
+    old_items = (old or {}).get("items", {})
+    errors = (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError)
+    ysym = {t: (YAHOO_COINS.get(t, t + "-USD") if kind == "crypto" else q) for t, _, kind, _, q in universe}
+
+    # Most symbols: 20 at a time (about 8 requests in all)
+    wanted = list(dict.fromkeys(ysym.values()))
+    got = {}
+    for i in range(0, len(wanted), 20):
+        try:
+            got.update(yahoo_history_batch(wanted[i:i + 20]))
+        except errors as e:
+            log("History batch %d failed: %s" % (i // 20 + 1, e))
+        time.sleep(1)
+
+    items = {}
+    for t, _, kind, _, q in universe:
+        packed = pack_history(got.get(ysym[t]) or [])
+        if not packed:                              # missed by the batch: try on its own
+            try:
+                packed = pack_history(yahoo_history(ysym[t]))
+            except errors as e:
+                log("History %s failed: %s" % (t, e))
+            time.sleep(0.3)
+        if not packed and kind == "crypto":         # coins Yahoo lacks: CoinGecko (rate limited, so used sparingly)
+            try:
+                packed = pack_history(coingecko_history(q))
+            except errors as e:
+                log("History %s (CoinGecko) failed: %s" % (t, e))
+            time.sleep(3)
+        if packed:
+            items[t] = packed
+        elif t in old_items:
+            items[t] = old_items[t]                 # keep yesterday's chart rather than none
+    if len(items) < len(universe) // 2:
+        log("History: only %d of %d fetched; keeping the old file." % (len(items), len(universe)))
+        return False
+    os.makedirs(os.path.dirname(HISTORY_JSON), exist_ok=True)
+    with open(HISTORY_JSON, "w", encoding="utf-8") as fh:
+        json.dump({"updated": iso(started), "credits": CREDITS_MARKETS, "items": items}, fh, separators=(",", ":"))
+        fh.write("\n")
+    log("History written: %d symbols" % len(items))
+    return True
 
 
 # ---------------------------------------------------------------- main
@@ -504,12 +648,21 @@ def main():
         if quote:
             item["p"] = round(quote["price"], 4 if quote["price"] < 1 else 2)
             item["c"] = quote["change"]
+            for key in ("h", "l", "yh", "yl"):
+                if key in quote:
+                    item[key] = sig(quote[key])
+            for key in ("v", "mc"):
+                if quote.get(key):
+                    item[key] = int(quote[key])
         symbols.append(item)
     if any("p" in i for i in symbols):
         write_js(SYMBOLS_JS, "TA_SYMBOLS", "searchable symbols with latest prices", {
             "updated": iso(started), "sample": False, "credits": CREDITS_MARKETS, "items": symbols,
         })
         log("Symbols written: %d (%d priced)" % (len(symbols), sum(1 for i in symbols if "p" in i)))
+        changed = True
+
+    if update_history(universe, started):
         changed = True
 
     if not changed:
