@@ -2,10 +2,205 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-03T02:21:45Z",
+ "updated": "2026-12-03T05:12:10Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Rent-to-own car company investigated for potential consumer law breach",
+   "summary": "NSW Fair Trading has launched an investigation into rent-to-own car company Splend and whether it's breaking consumer law after dozens of complaints were made by rideshare drivers.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734",
+   "published": "2026-12-03T05:06:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/8-asx-200-shares-experts-see-as-buying-opportunities-today/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "8 ASX 200 shares experts see as buying opportunities today",
+   "summary": "Brokers renewed their buy calls on WiseTech, Zip, CSL, and other shares this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/8-asx-200-shares-experts-see-as-buying-opportunities-today/",
+   "published": "2026-12-03T04:37:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.0,
+   "headline": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+   "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+   "published": "2026-12-03T04:32:15Z",
+   "tags": [
+    "NVDA",
+    "Crypto"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/iag-soul-patts-macquarie-group-shares-buy-sell-or-hold/",
+   "type": "stock",
+   "ticker": "MQG",
+   "name": "Macquarie Group",
+   "change": 1.89,
+   "headline": "IAG, Soul Patts, Macquarie Group shares: Buy, sell, or hold?",
+   "summary": "Only one of these ASX shares is tipped to climb higher over the next 12 months.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/iag-soul-patts-macquarie-group-shares-buy-sell-or-hold/",
+   "published": "2026-12-03T04:04:38Z",
+   "tags": [
+    "MQG"
+   ],
+   "quote": "MQG.AX"
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Cash is getting tight again and the Dollar Index is rallying",
+   "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+   "published": "2026-12-03T03:30:30Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/how-id-build-a-50000-asx-etf-portfolio-for-the-next-decade-including-ndq/",
+   "type": "etf",
+   "ticker": "NDQ",
+   "name": "Betashares Nasdaq 100 ETF",
+   "change": 1.07,
+   "headline": "How I'd build a $50,000 ASX ETF portfolio for the next decade (including NDQ)",
+   "summary": "Here's a ready-made portfolio to check out if you have money to invest.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/how-id-build-a-50000-asx-etf-portfolio-for-the-next-decade-including-ndq/",
+   "published": "2026-12-03T03:12:20Z",
+   "tags": [
+    "NDQ",
+    "ETFs"
+   ],
+   "quote": "NDQ.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/5-asx-200-shares-analysts-have-upgraded-this-week/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 ASX 200 shares analysts have upgraded this week",
+   "summary": "Brokers have increased their ratings on Droneshield, Lynas Rare Earths, and other stocks.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/5-asx-200-shares-analysts-have-upgraded-this-week/",
+   "published": "2026-12-03T03:01:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "published": "2026-12-03T02:44:30Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/buy-hold-sell-maas-group-apa-bhp-shares/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 1.81,
+   "headline": "Buy, hold, sell: MAAS Group, APA, BHP shares",
+   "summary": "Let's check out some new ratings on ASX shares today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/buy-hold-sell-maas-group-apa-bhp-shares/",
+   "published": "2026-12-03T02:44:01Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/instead-of-westpac-id-put-my-money-into-rea-and-these-asx-shares/",
+   "type": "stock",
+   "ticker": "WBC",
+   "name": "Westpac",
+   "change": 2.38,
+   "headline": "Instead of Westpac, I'd put my money into REA and these ASX shares",
+   "summary": "Let's see why these shares could be better buys this month.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/instead-of-westpac-id-put-my-money-into-rea-and-these-asx-shares/",
+   "published": "2026-12-03T02:39:25Z",
+   "tags": [
+    "WBC"
+   ],
+   "quote": "WBC.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/why-is-the-csl-share-price-sinking-7-today/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": -8.21,
+   "headline": "Why is the CSL share price sinking 7% today?",
+   "summary": "The biotech giant's shares are having a tough session.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/why-is-the-csl-share-price-sinking-7-today/",
+   "published": "2026-12-03T02:30:47Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/what-on-earth-is-going-on-with-droneshield-shares-today/",
+   "type": "stock",
+   "ticker": "DRO",
+   "name": "DroneShield",
+   "change": 9.85,
+   "headline": "What on Earth is going on with DroneShield shares today?",
+   "summary": "The counter-drone technology company's latest update gives investors plenty to think about heading into 2027.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/what-on-earth-is-going-on-with-droneshield-shares-today/",
+   "published": "2026-12-03T02:27:14Z",
+   "tags": [
+    "DRO"
+   ],
+   "quote": "DRO.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
    "type": "markets",
@@ -27,7 +222,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 4.17,
+   "change": 3.62,
    "headline": "Indigenous site runs dry as Andrew Forrest's Fortescue seeks more water",
    "summary": "Billionaire Andrew Forrest's Solomon Hub faces handing out the biggest native title payout in history. But its roots are only burrowing deeper in WA's Pilbara region.",
    "source": "ABC News",
@@ -59,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NST",
    "name": "Northern Star",
-   "change": 5.37,
+   "change": 4.63,
    "headline": "Should I buy the shares of takeover target Northern Star?",
    "summary": "I think shareholders should consider what the business could be worth if it remains independent.",
    "source": "Motley Fool Australia",
@@ -107,7 +302,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.6,
+   "change": 0.74,
    "headline": "Is the Vanguard VAS ETF worth buying when CBA and BHP command such large weights?",
    "summary": "There is one aspect of this popular ASX ETF's portfolio that I think investors should pay closer attention to.",
    "source": "Motley Fool Australia",
@@ -237,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.39,
+   "change": 1.69,
    "headline": "Should I buy CBA shares or the VGS ETF?",
    "summary": "Commonwealth Bank of Australia (ASX: CBA) shares and Vanguard MSCI Index International Shares ETF (ASX: VGS) units are well worth …",
    "source": "Motley Fool Australia",
@@ -254,7 +449,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TPW",
    "name": "Temple & Webster",
-   "change": -0.57,
+   "change": -0.14,
    "headline": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
    "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.",
    "source": "Motley Fool Australia",
@@ -302,7 +497,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -2.47,
    "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
    "source": "Cointelegraph",
@@ -512,7 +707,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -2.47,
    "headline": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "source": "Cointelegraph",
@@ -803,7 +998,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -2.47,
    "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "source": "Cointelegraph",
@@ -916,7 +1111,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.14,
+   "change": -1.72,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -1079,7 +1274,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -2.47,
    "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "source": "Cointelegraph",
@@ -1096,7 +1291,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -2.47,
    "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
    "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
    "source": "CoinDesk",
@@ -1105,201 +1300,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-   "summary": "Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026",
-   "published": "2026-12-02T12:38:26Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.58,
-   "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-   "summary": "Your day-ahead look for Dec. 2, 2026",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-   "published": "2026-12-02T12:33:53Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Dutch cop jailed for stealing crypto using police records",
-   "summary": "The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto",
-   "published": "2026-12-02T12:13:07Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Russia's top stock exchange logs only 50 crypto trades on day one",
-   "summary": "Deputy Finance Minister Ivan Chebeskov has estimated about 20 million people in Russia use crypto, meaning traders barely used the local platform.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-   "published": "2026-12-02T12:09:21Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run",
-   "summary": "Wells Fargo upgraded Amgen to overweight and raised its target to $550, citing stronger revenue growth and multiple product catalysts.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
-   "published": "2026-12-02T12:08:36Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-   "summary": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-   "published": "2026-12-02T11:45:51Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.0,
-   "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-   "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-   "published": "2026-12-02T11:34:16Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -0.0,
-   "headline": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-   "summary": "Jeff Bezos touted Ergo’s speed on Amazon’s own chips as competition between open and closed AI models intensifies and frontier development consumes billions.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-   "published": "2026-12-02T11:22:38Z",
-   "tags": [
-    "AMZN",
-    "Crypto"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.58,
-   "headline": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-   "summary": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
-   "published": "2026-12-02T11:05:55Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Buffett’s death mourned by business world: ‘We lost a legend’: Live updates",
-   "summary": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "published": "2026-12-02T10:38:22Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny",
-   "published": "2026-12-02T10:32:23Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Women feared for colleagues as company ignored workplace safety, inquest hears",
-   "summary": "A former ExpressX employee tells a coronial inquest examining the death of a taxi driver and his passenger that her concerns for staff safety were ignored by her manager.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
-   "published": "2026-12-02T10:00:06Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
