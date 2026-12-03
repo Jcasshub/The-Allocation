@@ -2,16 +2,194 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-03T19:03:18Z",
+ "updated": "2026-12-03T21:07:55Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
+   "summary": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "published": "2026-12-03T21:02:00Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+   "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+   "published": "2026-12-03T20:59:41Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+   "type": "stock",
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "change": 13.53,
+   "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+   "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+   "published": "2026-12-03T20:31:42Z",
+   "tags": [
+    "CRWD"
+   ],
+   "quote": "CRWD"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/5-things-to-watch-on-the-asx-200-on-friday-04-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Friday",
+   "summary": "The market looks set to continue its positive run on Friday.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/5-things-to-watch-on-the-asx-200-on-friday-04-december-2026/",
+   "published": "2026-12-03T20:31:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+   "summary": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+   "published": "2026-12-03T20:30:00Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/zip-shares-would-i-buy-amid-its-us-demerger-plans/",
+   "type": "stock",
+   "ticker": "ZIP",
+   "name": "Zip Co",
+   "change": 6.12,
+   "headline": "Zip shares: Would I buy amid its US demerger plans?",
+   "summary": "Is Zip a buy now or should investors wait until later?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/zip-shares-would-i-buy-amid-its-us-demerger-plans/",
+   "published": "2026-12-03T20:30:00Z",
+   "tags": [
+    "ZIP"
+   ],
+   "quote": "ZIP.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+   "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+   "published": "2026-12-03T20:19:09Z",
+   "tags": [
+    "NVDA",
+    "Crypto"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 1.14,
+   "headline": "CommBank boss says fall in house prices makes market more sustainable",
+   "summary": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
+   "published": "2026-12-03T19:59:51Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australia faces uphill battle to loosen China's critical minerals grip",
+   "summary": "The Australian and US governments have promised $6 billion for new critical minerals projects in Australia but there are questions about how much has actually been delivered.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
+   "published": "2026-12-03T19:30:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "published": "2026-12-03T19:08:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Forestry plan hailed as 'the biggest nature commitment in NSW history'",
+   "summary": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
+   "published": "2026-12-03T19:07:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -1.37,
+   "change": -1.41,
    "headline": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
    "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
    "source": "CNBC",
@@ -91,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -108,7 +286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": 8.45,
+   "change": 8.79,
    "headline": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
    "summary": "IBM's security software, enterprise ties and quantum investments could position it to benefit as post-quantum cryptography adoption accelerates.",
    "source": "CNBC",
@@ -189,7 +367,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
    "source": "CoinDesk",
@@ -206,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
    "source": "Cointelegraph",
@@ -223,7 +401,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 2.7,
+   "change": 2.45,
    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
    "source": "CNBC",
@@ -240,7 +418,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 0.57,
+   "change": 0.04,
    "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
    "source": "CNBC",
@@ -256,7 +434,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 5.34,
+   "change": 5.78,
    "headline": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -272,7 +450,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BRK.B",
    "name": "Berkshire Hathaway",
-   "change": -0.35,
+   "change": -0.23,
    "headline": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
    "summary": "Josh Brown and Sean Russo examine Berkshire Hathaway after Warren Buffett's death, including Q3 results, buybacks and key technical risk levels.",
    "source": "CNBC",
@@ -320,7 +498,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
    "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
    "source": "CoinDesk",
@@ -401,7 +579,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -1.75,
+   "change": -1.98,
    "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
    "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
    "source": "CNBC",
@@ -481,7 +659,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CRM",
    "name": "Salesforce",
-   "change": -5.8,
+   "change": -4.8,
    "headline": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -497,7 +675,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -1.45,
+   "change": -1.17,
    "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
    "summary": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
    "source": "CNBC",
@@ -513,7 +691,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.19,
+   "change": -0.76,
    "headline": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
    "summary": "Here are Thursday's biggest calls on Wall Street.",
    "source": "CNBC",
@@ -523,6 +701,22 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-03T13:15:52Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
@@ -561,7 +755,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
    "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
    "source": "Cointelegraph",
@@ -578,7 +772,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
    "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
    "source": "CoinDesk",
@@ -612,7 +806,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
    "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
    "source": "Cointelegraph",
@@ -645,7 +839,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": -1.27,
+   "change": -1.08,
    "headline": "Disney's Super Bowl blitz",
    "summary": "CNBC Sport went to Disney's New York headquarters to hear a nearly two-and-a-half hour presentation on everything the company has in store for the Super Bowl.",
    "source": "CNBC",
@@ -661,7 +855,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.19,
+   "change": -0.76,
    "headline": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
    "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
    "source": "CNBC",
@@ -677,7 +871,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin plunges 11% as quantum security worries grow",
    "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
    "source": "CNBC",
@@ -694,7 +888,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.19,
+   "change": -0.76,
    "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
    "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
    "source": "CNBC",
@@ -742,7 +936,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
    "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
    "source": "CoinDesk",
@@ -759,7 +953,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.15,
+   "change": 0.03,
    "headline": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
    "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
    "source": "Cointelegraph",
@@ -776,7 +970,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
    "summary": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
    "source": "CoinDesk",
@@ -793,7 +987,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WMT",
    "name": "Walmart",
-   "change": -0.32,
+   "change": -0.47,
    "headline": "Walmart picks former BlackRock Asia head to lead its Indian ecommerce company",
    "summary": "Amazon and Flipkart are investing heavily to compete with the growing popularity of under-10-minute delivery startups in India and to remain relevant to customers",
    "source": "CNBC",
@@ -809,7 +1003,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
    "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
    "source": "Cointelegraph",
@@ -906,7 +1100,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.8,
+   "change": -12.3,
    "headline": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
    "source": "CoinDesk",
@@ -987,7 +1181,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.19,
+   "change": -0.76,
    "headline": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
    "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
    "source": "CoinDesk",
@@ -1112,199 +1306,6 @@ window.TA_FEED = {
     "WBC"
    ],
    "quote": "WBC.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/03/why-is-the-csl-share-price-sinking-7-today/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": -8.39,
-   "headline": "Why is the CSL share price sinking 7% today?",
-   "summary": "The biotech giant's shares are having a tough session.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/03/why-is-the-csl-share-price-sinking-7-today/",
-   "published": "2026-12-03T02:30:47Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/03/what-on-earth-is-going-on-with-droneshield-shares-today/",
-   "type": "stock",
-   "ticker": "DRO",
-   "name": "DroneShield",
-   "change": 9.85,
-   "headline": "What on Earth is going on with DroneShield shares today?",
-   "summary": "The counter-drone technology company's latest update gives investors plenty to think about heading into 2027.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/03/what-on-earth-is-going-on-with-droneshield-shares-today/",
-   "published": "2026-12-03T02:27:14Z",
-   "tags": [
-    "DRO"
-   ],
-   "quote": "DRO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "published": "2026-12-03T02:09:52Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-03/sacred-spring-runs-dry-as-andrew-forrests-fortescue-seeks-water/107440704",
-   "type": "stock",
-   "ticker": "FMG",
-   "name": "Fortescue",
-   "change": 2.99,
-   "headline": "Indigenous site runs dry as Andrew Forrest's Fortescue seeks more water",
-   "summary": "Billionaire Andrew Forrest's Solomon Hub faces handing out the biggest native title payout in history. But its roots are only burrowing deeper in WA's Pilbara region.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-03/sacred-spring-runs-dry-as-andrew-forrests-fortescue-seeks-water/107440704",
-   "published": "2026-12-03T02:02:57Z",
-   "tags": [
-    "FMG"
-   ],
-   "quote": "FMG.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "California becomes 14th state to sue Kalshi over sports contracts",
-   "summary": "California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
-   "published": "2026-12-03T01:41:54Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/03/should-i-buy-the-shares-of-takeover-target-northern-star/",
-   "type": "stock",
-   "ticker": "NST",
-   "name": "Northern Star",
-   "change": 4.96,
-   "headline": "Should I buy the shares of takeover target Northern Star?",
-   "summary": "I think shareholders should consider what the business could be worth if it remains independent.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/03/should-i-buy-the-shares-of-takeover-target-northern-star/",
-   "published": "2026-12-03T01:20:21Z",
-   "tags": [
-    "NST"
-   ],
-   "quote": "NST.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-   "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-   "published": "2026-12-03T00:34:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
-   "summary": "The US Federal Trade Commission and a group of states sued on Wednesday to block Cintas' ​$5.5 billion acquisition of smaller rival UniFirst.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
-   "published": "2026-12-03T00:24:36Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/03/is-the-vanguard-vas-etf-worth-buying-when-cba-and-bhp-command-such-large-weights/",
-   "type": "etf",
-   "ticker": "VAS",
-   "name": "Vanguard Australian Shares ETF",
-   "change": 0.69,
-   "headline": "Is the Vanguard VAS ETF worth buying when CBA and BHP command such large weights?",
-   "summary": "There is one aspect of this popular ASX ETF's portfolio that I think investors should pay closer attention to.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/03/is-the-vanguard-vas-etf-worth-buying-when-cba-and-bhp-command-such-large-weights/",
-   "published": "2026-12-03T00:22:45Z",
-   "tags": [
-    "VAS",
-    "ETFs"
-   ],
-   "quote": "VAS.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
-   "summary": "The \"Oracle of Omaha\" was famous for his stock-picking skills, but he said individual investors can still get rich with a diversified approach.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
-   "published": "2026-12-03T00:13:48Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/03/down-68-what-on-earth-happened-to-gqg-partners-shares-in-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Down 68%: What on earth happened to GQG Partners shares in 2026?",
-   "summary": "The shares are the worst-performing stock on the ASX 200.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/03/down-68-what-on-earth-happened-to-gqg-partners-shares-in-2026/",
-   "published": "2026-12-03T00:03:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -1.19,
-   "headline": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-   "summary": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-   "published": "2026-12-02T23:54:38Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
