@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_SYMBOLS = {
- "updated": "2026-12-03T00:50:01Z",
+ "updated": "2026-12-03T02:21:45Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
@@ -480,8 +480,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 57.34,
-   "c": 1.9
+   "p": 57.68,
+   "c": 2.51
   },
   {
    "t": "CBA",
@@ -489,8 +489,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 176.39,
-   "c": 1.99
+   "p": 173.63,
+   "c": 0.39
   },
   {
    "t": "CSL",
@@ -498,8 +498,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 193.27,
-   "c": -6.91
+   "p": 193.14,
+   "c": -6.97
   },
   {
    "t": "WBC",
@@ -507,8 +507,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 37.7,
-   "c": 2.47
+   "p": 37.26,
+   "c": 1.28
   },
   {
    "t": "NAB",
@@ -516,8 +516,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 38.8,
-   "c": 3.15
+   "p": 38.55,
+   "c": 2.49
   },
   {
    "t": "ANZ",
@@ -525,8 +525,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 40.85,
-   "c": 1.76
+   "p": 40.51,
+   "c": 0.88
   },
   {
    "t": "MQG",
@@ -534,8 +534,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 244.76,
-   "c": 1.9
+   "p": 243.46,
+   "c": 1.36
   },
   {
    "t": "WES",
@@ -543,8 +543,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 78.19,
-   "c": -0.25
+   "p": 77.32,
+   "c": -1.36
   },
   {
    "t": "WOW",
@@ -552,8 +552,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 42.05,
-   "c": -0.78
+   "p": 41.77,
+   "c": -1.44
   },
   {
    "t": "COL",
@@ -561,8 +561,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 22.01,
-   "c": 0.36
+   "p": 21.81,
+   "c": -0.55
   },
   {
    "t": "FMG",
@@ -570,8 +570,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 14.66,
-   "c": 2.05
+   "p": 14.97,
+   "c": 4.17
   },
   {
    "t": "RIO",
@@ -579,8 +579,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 149.32,
-   "c": 1.45
+   "p": 149.75,
+   "c": 1.74
   },
   {
    "t": "TLS",
@@ -588,8 +588,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 5.18,
-   "c": -1.61
+   "p": 5.15,
+   "c": -2.28
   },
   {
    "t": "WDS",
@@ -597,8 +597,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 33.84,
-   "c": 0.54
+   "p": 33.76,
+   "c": 0.3
   },
   {
    "t": "STO",
@@ -606,8 +606,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 9.84,
-   "c": -2.14
+   "p": 9.66,
+   "c": -3.83
   },
   {
    "t": "QAN",
@@ -615,8 +615,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 9.63,
-   "c": 0.63
+   "p": 9.59,
+   "c": 0.16
   },
   {
    "t": "WTC",
@@ -624,8 +624,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 59.95,
-   "c": -1.88
+   "p": 60.95,
+   "c": -0.24
   },
   {
    "t": "XRO",
@@ -633,8 +633,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 77.8,
-   "c": -0.98
+   "p": 79.51,
+   "c": 1.2
   },
   {
    "t": "PLS",
@@ -642,8 +642,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 2.76,
-   "c": 0.36
+   "p": 2.83,
+   "c": 2.73
   },
   {
    "t": "NST",
@@ -651,8 +651,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 25.28,
-   "c": 4.42
+   "p": 25.51,
+   "c": 5.37
   },
   {
    "t": "TCL",
@@ -660,8 +660,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 15.03,
-   "c": 0.13
+   "p": 14.93,
+   "c": -0.53
   },
   {
    "t": "GMG",
@@ -669,8 +669,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 28.86,
-   "c": 1.83
+   "p": 28.94,
+   "c": 2.12
   },
   {
    "t": "ORG",
@@ -678,8 +678,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 12.57,
-   "c": -1.41
+   "p": 12.51,
+   "c": -1.92
   },
   {
    "t": "LYC",
@@ -687,8 +687,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 15.07,
-   "c": 1.55
+   "p": 15.24,
+   "c": 2.69
   },
   {
    "t": "MIN",
@@ -696,8 +696,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 42.16,
-   "c": 1.09
+   "p": 42.65,
+   "c": 2.25
   },
   {
    "t": "JBH",
@@ -705,8 +705,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 74.67,
-   "c": -2.58
+   "p": 73.65,
+   "c": -3.91
   },
   {
    "t": "TWE",
@@ -714,8 +714,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 6.31,
-   "c": -0.32
+   "p": 6.35,
+   "c": 0.32
   },
   {
    "t": "ALL",
@@ -723,8 +723,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 66.97,
-   "c": -0.37
+   "p": 66.89,
+   "c": -0.49
   },
   {
    "t": "CPU",
@@ -732,8 +732,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 50.52,
-   "c": 0.71
+   "p": 50.34,
+   "c": 0.33
   },
   {
    "t": "MPL",
@@ -741,8 +741,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 5.4,
-   "c": -0.18
+   "p": 5.38,
+   "c": -0.56
   },
   {
    "t": "SUN",
@@ -750,8 +750,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 21.41,
-   "c": -0.19
+   "p": 21.34,
+   "c": -0.51
   },
   {
    "t": "QBE",
@@ -759,8 +759,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 28.29,
-   "c": 0.6
+   "p": 28.18,
+   "c": 0.21
   },
   {
    "t": "RMD",
@@ -768,8 +768,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 35.55,
-   "c": -0.14
+   "p": 35.53,
+   "c": -0.2
   },
   {
    "t": "LLC",
@@ -777,8 +777,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 1.69,
-   "c": 0.3
+   "p": 1.66,
+   "c": -1.36
   },
   {
    "t": "ZIP",
@@ -786,8 +786,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 8.7,
-   "c": 4.26
+   "p": 8.94,
+   "c": 7.19
   },
   {
    "t": "DRO",
@@ -795,8 +795,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 1.44,
-   "c": 9.09
+   "p": 1.49,
+   "c": 12.5
   },
   {
    "t": "PME",
@@ -804,8 +804,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 214.07,
-   "c": 1.67
+   "p": 214.98,
+   "c": 2.1
   },
   {
    "t": "BXB",
@@ -813,8 +813,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 22.89,
-   "c": -0.17
+   "p": 22.9,
+   "c": -0.13
   },
   {
    "t": "COH",
@@ -822,8 +822,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 152.62,
-   "c": -0.39
+   "p": 153.84,
+   "c": 0.41
   },
   {
    "t": "RHC",
@@ -840,8 +840,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 22.09,
-   "c": -0.23
+   "p": 21.98,
+   "c": -0.72
   },
   {
    "t": "MGR",
@@ -849,8 +849,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 1.93,
-   "c": -0.41
+   "p": 1.92,
+   "c": -1.03
   },
   {
    "t": "SGP",
@@ -858,8 +858,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 4.49,
-   "c": 0.45
+   "p": 4.46,
+   "c": -0.22
   },
   {
    "t": "SCG",
@@ -867,8 +867,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 3.75,
-   "c": 0.81
+   "p": 3.72,
+   "c": 0.0
   },
   {
    "t": "EVN",
@@ -876,8 +876,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 12.56,
-   "c": 3.29
+   "p": 12.67,
+   "c": 4.19
   },
   {
    "t": "S32",
@@ -885,8 +885,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 4.5,
-   "c": 0.9
+   "p": 4.52,
+   "c": 1.34
   },
   {
    "t": "IGO",
@@ -894,8 +894,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 4.87,
-   "c": 2.31
+   "p": 4.96,
+   "c": 4.1
   },
   {
    "t": "LTR",
@@ -903,8 +903,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 0.58,
-   "c": 0.87
+   "p": 0.605,
+   "c": 5.22
   },
   {
    "t": "PDN",
@@ -912,8 +912,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 7.04,
-   "c": 1.73
+   "p": 7.26,
+   "c": 4.91
   },
   {
    "t": "BEN",
@@ -921,8 +921,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 10.71,
-   "c": 1.52
+   "p": 10.66,
+   "c": 1.09
   },
   {
    "t": "BOQ",
@@ -931,7 +931,7 @@ window.TA_SYMBOLS = {
    "x": "ASX",
    "cur": "A$",
    "p": 7.29,
-   "c": 0.76
+   "c": 0.9
   },
   {
    "t": "SEK",
@@ -939,8 +939,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 12.95,
-   "c": -0.96
+   "p": 13.11,
+   "c": 0.31
   },
   {
    "t": "CAR",
@@ -948,8 +948,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 25.62,
-   "c": -0.93
+   "p": 25.83,
+   "c": -0.12
   },
   {
    "t": "DMP",
@@ -957,8 +957,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 24.38,
-   "c": -1.71
+   "p": 24.41,
+   "c": -1.57
   },
   {
    "t": "FLT",
@@ -966,8 +966,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 10.79,
-   "c": 0.61
+   "p": 10.81,
+   "c": 0.75
   },
   {
    "t": "TPW",
@@ -975,8 +975,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 6.94,
-   "c": -0.86
+   "p": 6.96,
+   "c": -0.57
   },
   {
    "t": "BRG",
@@ -984,8 +984,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 30.59,
-   "c": -1.1
+   "p": 30.48,
+   "c": -1.46
   },
   {
    "t": "ORI",
@@ -993,8 +993,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 21.86,
-   "c": 0.09
+   "p": 22.0,
+   "c": 0.73
   },
   {
    "t": "AMC",
@@ -1002,8 +1002,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 67.28,
-   "c": -1.33
+   "p": 67.14,
+   "c": -1.54
   },
   {
    "t": "ILU",
@@ -1011,8 +1011,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 6.25,
-   "c": 3.39
+   "p": 6.33,
+   "c": 4.63
   },
   {
    "t": "WHC",
@@ -1021,7 +1021,7 @@ window.TA_SYMBOLS = {
    "x": "ASX",
    "cur": "A$",
    "p": 7.96,
-   "c": 1.73
+   "c": 1.79
   },
   {
    "t": "360",
@@ -1029,8 +1029,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 20.85,
-   "c": 2.41
+   "p": 21.1,
+   "c": 3.63
   },
   {
    "t": "NXT",
@@ -1038,8 +1038,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 9.58,
-   "c": 1.27
+   "p": 9.69,
+   "c": 2.43
   },
   {
    "t": "ALD",
@@ -1047,8 +1047,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 36.24,
-   "c": -1.28
+   "p": 36.64,
+   "c": -0.19
   },
   {
    "t": "A2M",
@@ -1056,8 +1056,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 5.76,
-   "c": -0.69
+   "p": 5.77,
+   "c": -0.52
   },
   {
    "t": "EDV",
@@ -1065,8 +1065,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 3.29,
-   "c": -1.35
+   "p": 3.27,
+   "c": -2.1
   },
   {
    "t": "AMP",
@@ -1075,7 +1075,7 @@ window.TA_SYMBOLS = {
    "x": "ASX",
    "cur": "A$",
    "p": 2.06,
-   "c": 0.0
+   "c": -0.24
   },
   {
    "t": "MFG",
@@ -1092,8 +1092,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 71.92,
-   "c": -2.07
+   "p": 72.36,
+   "c": -1.48
   },
   {
    "t": "NWL",
@@ -1101,8 +1101,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 17.87,
-   "c": 0.0
+   "p": 18.08,
+   "c": 1.18
   },
   {
    "t": "TLX",
@@ -1110,8 +1110,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 14.18,
-   "c": 3.28
+   "p": 14.27,
+   "c": 3.93
   },
   {
    "t": "MSB",
@@ -1119,8 +1119,8 @@ window.TA_SYMBOLS = {
    "k": "stock",
    "x": "ASX",
    "cur": "A$",
-   "p": 1.78,
-   "c": 2.42
+   "p": 1.8,
+   "c": 3.86
   },
   {
    "t": "NEM",
@@ -1182,8 +1182,8 @@ window.TA_SYMBOLS = {
    "k": "etf",
    "x": "ASX",
    "cur": "A$",
-   "p": 113.24,
-   "c": 0.84
+   "p": 112.97,
+   "c": 0.6
   },
   {
    "t": "VGS",
@@ -1191,8 +1191,8 @@ window.TA_SYMBOLS = {
    "k": "etf",
    "x": "ASX",
    "cur": "A$",
-   "p": 165.15,
-   "c": 0.27
+   "p": 165.65,
+   "c": 0.57
   },
   {
    "t": "A200",
@@ -1200,8 +1200,8 @@ window.TA_SYMBOLS = {
    "k": "etf",
    "x": "ASX",
    "cur": "A$",
-   "p": 153.09,
-   "c": 0.77
+   "p": 152.69,
+   "c": 0.51
   },
   {
    "t": "NDQ",
@@ -1209,8 +1209,8 @@ window.TA_SYMBOLS = {
    "k": "etf",
    "x": "ASX",
    "cur": "A$",
-   "p": 59.75,
-   "c": -0.13
+   "p": 60.2,
+   "c": 0.62
   },
   {
    "t": "IBIT",
@@ -1236,8 +1236,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 59158.0,
-   "c": -0.78
+   "p": 59402.0,
+   "c": -0.58
   },
   {
    "t": "ETH",
@@ -1245,8 +1245,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 1655.87,
-   "c": -0.14
+   "p": 1663.38,
+   "c": 0.14
   },
   {
    "t": "SOL",
@@ -1254,8 +1254,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 70.88,
-   "c": -2.04
+   "p": 71.11,
+   "c": -1.66
   },
   {
    "t": "XRP",
@@ -1263,8 +1263,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.9292,
-   "c": -1.91
+   "p": 0.93,
+   "c": -1.46
   },
   {
    "t": "ADA",
@@ -1272,8 +1272,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.1435,
-   "c": -2.83
+   "p": 0.1442,
+   "c": -1.98
   },
   {
    "t": "DOGE",
@@ -1281,8 +1281,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.0579,
-   "c": -1.21
+   "p": 0.0581,
+   "c": -0.91
   },
   {
    "t": "BNB",
@@ -1290,8 +1290,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 560.44,
-   "c": -0.76
+   "p": 562.33,
+   "c": -0.56
   },
   {
    "t": "DOT",
@@ -1299,8 +1299,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.6625,
-   "c": -0.34
+   "p": 0.6619,
+   "c": -0.44
   },
   {
    "t": "AVAX",
@@ -1308,8 +1308,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 6.41,
-   "c": -0.85
+   "p": 6.42,
+   "c": -0.59
   },
   {
    "t": "LTC",
@@ -1317,8 +1317,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 41.62,
-   "c": -3.18
+   "p": 41.63,
+   "c": -2.82
   },
   {
    "t": "LINK",
@@ -1326,8 +1326,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 8.85,
-   "c": -0.51
+   "p": 8.89,
+   "c": -0.16
   },
   {
    "t": "TRX",
@@ -1335,8 +1335,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.2914,
-   "c": 0.79
+   "p": 0.291,
+   "c": 0.54
   },
   {
    "t": "TON",
@@ -1344,8 +1344,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.9275,
-   "c": -4.12
+   "p": 0.9302,
+   "c": -4.15
   },
   {
    "t": "HYPE",
@@ -1353,8 +1353,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 63.89,
-   "c": -4.79
+   "p": 63.72,
+   "c": -5.08
   },
   {
    "t": "SUI",
@@ -1362,8 +1362,8 @@ window.TA_SYMBOLS = {
    "k": "crypto",
    "x": "Crypto",
    "cur": "US$",
-   "p": 0.6611,
-   "c": -0.68
+   "p": 0.6635,
+   "c": -0.34
   },
   {
    "t": "XAG",
@@ -1371,8 +1371,8 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 44.44,
-   "c": -0.64
+   "p": 45.77,
+   "c": 2.35
   },
   {
    "t": "XPT",
@@ -1380,8 +1380,8 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 1309.3,
-   "c": -0.89
+   "p": 1345.3,
+   "c": 1.84
   },
   {
    "t": "XAU",
@@ -1389,8 +1389,8 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 3670.7,
-   "c": -0.24
+   "p": 3694.2,
+   "c": 0.4
   }
  ]
 };
