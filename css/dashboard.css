@@ -795,3 +795,14 @@ html[data-plan="private"] .d-allo-link .d-lock { display: none; }
 }
 .d-toast.show { opacity: 1; transform: translate(-50%, 0); }
 @media (min-width: 1100px) { .d-toast { bottom: 28px; } }
+
+/* Hero figures: numbers shrink to fit their box instead of spilling into the next one */
+.d-fig { min-width: 0; container-type: inline-size; }
+.d-fig b.live { font-size: clamp(12px, 13.5cqi, 21px); white-space: nowrap; }
+.d-fig b.live em { white-space: normal; overflow-wrap: anywhere; }
+/* When the hero's right side is narrow, the figures sit under the ring instead of beside it */
+.d-hero > .d-core { container-type: inline-size; }
+@container (max-width: 600px) {
+  .d-core > .d-reactor { grid-column: 1 / -1; justify-self: center; }
+  .d-core > .d-figs { grid-column: 1 / -1; }
+}
