@@ -6,6 +6,8 @@
   <title>Dashboard | The Allocation</title>
   <meta name="theme-color" content="#0B0D10">
   <meta name="robots" content="noindex">
+  <!-- Plan (free / plus / private). Until accounts exist it comes from ?plan=, the sign-up form or the preview switch. -->
+  <script>(function(){var p=(location.search.match(/[?&]plan=(free|plus|private)\b/)||[])[1];try{if(p)localStorage.setItem('ta-plan',p);else p=localStorage.getItem('ta-plan');}catch(e){}document.documentElement.setAttribute('data-plan',/^(free|plus|private)$/.test(p||'')?p:'free');})();</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,9 +56,10 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
         Dashboard
       </a>
-      <a href="#holdings">
+      <a href="dashboard.html#holdings" data-need="plus">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>
         Portfolio
+        <span class="d-lock only-free"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Plus</span>
       </a>
       <a href="#watchlist">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
@@ -86,16 +89,22 @@
     </nav>
 
     <div class="d-side-foot">
-      <button class="btn btn-primary btn-block" type="button" data-open-import>
+      <button class="btn btn-primary btn-block only-free" type="button" data-open-upgrade="plus">Try Plus free for 14 days</button>
+      <button class="btn btn-primary btn-block not-free" type="button" data-open-import>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
         Import portfolio
       </button>
       <div class="d-me">
         <span class="d-avatar" data-initials aria-hidden="true">XX</span>
-        <p><span class="d-me-name" data-name>Your account</span><span class="d-me-plan">Plus · Trial</span></p>
+        <p><span class="d-me-name" data-name>Your account</span><span class="d-me-plan" data-plan-label>Plus · Trial</span></p>
         <a href="index.html" aria-label="Log out" title="Log out">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l-5-5 5-5M5 12h11"/></svg>
         </a>
+      </div>
+      <!-- PREVIEW ONLY: lets you see each plan before accounts exist. Remove at launch. -->
+      <div class="d-planswitch" role="group" aria-label="Preview the dashboard as a plan">
+        <span>Preview plan</span>
+        <div><button type="button" data-plan-pick="free">Free</button><button type="button" data-plan-pick="plus">Plus</button><button type="button" data-plan-pick="private">Private</button></div>
       </div>
     </div>
   </aside>
@@ -118,7 +127,8 @@
         <button class="d-icon-btn" type="button" aria-label="Notifications, none yet">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
         </button>
-        <button class="btn btn-primary btn-import-top" type="button" data-open-import>Import</button>
+        <button class="btn btn-primary btn-import-top only-free" type="button" data-open-upgrade="plus">Try Plus</button>
+        <button class="btn btn-primary btn-import-top not-free" type="button" data-open-import>Import</button>
         <button class="d-avatar-btn" id="menu-btn" type="button" aria-label="Open account menu" aria-controls="side" aria-expanded="false">
           <span class="d-avatar" data-initials>XX</span>
         </button>
@@ -161,12 +171,16 @@
       <section class="d-hero" aria-labelledby="hello-title">
         <div class="d-hello">
           <h1 id="hello-title"><span id="greet">Good evening</span><span id="greet-name"></span>.</h1>
-          <p class="d-say" id="say" data-text="Your dashboard is online. I don't see any holdings yet. Shall we import your portfolio?"><span class="sr-only">Your dashboard is online. I don't see any holdings yet. Shall we import your portfolio?</span><span id="say-typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
-          <div class="d-hello-actions">
+          <p class="d-say" id="say" data-text="Your dashboard is online. I don't see any holdings yet. Shall we import your portfolio?" data-text-private="Your dashboard is online and Allo is standing by. Import your portfolio, or ask Allo anything about the market." data-text-free="Markets are live. Add up to 15 names to your watchlist and I'll keep their prices and news in one place."><span class="sr-only">Your dashboard is online. I don't see any holdings yet. Shall we import your portfolio?</span><span id="say-typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
+          <div class="d-hello-actions only-free">
+            <button class="btn btn-primary" type="button" data-focus-search>Add to watchlist <span class="arrow" aria-hidden="true">→</span></button>
+            <a class="btn" href="feed.html">Read the feed</a>
+          </div>
+          <div class="d-hello-actions not-free">
             <button class="btn btn-primary" type="button" data-open-import>Import portfolio <span class="arrow" aria-hidden="true">→</span></button>
             <button class="btn" type="button" data-open-import="manual">Add a holding</button>
           </div>
-          <div class="d-setup">
+          <div class="d-setup not-free">
             <div class="d-setup-bar" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1"><i></i></div>
             <span>Setup 1 of 4</span>
           </div>
@@ -191,12 +205,12 @@
               <circle cx="160" cy="160" r="86" fill="url(#core-fill)"/>
             </svg>
             <div class="d-reactor-c">
-              <span class="d-label">Total value</span>
-              <span class="d-val d-glow">$0.00</span>
-              <span class="d-sub">0 holdings</span>
+              <span class="d-label" id="core-label">Total value</span>
+              <span class="d-val d-glow" id="core-val">$0.00</span>
+              <span class="d-sub" id="core-sub">0 holdings</span>
             </div>
           </div>
-          <div class="d-figs">
+          <div class="d-figs" id="core-figs">
             <div class="d-fig"><span class="d-label">Today</span><b>$0.00</b></div>
             <div class="d-fig"><span class="d-label">Today %</span><b>0.00%</b></div>
             <div class="d-fig"><span class="d-label">Return</span><b>$0.00</b></div>
@@ -206,7 +220,7 @@
       </section>
 
       <!-- ===== Performance ===== -->
-      <section class="d-sec" aria-labelledby="perf-title">
+      <section class="d-sec not-free" aria-labelledby="perf-title">
         <div class="d-sec-head">
           <h2 id="perf-title">Performance</h2>
           <div class="d-periods" role="group" aria-label="Chart period">
@@ -239,7 +253,7 @@
       <div class="d-cols">
         <div class="d-col">
 
-          <section class="d-sec" id="holdings" aria-labelledby="holdings-title">
+          <section class="d-sec not-free" id="holdings" aria-labelledby="holdings-title">
             <div class="d-sec-head">
               <h2 id="holdings-title">Holdings</h2>
               <button class="d-link" type="button" data-open-import="manual">+ Add</button>
@@ -258,12 +272,51 @@
             </div>
           </section>
 
+          <section class="d-sec only-free" id="markets-today" aria-labelledby="mk-title">
+            <div class="d-sec-head"><h2 id="mk-title">Markets today</h2><span class="d-quiet" id="rail-markets-when"></span></div>
+            <div id="rail-markets"></div>
+            <p class="d-quiet" data-market-credits></p>
+          </section>
+
+          <section class="d-sec only-private" id="health" aria-labelledby="health-title">
+            <div class="d-sec-head">
+              <h2 id="health-title">Health check</h2>
+              <span class="d-quiet">Runs every morning</span>
+            </div>
+            <div class="d-checks">
+              <div class="d-check">
+                <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
+                <div><b>Concentration</b><p>Alerts you when any single holding grows past 20% of your portfolio.</p></div>
+                <em>Waiting</em>
+              </div>
+              <div class="d-check">
+                <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg></span>
+                <div><b>Diversification</b><p>How your money is spread across shares, ETFs, crypto, metals and cash.</p></div>
+                <em>Waiting</em>
+              </div>
+              <div class="d-check">
+                <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h6"/></svg></span>
+                <div><b>Currency exposure</b><p>How much of your portfolio rides on the A$ versus the US$.</p></div>
+                <em>Waiting</em>
+              </div>
+              <div class="d-check">
+                <span class="d-check-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/></svg></span>
+                <div><b>Risk mix</b><p>The share of your money in higher-swing assets like crypto and small companies.</p></div>
+                <em>Waiting</em>
+              </div>
+            </div>
+            <div class="d-empty-line">
+              <p><strong>Run your first health check.</strong> Import your trades and Allo checks your portfolio every morning.</p>
+              <button class="btn btn-primary" type="button" data-open-import>Import</button>
+            </div>
+          </section>
+
           <section class="d-sec" id="news" aria-labelledby="news-title">
             <div class="d-sec-head">
               <h2 id="news-title">Latest from the feed</h2>
               <a class="d-link" href="feed.html">Open feed &rarr;</a>
             </div>
-            <div id="feed-preview"></div>
+            <div id="feed-preview" data-count="3" data-count-free="6"></div>
             <p class="d-quiet" data-feed-status></p>
           </section>
 
@@ -271,7 +324,27 @@
 
         <div class="d-col">
 
-          <section class="d-sec" aria-labelledby="alloc-title">
+          <aside class="d-upsell d-allo-card only-private" aria-labelledby="allo-card-title">
+            <div class="d-upsell-top">
+              <span class="allo-dot" aria-hidden="true">A</span>
+              <span class="d-tier">Private</span>
+              <span class="d-quiet"><span class="a-live">Online</span></span>
+            </div>
+            <h2 id="allo-card-title">Ask Allo</h2>
+            <p>Your AI market guide. Ask about the markets, a company or coin, the news, your watchlist or any investing term.</p>
+            <div class="a-chips">
+              <button type="button" data-allo-ask="How are markets today?">How are markets today?</button>
+              <button type="button" data-allo-ask="What's in the news?">What's in the news?</button>
+              <button type="button" data-allo-ask="What is an ETF?">What is an ETF?</button>
+            </div>
+            <form class="d-allo-mini" data-allo-form autocomplete="off">
+              <label class="sr-only" for="allo-card-input">Ask Allo</label>
+              <input class="input" id="allo-card-input" type="text" placeholder="Ask Allo anything" maxlength="300">
+              <button class="btn btn-primary" type="submit">Ask</button>
+            </form>
+          </aside>
+
+          <section class="d-sec not-free" aria-labelledby="alloc-title">
             <div class="d-sec-head"><h2 id="alloc-title">Allocation</h2></div>
             <div class="d-alloc">
               <div class="d-gauge">
@@ -299,15 +372,18 @@
           <section class="d-sec" id="watchlist" aria-labelledby="watch-title">
             <div class="d-sec-head">
               <h2 id="watch-title">Watchlist</h2>
+              <span class="d-count" id="watch-count"></span>
               <button class="d-link" type="button" data-focus-search>+ Add</button>
             </div>
-            <div class="d-ghost-watch" aria-hidden="true">
+            <div class="d-watch" id="watch-list"></div>
+            <p class="d-quiet" id="watch-empty">Search for a stock, ETF, coin or metal and tap <b>Watch</b>. Prices refresh hourly and stories about your names land in your feed's "For you" tab.</p>
+            <div class="d-ghost-watch" id="watch-ghost" aria-hidden="true">
               <div class="d-row"><span class="d-tk"><i>XXXX</i><span>Company name</span></span><span class="mono">$0.00 · 0.00%</span></div>
               <div class="d-row"><span class="d-tk"><i>XXXX</i><span>Company name</span></span><span class="mono">$0.00 · 0.00%</span></div>
             </div>
           </section>
 
-          <section class="d-sec" aria-labelledby="insight-title">
+          <section class="d-sec not-free" aria-labelledby="insight-title">
             <div class="d-sec-head"><h2 id="insight-title">Daily insight</h2></div>
             <div class="d-insight">
               <div class="d-orb" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -315,7 +391,33 @@
             </div>
           </section>
 
-          <aside class="d-upsell" aria-labelledby="upsell-title">
+          <section class="d-sec only-private" aria-labelledby="weekly-title">
+            <div class="d-sec-head"><h2 id="weekly-title">The Allocation Weekly</h2><span class="d-quiet" id="weekly-next"></span></div>
+            <div class="d-weekly">
+              <span class="d-weekly-mark" aria-hidden="true">W</span>
+              <p>Your private market report: the week's biggest moves, what's coming up, and what it means for the things you own. It arrives every Sunday evening.</p>
+            </div>
+          </section>
+
+          <aside class="d-upsell only-free" aria-labelledby="plus-upsell-title">
+            <div class="d-upsell-top">
+              <span class="d-tier">Plus</span>
+              <span class="d-quiet">14 days free</span>
+            </div>
+            <h2 id="plus-upsell-title">Track everything you own, in one place</h2>
+            <p>Import your trades and see your total value, returns and allocation, with news, growth, valuation, future potential and risks for every holding.</p>
+            <div class="d-ghost-watch d-ghost-rows" aria-hidden="true">
+              <div class="d-row"><span class="d-tk"><i>XXXX</i><span>Your shares</span></span><span class="mono">$0.00 · 0.00%</span></div>
+              <div class="d-row"><span class="d-tk"><i>XXXX</i><span>Your ETFs</span></span><span class="mono">$0.00 · 0.00%</span></div>
+              <div class="d-row"><span class="d-tk"><i>XXXX</i><span>Your crypto</span></span><span class="mono">$0.00 · 0.00%</span></div>
+            </div>
+            <div class="d-upsell-actions">
+              <button class="btn btn-primary" type="button" data-open-upgrade="plus">Try Plus free</button>
+              <a class="d-link" href="index.html#pricing">Compare plans</a>
+            </div>
+          </aside>
+
+          <aside class="d-upsell not-free not-private" aria-labelledby="upsell-title">
             <div class="d-upsell-top">
               <span class="allo-dot" aria-hidden="true">A</span>
               <span class="d-tier">Private</span>
@@ -340,11 +442,19 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
       Home
     </a>
-    <a href="#holdings">
+    <a href="dashboard.html#holdings" class="not-free">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>
       Portfolio
     </a>
-    <button type="button" data-open-import>
+    <a href="dashboard.html#watchlist" class="only-free">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+      Watchlist
+    </a>
+    <button type="button" class="only-free" data-focus-search>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      Search
+    </button>
+    <button type="button" class="not-free" data-open-import>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
       Import
     </button>
@@ -441,6 +551,38 @@
   </div>
 </dialog>
 
+<!-- ================= Upgrade to Plus (from Free) ================= -->
+<dialog class="d-dialog narrow" id="upgrade-plus" aria-labelledby="upgrade-plus-title">
+  <div class="d-dlg-inner">
+    <div class="d-dlg-head">
+      <div>
+        <span class="d-tier">Plus</span>
+        <h2 id="upgrade-plus-title" style="margin-top:12px">Your whole portfolio, tracked</h2>
+        <p>You're on Free. Try Plus free for 14 days, then decide.</p>
+      </div>
+      <button class="d-close" type="button" data-close aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="d-price"><b>A$12</b><span>/ month, or A$10 / month billed yearly</span></div>
+    <ul class="ticks d-upgrade-list">
+      <li><strong>Portfolio import and tracking</strong></li>
+      <li>Today's news, personalised to what you own</li>
+      <li>Growth, valuation, future potential and risks for every holding</li>
+      <li>Unlimited watchlists and price alerts</li>
+      <li>Daily AI insight on your portfolio</li>
+    </ul>
+    <div class="d-dlg-foot">
+      <a class="d-link" href="index.html#pricing">Compare all plans</a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn" type="button" data-close>Not now</button>
+        <button class="btn btn-primary" type="button" data-upgrade-go>Start free trial</button>
+      </div>
+      <p class="d-note" role="status"></p>
+    </div>
+  </div>
+</dialog>
+
 <!-- ================= Upgrade to Private (Allo) ================= -->
 <dialog class="d-dialog narrow" id="upgrade" aria-labelledby="upgrade-title">
   <div class="d-dlg-inner">
@@ -448,7 +590,7 @@
       <div>
         <span class="d-tier">Private</span>
         <h2 id="upgrade-title" style="margin-top:12px">Add Allo to your dashboard</h2>
-        <p>You're on Plus. Upgrade to Private for your own AI market guide.</p>
+        <p><span data-plan-now>You're on Plus.</span> Upgrade to Private for your own AI market guide.</p>
       </div>
       <button class="d-close" type="button" data-close aria-label="Close">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -466,7 +608,7 @@
       <a class="d-link" href="index.html#pricing">Compare all plans</a>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" type="button" data-close>Not now</button>
-        <button class="btn btn-primary" type="button" id="upgrade-go">Upgrade</button>
+        <button class="btn btn-primary" type="button" id="upgrade-go" data-upgrade-go>Upgrade</button>
       </div>
       <p class="d-note" id="upgrade-note" role="status"></p>
     </div>
@@ -475,8 +617,11 @@
 
 <script src="js/feed-data.js" defer></script>
 <script src="js/market-data.js" defer></script>
+<script src="js/symbols-data.js" defer></script>
 <script src="js/markets.js" defer></script>
 <script src="js/feed.js" defer></script>
+<script src="js/watchlist.js" defer></script>
+<script src="js/allo.js" defer></script>
 <script src="js/dashboard.js" defer></script>
 </body>
 </html>

@@ -500,3 +500,147 @@ a.f-read:hover { color: var(--ivory); text-decoration: underline; text-underline
 .f-mini-txt b { font-weight: 600; font-size: 15px; line-height: 1.35; transition: color .2s; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .f-mini-txt span { font: 500 12px var(--mono); color: var(--muted); letter-spacing: .03em; }
 .f-mini .mono { font-size: 13.5px; flex: none; }
+
+/* =========================================================
+   Plans: one dashboard for Free, Plus and Private.
+   <html data-plan="free|plus|private"> is set in the page head.
+   .only-free / .not-free / .only-private / .not-private show or hide parts by plan.
+   ========================================================= */
+html:not([data-plan="free"]) .only-free { display: none !important; }
+html[data-plan="free"] .not-free { display: none !important; }
+html:not([data-plan="private"]) .only-private { display: none !important; }
+html[data-plan="private"] .not-private { display: none !important; }
+
+/* Live figures in the hero (Free shows markets instead of an empty portfolio) */
+.d-fig b.live { color: var(--ivory); }
+.d-fig b.live em { display: block; font-style: normal; font-size: .66em; margin-top: 3px; }
+.d-reactor-c .d-val.up, .d-reactor-c .d-val.down { text-shadow: 0 0 18px currentColor; }
+
+/* Search results */
+.d-search-wrap { position: relative; flex: 1; min-width: 0; max-width: 520px; display: flex; }
+.d-search-wrap .d-search { max-width: none; }
+.d-results {
+  position: absolute; top: calc(100% + 8px); left: 0; right: 0; z-index: 60; max-height: min(70vh, 460px); overflow-y: auto;
+  border-radius: 18px; border: 1px solid var(--line-2); background: rgba(15, 19, 25, 0.97);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(201, 164, 92, 0.08); padding: 6px;
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+}
+@media (max-width: 640px) { .d-results { position: fixed; top: 64px; left: 12px; right: 12px; } }
+.d-res { display: flex; align-items: center; gap: 12px; padding: 10px 10px; border-radius: 12px; cursor: pointer; }
+.d-res[aria-selected="true"], .d-res:hover { background: var(--panel); }
+.d-res .d-tk { flex: 1; }
+.d-res .d-tk i, .d-watch .d-tk i { border-style: solid; border-color: rgba(201, 164, 92, 0.4); color: var(--ivory-2); }
+.d-res .d-tk span, .d-watch .d-tk span { color: var(--ivory); }
+.d-res .d-tk small, .d-watch .d-tk small { color: var(--muted); }
+.d-res-px { font: 500 13.5px var(--mono); text-align: right; color: var(--ivory-2); white-space: nowrap; }
+.d-res-px em { display: block; font-style: normal; font-size: 12.5px; }
+.d-res-btn {
+  flex: none; font: 600 13px var(--sans); padding: 7px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--brass); background: transparent; color: var(--brass-2);
+}
+.d-res-btn[aria-pressed="true"] { background: var(--brass-soft); border-color: transparent; }
+.d-res-empty, .d-res-note { padding: 14px 12px; font-size: 14.5px; color: var(--muted); }
+.d-res-note { border-top: 1px solid var(--line); margin-top: 4px; font-size: 13.5px; }
+
+/* Watchlist */
+.d-watch .d-row { gap: 10px; }
+.d-watch .d-tk { flex: 1; }
+.d-watch-px { font: 500 14px var(--mono); text-align: right; color: var(--ivory); white-space: nowrap; }
+.d-watch-px em { display: block; font-style: normal; font-size: 12.5px; }
+.d-watch-x {
+  flex: none; width: 30px; height: 30px; border-radius: 50%; border: 0; background: none; color: var(--muted);
+  display: grid; place-items: center; cursor: pointer; opacity: .6;
+}
+.d-watch-x:hover { background: var(--panel); color: var(--ivory); opacity: 1; }
+.d-watch-news { font: 500 11.5px var(--mono); color: var(--brass-2); text-decoration: none; letter-spacing: .03em; }
+.d-watch-news:hover { text-decoration: underline; }
+.d-count { font: 500 12.5px var(--mono); color: var(--muted); letter-spacing: .04em; margin-left: auto; margin-right: 14px; }
+
+/* Plus upsell on Free: ghost holdings inside the lit card */
+.d-upsell .d-ghost-rows { margin: 2px 0 4px; pointer-events: none; }
+.d-upsell .d-ghost-rows .d-row { padding: 8px 0; }
+
+/* Sidebar lock badge for a plan */
+.d-lock b { font-weight: 600; }
+
+/* Preview switch (until accounts exist) */
+.d-planswitch { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.d-planswitch > span { font: 500 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.d-planswitch div { display: flex; gap: 4px; padding: 3px; border-radius: 999px; border: 1px solid var(--line); }
+.d-planswitch button {
+  flex: 1; font: 600 12.5px var(--sans); padding: 6px 0; border-radius: 999px; border: 0; cursor: pointer;
+  background: transparent; color: var(--muted);
+}
+.d-planswitch button[aria-pressed="true"] { background: var(--brass); color: var(--brass-ink); }
+html[data-plan="private"] .d-allo-link .d-lock { display: none; }
+
+/* =========================================================
+   Private: Allo chat panel, Allo card, health check, Weekly
+   ========================================================= */
+.a-panel { width: min(640px, calc(100vw - 24px)); height: min(780px, calc(100vh - 32px)); }
+.a-inner { height: 100%; display: flex; flex-direction: column; padding: clamp(16px, 3vw, 26px); gap: 14px; }
+.a-head { display: flex; align-items: center; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.a-head .a-dot { width: 42px; height: 42px; font-size: 19px; box-shadow: 0 0 26px var(--glow); }
+.a-head h2 { font-family: var(--serif); font-size: 26px; letter-spacing: -0.02em; line-height: 1; }
+.a-head p { color: var(--muted); font-size: 14px; margin-top: 4px; display: flex; align-items: center; gap: 10px; }
+.a-head .d-close { margin-left: auto; }
+.a-live { display: inline-flex; align-items: center; gap: 6px; font: 500 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--up); }
+.a-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--up); box-shadow: 0 0 8px var(--up); animation: d-pulse 2.4s ease-in-out infinite; }
+.a-msgs { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; padding: 4px 2px; scroll-behavior: smooth; }
+.a-msg { display: flex; gap: 12px; align-items: flex-start; animation: d-in .3s ease both; }
+.a-msg .allo-dot { width: 26px; height: 26px; font-size: 12px; margin-top: 2px; }
+.a-msg .a-body { min-width: 0; font-size: 15.5px; line-height: 1.6; color: var(--ivory-2); display: flex; flex-direction: column; gap: 8px; }
+.a-msg.allo .a-body { padding-left: 14px; border-left: 1px solid var(--hud-line); }
+.a-msg.me { justify-content: flex-end; }
+.a-msg.me .a-body { max-width: 82%; padding: 10px 16px; border-radius: 18px 18px 4px 18px; background: var(--panel-2); color: var(--ivory); }
+.a-body b { color: var(--ivory); font-weight: 600; }
+.a-body b.up { color: var(--up); } .a-body b.down { color: var(--down); }
+.a-body a { color: var(--brass-2); font-weight: 600; text-decoration: none; }
+.a-body a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.a-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.a-list li::marker { color: var(--brass); }
+.a-meta { font-size: 13.5px; color: var(--muted); }
+.a-act { font: 600 13.5px var(--sans); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--brass); background: transparent; color: var(--brass-2); cursor: pointer; }
+.a-act:hover { background: var(--brass-soft); }
+.a-dots { display: inline-flex; gap: 5px; padding: 8px 0; }
+.a-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--brass); animation: d-pulse 1s ease-in-out infinite; }
+.a-dots i:nth-child(2) { animation-delay: .15s; } .a-dots i:nth-child(3) { animation-delay: .3s; }
+.a-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.a-chips:empty { display: none; }
+.a-chips button {
+  font: 500 13.5px var(--sans); padding: 8px 13px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line-2); background: rgba(15, 19, 25, 0.6); color: var(--ivory-2);
+}
+.a-chips button:hover { border-color: var(--brass); color: var(--ivory); }
+.a-form { display: flex; gap: 8px; }
+.a-form .input { flex: 1; min-height: 48px; border-radius: 999px; padding: 0 18px; }
+.a-form .btn { width: 48px; min-height: 48px; padding: 0; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.a-note { font-size: 12.5px; color: var(--muted); text-align: center; }
+@media (max-width: 640px) {
+  .a-panel { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0; margin: 0; }
+}
+
+/* Allo card on the dashboard */
+.d-allo-card .d-upsell-top .d-quiet { margin-left: auto; }
+.d-allo-card .a-chips button { font-size: 13px; padding: 7px 12px; }
+.d-allo-mini { display: flex; gap: 8px; }
+.d-allo-mini .input { flex: 1; min-width: 0; min-height: 44px; border-radius: 999px; padding: 0 16px; }
+
+/* Health check */
+.d-checks { display: flex; flex-direction: column; }
+.d-check { display: flex; align-items: flex-start; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(36, 45, 59, 0.5); }
+.d-check-ico { width: 34px; height: 34px; flex: none; border-radius: 50%; display: grid; place-items: center; border: 1px dashed var(--hud-line); color: var(--brass-2); }
+.d-check div { flex: 1; min-width: 0; }
+.d-check b { display: block; font-weight: 600; color: var(--ivory); font-size: 15px; }
+.d-check p { color: var(--muted); font-size: 14px; line-height: 1.5; margin-top: 2px; }
+.d-check em { flex: none; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; font-style: normal; color: var(--ghost); padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); margin-top: 6px; }
+
+/* The Allocation Weekly */
+.d-weekly { display: flex; gap: 16px; align-items: flex-start; }
+.d-weekly-mark { flex: none; width: 54px; height: 68px; border-radius: 6px; border: 1px solid var(--hud-line); display: grid; place-items: center; font: 600 26px var(--serif); color: var(--brass-2); background: linear-gradient(180deg, rgba(201, 164, 92, 0.12), transparent); }
+.d-weekly p { color: var(--ivory-2); font-size: 15px; line-height: 1.55; }
+
+/* "Ask Allo" on feed stories */
+.f-ask { display: inline-flex; align-items: center; gap: 7px; font: 600 13.5px var(--sans); color: var(--brass-2); background: none; border: 0; padding: 0; cursor: pointer; }
+.f-ask .allo-dot { width: 20px; height: 20px; font-size: 10px; }
+.f-ask:hover { text-decoration: underline; text-underline-offset: 4px; }

@@ -88,7 +88,9 @@
       cover(p) +
       '<h3 class="f-title">' + esc(p.headline) + '</h3>' +
       '<p class="f-sum">' + esc(p.summary) + '</p>' +
-      '<footer class="f-foot"><span class="f-tags">' + (p.tags || []).map(function (x) { return '#' + esc(x); }).join(' ') + '</span>' + link + '</footer>' +
+      '<footer class="f-foot"><span class="f-tags">' + (p.tags || []).map(function (x) { return '#' + esc(x); }).join(' ') + '</span>' +
+        (p.url ? '<button class="f-ask only-private" type="button" data-allo-post="' + esc(p.id) + '"><span class="allo-dot" aria-hidden="true">A</span>Ask Allo</button>' : '') +
+        link + '</footer>' +
     '</article>';
   }
 
@@ -123,6 +125,11 @@
       });
     });
     render();
+    // feed.html#foryou opens on the "For you" tab (linked from the watchlist)
+    if (location.hash === '#foryou') {
+      var fy = $('.f-tabs button[data-filter="foryou"]');
+      if (fy) fy.click();
+    }
 
     // Right rail: what the feed is talking about
     var trend = $('#trending');
@@ -137,7 +144,9 @@
   // ---------- Dashboard preview ----------
   var prev = $('#feed-preview');
   if (prev) {
-    prev.innerHTML = posts.slice(0, 3).map(function (p) {
+    var free = document.documentElement.getAttribute('data-plan') === 'free';
+    var count = parseInt(prev.getAttribute(free ? 'data-count-free' : 'data-count'), 10) || 3;
+    prev.innerHTML = posts.slice(0, count).map(function (p) {
       var t = TYPES[p.type] || TYPES.markets;
       return '<a class="f-mini" href="feed.html">' +
         '<span class="f-av" style="--c:' + t.color + '">' + esc(String(p.ticker).slice(0, 2)) + '</span>' +

@@ -6,6 +6,8 @@ It reads the latest headlines and prices and rewrites two files the website read
 
   js/feed-data.js    window.TA_FEED     news feed posts
   js/market-data.js  window.TA_MARKETS  market overview prices
+  js/symbols-data.js window.TA_SYMBOLS  everything searchable (shares, ETFs, coins, metals)
+                                       with its latest price, for search and watchlists
 
 Sources
   News    Public RSS headlines from CNBC, ABC News (Business), Motley Fool Australia,
@@ -37,12 +39,13 @@ import xml.etree.ElementTree as ET
 ROOT = os.environ.get("TA_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED_JS = os.path.join(ROOT, "js", "feed-data.js")
 MARKETS_JS = os.path.join(ROOT, "js", "market-data.js")
+SYMBOLS_JS = os.path.join(ROOT, "js", "symbols-data.js")
 
 USER_AGENT = "Mozilla/5.0 (compatible; news-reader/2.0)"
 MAX_POSTS = 80           # posts kept in the feed
 MAX_AGE_HOURS = 72       # older posts drop off
 PER_SOURCE = 12          # newest items taken from each feed per run
-MAX_PRICE_LOOKUPS = 40   # Yahoo lookups per run (one per symbol), kept polite
+MAX_PRICE_LOOKUPS = 260  # Yahoo lookups per run (one per symbol, ~1 minute), kept polite
 
 # ---------------------------------------------------------------- sources
 
@@ -169,6 +172,24 @@ METALS = [(re.compile(r"\bsilver\b", re.I), "XAG", "Silver", "SI=F"),
 FINANCE = re.compile(r"\b(shares?|stocks?|markets?|investors?|investing|invest|prices?|profits?|earnings|revenue|dividends?|"
                      r"banks?|banking|compan(y|ies)|billion|million|ASX|Wall Street|Nasdaq|S&P|Dow|economy|IPO|listing|valuation|"
                      r"funds?|merger|acquisition|takeover|CEO|tariffs?|bonds?|super|superannuation|property|housing)\b|\$\d", re.I)
+
+
+def symbol_universe():
+    """Everything people can search for and watch: (ticker, name, kind, exchange, quote symbol or coin id)."""
+    out, seen = [], set()
+    for _, t, n, q in COMPANIES:
+        if t in seen:
+            continue
+        seen.add(t)
+        out.append((t, n, "stock", "ASX" if q.endswith(".AX") else "US", q))
+    for t, (n, q) in ETFS.items():
+        out.append((t, n, "etf", "ASX" if q.endswith(".AX") else "US", q))
+    for _, t, n, cid in COINS:
+        out.append((t, n, "crypto", "Crypto", cid))
+    for _, t, n, q in METALS:
+        out.append((t, n, "metal", "Metal", q))
+    return out
+
 
 # Broad topics for stories that aren't about one holding.
 TOPICS = [
@@ -430,6 +451,8 @@ def main():
     # ---- prices: market overview first, then the holdings the feed mentions
     wanted = [m["symbol"] for m in MARKETS if m.get("symbol")]
     wanted += [p["quote"] for p in feed if p.get("quote")]
+    universe = symbol_universe()
+    wanted += [q for _, _, kind, _, q in universe if kind != "crypto"]
     lookups = list(dict.fromkeys(wanted))[:MAX_PRICE_LOOKUPS]
     quotes = {}
     for s in lookups:
@@ -441,6 +464,7 @@ def main():
 
     coin_ids = [m["coin"] for m in MARKETS if m.get("coin")]
     coin_ids += [COIN_IDS.get(p["ticker"]) for p in feed if p["type"] == "crypto"]
+    coin_ids += [cid for _, _, kind, _, cid in universe if kind == "crypto"]
     coins = coingecko_prices(coin_ids)
     log("CoinGecko prices: %d" % len(coins))
 
@@ -471,6 +495,21 @@ def main():
             "updated": iso(started), "sample": False, "credits": CREDITS_MARKETS, "items": items,
         })
         log("Markets written: %d items" % len(items))
+        changed = True
+
+    symbols = []
+    for t, n, kind, exch, q in universe:
+        quote = coins.get(q) if kind == "crypto" else quotes.get(q)
+        item = {"t": t, "n": n, "k": kind, "x": exch, "cur": "A$" if exch == "ASX" else "US$"}
+        if quote:
+            item["p"] = round(quote["price"], 4 if quote["price"] < 1 else 2)
+            item["c"] = quote["change"]
+        symbols.append(item)
+    if any("p" in i for i in symbols):
+        write_js(SYMBOLS_JS, "TA_SYMBOLS", "searchable symbols with latest prices", {
+            "updated": iso(started), "sample": False, "credits": CREDITS_MARKETS, "items": symbols,
+        })
+        log("Symbols written: %d (%d priced)" % (len(symbols), sum(1 for i in symbols if "p" in i)))
         changed = True
 
     if not changed:

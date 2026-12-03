@@ -25,6 +25,9 @@
       e.preventDefault();
       try {
         sessionStorage.setItem('ta-boot', '1');
+        // Remember the plan picked at sign-up so the dashboard opens on it (until real accounts exist).
+        var plan = form.querySelector('[name=plan]:checked');
+        if (plan) localStorage.setItem('ta-plan', plan.value);
         var first = form.querySelector('[name=first_name]');
         if (first && first.value.trim()) sessionStorage.setItem('ta-name', first.value.trim().split(/\s+/)[0]);
       } catch (err) {}
