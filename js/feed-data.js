@@ -2,10 +2,155 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-03T05:12:10Z",
+ "updated": "2026-12-03T08:31:04Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html",
+   "type": "stock",
+   "ticker": "WMT",
+   "name": "Walmart",
+   "change": -0.56,
+   "headline": "Walmart picks former BlackRock Asia head to lead its Indian ecommerce company",
+   "summary": "Amazon and Flipkart are investing heavily to compete with the growing popularity of under-10-minute delivery startups in India and to remain relevant to customers",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html",
+   "published": "2026-12-03T08:24:59Z",
+   "tags": [
+    "WMT"
+   ],
+   "quote": "WMT"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/new-hazelmere-data-centre-project-rejected-amid-protest/107456086",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Data centre proposal 100m from homes rejected amid protest",
+   "summary": "A $337 million data centre in Perth's eastern suburbs has been rejected by planning officials due to its sheer size and potential impact on nearby residents, some of which live less than 100 metres away.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/new-hazelmere-data-centre-project-rejected-amid-protest/107456086",
+   "published": "2026-12-03T07:37:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+   "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the warning means for Bitcoin and Ethereum, and why researchers disagree over the risks.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "published": "2026-12-03T07:28:07Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/homestart-sa-records-jump-in-profts/107457328",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SA affordable homes scheme accused of 'harvesting profits'",
+   "summary": "The opposition accused the state government of using the HomeStart scheme as a \"cash cow\" amid soaring profit margins.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/homestart-sa-records-jump-in-profts/107457328",
+   "published": "2026-12-03T07:03:41Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "summary": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+   "published": "2026-12-03T06:46:21Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+   "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival",
+   "published": "2026-12-03T05:46:06Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -6.95,
+   "headline": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+   "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "published": "2026-12-03T05:45:09Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/03/5-asx-stocks-that-just-lost-favour-with-brokers/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 ASX stocks that just lost favour with brokers",
+   "summary": "Brokers have lowered their ratings on APA, JB Hi-Fi, Metcash, and other stocks this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/03/5-asx-stocks-that-just-lost-favour-with-brokers/",
+   "published": "2026-12-03T05:38:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "summary": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "published": "2026-12-03T05:14:43Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-03/nsw-fair-trading-investigating-splend-rideshare-driver-contracts/107448734",
    "type": "markets",
@@ -92,7 +237,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "NDQ",
    "name": "Betashares Nasdaq 100 ETF",
-   "change": 1.07,
+   "change": 1.1,
    "headline": "How I'd build a $50,000 ASX ETF portfolio for the next decade (including NDQ)",
    "summary": "Here's a ready-made portfolio to check out if you have money to invest.",
    "source": "Motley Fool Australia",
@@ -142,7 +287,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.81,
+   "change": 2.03,
    "headline": "Buy, hold, sell: MAAS Group, APA, BHP shares",
    "summary": "Let's check out some new ratings on ASX shares today.",
    "source": "Motley Fool Australia",
@@ -158,7 +303,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": 2.38,
+   "change": 1.96,
    "headline": "Instead of Westpac, I'd put my money into REA and these ASX shares",
    "summary": "Let's see why these shares could be better buys this month.",
    "source": "Motley Fool Australia",
@@ -174,7 +319,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -8.21,
+   "change": -8.39,
    "headline": "Why is the CSL share price sinking 7% today?",
    "summary": "The biotech giant's shares are having a tough session.",
    "source": "Motley Fool Australia",
@@ -222,7 +367,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 3.62,
+   "change": 2.99,
    "headline": "Indigenous site runs dry as Andrew Forrest's Fortescue seeks more water",
    "summary": "Billionaire Andrew Forrest's Solomon Hub faces handing out the biggest native title payout in history. But its roots are only burrowing deeper in WA's Pilbara region.",
    "source": "ABC News",
@@ -254,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NST",
    "name": "Northern Star",
-   "change": 4.63,
+   "change": 4.96,
    "headline": "Should I buy the shares of takeover target Northern Star?",
    "summary": "I think shareholders should consider what the business could be worth if it remains independent.",
    "source": "Motley Fool Australia",
@@ -302,7 +447,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.74,
+   "change": 0.69,
    "headline": "Is the Vanguard VAS ETF worth buying when CBA and BHP command such large weights?",
    "summary": "There is one aspect of this popular ASX ETF's portfolio that I think investors should pay closer attention to.",
    "source": "Motley Fool Australia",
@@ -367,7 +512,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 2.43,
+   "change": 3.91,
    "headline": "Why I think NextDC and Megaport shares are top buy-and-hold picks",
    "summary": "I've crunched the numbers on what their growing earnings could mean for shareholders.",
    "source": "Motley Fool Australia",
@@ -432,7 +577,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 1.69,
+   "change": 1.14,
    "headline": "Should I buy CBA shares or the VGS ETF?",
    "summary": "Commonwealth Bank of Australia (ASX: CBA) shares and Vanguard MSCI Index International Shares ETF (ASX: VGS) units are well worth …",
    "source": "Motley Fool Australia",
@@ -449,7 +594,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TPW",
    "name": "Temple & Webster",
-   "change": -0.14,
+   "change": -0.29,
    "headline": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
    "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.",
    "source": "Motley Fool Australia",
@@ -497,7 +642,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -6.95,
    "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
    "source": "Cointelegraph",
@@ -707,7 +852,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -6.95,
    "headline": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "source": "Cointelegraph",
@@ -998,7 +1143,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -6.95,
    "headline": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "source": "Cointelegraph",
@@ -1111,7 +1256,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.72,
+   "change": -6.63,
    "headline": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
    "source": "Cointelegraph",
@@ -1153,153 +1298,6 @@ window.TA_FEED = {
    "tags": [
     "Economy",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Macy's stock drops despite six straight quarters of comparable sales growth",
-   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "published": "2026-12-02T14:47:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.0,
-   "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-   "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "published": "2026-12-02T14:39:48Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-02T14:37:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Why crypto companies are rushing to get national bank status",
-   "summary": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-   "published": "2026-12-02T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-   "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-   "published": "2026-12-02T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Private companies added 76,000 jobs in November, close to expectations",
-   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "published": "2026-12-02T13:53:43Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-   "summary": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-   "published": "2026-12-02T13:45:23Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.47,
-   "headline": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-   "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
-   "published": "2026-12-02T13:30:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.47,
-   "headline": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-   "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-   "published": "2026-12-02T13:09:40Z",
-   "tags": [
-    "BTC",
-    "Crypto"
    ],
    "quote": null
   }
