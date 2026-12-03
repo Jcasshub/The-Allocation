@@ -2,10 +2,270 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-03T11:24:21Z",
+ "updated": "2026-12-03T14:14:07Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "published": "2026-12-03T14:10:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Our top 10 things to watch in the stock market Thursday",
+   "summary": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "published": "2026-12-03T14:05:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": 0.23,
+   "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+   "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+   "published": "2026-12-03T14:00:01Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Sequoia backs new crypto trading platform Twilight",
+   "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+   "published": "2026-12-03T14:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Buffett's best advice for most individual investors",
+   "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+   "published": "2026-12-03T13:46:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto teams set timelines for quantum defenses after NSA warning",
+   "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+   "published": "2026-12-03T13:46:01Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+   "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+   "published": "2026-12-03T13:45:02Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "change": -1.09,
+   "headline": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-03T13:41:28Z",
+   "tags": [
+    "CRM"
+   ],
+   "quote": "CRM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": -0.07,
+   "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+   "summary": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
+   "published": "2026-12-03T13:40:08Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.0,
+   "headline": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
+   "summary": "Here are Thursday's biggest calls on Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+   "published": "2026-12-03T13:23:15Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+   "summary": "Your day-ahead look for Dec. 3, 2026",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+   "published": "2026-12-03T12:38:49Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+   "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster…",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+   "published": "2026-12-03T12:10:56Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -10.32,
+   "headline": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+   "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk",
+   "published": "2026-12-03T12:02:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -10.32,
+   "headline": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+   "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+   "published": "2026-12-03T11:48:26Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Sweeping cuts, lower tax collection in mid-year budget update",
+   "summary": "Treasurer Jim Chalmers will hand down the mid-year budget later this month, in what he describes as a \"difficult period\" for the economy.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
+   "published": "2026-12-03T11:30:00Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -10.32,
+   "headline": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+   "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+   "published": "2026-12-03T11:23:21Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
    "type": "crypto",
@@ -59,7 +319,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Bitcoin plunges 11% as quantum security worries grow",
    "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
    "source": "CNBC",
@@ -124,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
    "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
    "source": "CoinDesk",
@@ -158,7 +418,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
    "summary": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
    "source": "CoinDesk",
@@ -191,7 +451,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
    "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
    "source": "Cointelegraph",
@@ -288,7 +548,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "summary": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
    "source": "CoinDesk",
@@ -823,7 +1083,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
    "source": "Cointelegraph",
@@ -1033,7 +1293,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.58,
+   "change": -10.32,
    "headline": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "source": "Cointelegraph",
@@ -1042,264 +1302,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-   "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "published": "2026-12-02T19:48:01Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "published": "2026-12-02T19:41:58Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic gives the encryption industry a scare. What investors need to know",
-   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "published": "2026-12-02T19:35:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
-   "summary": "Jenny Van Leeuwen Harrington names three stocks she believes can weather market uncertainty.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
-   "published": "2026-12-02T19:29:56Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-   "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-   "published": "2026-12-02T19:20:34Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "A pullback gives us a chance to buy more of this rallying retail stock",
-   "summary": "We thought we had missed our chance to get back in, but a little patience has paid off.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
-   "published": "2026-12-02T19:15:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "South Korean parliament passes bill delaying crypto tax until 2029",
-   "summary": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
-   "published": "2026-12-02T19:13:27Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The 'VIX' just did something it hasn't done in 40 years",
-   "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-   "published": "2026-12-02T19:11:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.0,
-   "headline": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-   "summary": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-   "published": "2026-12-02T18:57:56Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Households could pay hundreds more on annual power bills as data centres surge",
-   "summary": "Households could be slugged hundreds of dollars more in power bills by 2030 if an explosion of data centres across the country continues, according to new economic modelling.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
-   "published": "2026-12-02T18:22:23Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Builders say 'insane' red tape making housing more expensive",
-   "summary": "A tangle of local, state and territory regulations could be costing the construction industry more than $2 billion annually and making house building harder, according to a report calling for a single national market.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146",
-   "published": "2026-12-02T18:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
-   "summary": "Holiday spending hit records, but deal-conscious shoppers are separating retail winners from laggards, analysts say.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
-   "published": "2026-12-02T17:54:59Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.0,
-   "headline": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-   "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "published": "2026-12-02T17:44:52Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Frozen USD1 from Binance hack returned to exchange",
-   "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
-   "published": "2026-12-02T17:41:57Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-   "summary": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-   "published": "2026-12-02T17:35:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
-   "summary": "Sandisk shares have fallen more than 70% from their June peak, but signs of improving momentum suggest the stock could be poised for a rebound.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
-   "published": "2026-12-02T17:34:55Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
