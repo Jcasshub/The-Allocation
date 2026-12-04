@@ -2,16 +2,165 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T09:13:12Z",
+ "updated": "2026-12-04T11:01:43Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -9.92,
+   "headline": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+   "summary": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+   "published": "2026-12-04T11:01:10Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -3.36,
+   "headline": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+   "summary": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+   "published": "2026-12-04T11:00:12Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -3.36,
+   "headline": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+   "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
+   "published": "2026-12-04T10:54:21Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+   "summary": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+   "published": "2026-12-04T10:45:01Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+   "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+   "published": "2026-12-04T10:27:10Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "published": "2026-12-04T09:46:44Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+   "type": "crypto",
+   "ticker": "HYPE",
+   "name": "Hyperliquid",
+   "change": 4.12,
+   "headline": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+   "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+   "published": "2026-12-04T09:41:21Z",
+   "tags": [
+    "HYPE",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Hardware wallet implants may share a source, Mark Karpelès says",
+   "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
+   "published": "2026-12-04T09:40:24Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+   "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+   "published": "2026-12-04T09:07:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.75,
+   "change": -3.36,
    "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
    "source": "Cointelegraph",
@@ -28,7 +177,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.33,
+   "change": 2.89,
    "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
    "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
    "source": "Cointelegraph",
@@ -175,7 +324,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -8.32,
+   "change": -7.44,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -192,7 +341,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.75,
+   "change": -3.36,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -225,7 +374,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.75,
+   "change": -3.36,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -725,7 +874,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.75,
+   "change": -3.36,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -1098,7 +1247,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.75,
+   "change": -3.36,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -1155,153 +1304,6 @@ window.TA_FEED = {
    "published": "2026-12-03T18:00:00Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/04/woolworths-and-2-other-asx-shares-warren-buffett-would-have-bought/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.0,
-   "headline": "Woolworths and 2 other ASX shares Warren Buffett would have bought",
-   "summary": "The Oracle of Omaha leaves behind key investment philosophy which can help guide investors for decades.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/04/woolworths-and-2-other-asx-shares-warren-buffett-would-have-bought/",
-   "published": "2026-12-03T17:30:00Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Who gets paid when stablecoins reach Jamaica?",
-   "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica",
-   "published": "2026-12-03T17:21:49Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -8.75,
-   "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-   "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-   "published": "2026-12-03T17:03:38Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -8.75,
-   "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-   "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
-   "published": "2026-12-03T16:54:43Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "type": "metal",
-   "ticker": "XAU",
-   "name": "Gold",
-   "change": -2.85,
-   "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "published": "2026-12-03T16:51:57Z",
-   "tags": [
-    "Gold",
-    "Metals"
-   ],
-   "quote": "GC=F"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": 0.04,
-   "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "published": "2026-12-03T16:47:06Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
-   "type": "stock",
-   "ticker": "MU",
-   "name": "Micron",
-   "change": 5.78,
-   "headline": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
-   "published": "2026-12-03T16:28:39Z",
-   "tags": [
-    "MU"
-   ],
-   "quote": "MU"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html",
-   "type": "stock",
-   "ticker": "BRK.B",
-   "name": "Berkshire Hathaway",
-   "change": -0.26,
-   "headline": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
-   "summary": "Josh Brown and Sean Russo examine Berkshire Hathaway after Warren Buffett's death, including Q3 results, buybacks and key technical risk levels.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html",
-   "published": "2026-12-03T16:13:23Z",
-   "tags": [
-    "BRK.B"
-   ],
-   "quote": "BRK-B"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-   "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-   "published": "2026-12-03T16:07:28Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
