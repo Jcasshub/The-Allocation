@@ -2,16 +2,148 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T04:18:56Z",
+ "updated": "2026-12-04T06:04:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "published": "2026-12-04T06:03:37Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-04T06:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+   "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+   "published": "2026-12-04T05:50:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/developer-landmark-closer-getting-answers-to-missing-deposits/107462628",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Developer closer to finding out where millions in missing deposits went",
+   "summary": "Developer Landmark alleges only part of the deposits held in trust from almost 300 buyers were transferred to other lawyers as directed after the company changed firms.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/developer-landmark-closer-getting-answers-to-missing-deposits/107462628",
+   "published": "2026-12-04T05:09:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+   "published": "2026-12-04T04:57:36Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+   "type": "crypto",
+   "ticker": "XRP",
+   "name": "XRP",
+   "change": -7.67,
+   "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+   "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+   "published": "2026-12-04T04:53:55Z",
+   "tags": [
+    "XRP",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -9.39,
+   "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+   "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+   "published": "2026-12-04T04:52:59Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 0.0,
+   "headline": "Woolworths database breached by cyber criminals",
+   "summary": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+   "published": "2026-12-04T04:20:18Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
   {
    "id": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -28,7 +160,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TWE",
    "name": "Treasury Wine Estates",
-   "change": 1.18,
+   "change": 0.78,
    "headline": "What does this French billionaire see in Treasury Wine Estates?",
    "summary": "Can Treasury outperform the struggling wine sector?",
    "source": "Motley Fool Australia",
@@ -141,7 +273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.53,
+   "change": 1.35,
    "headline": "Do I rate WiseTech Global and Xero shares as high conviction buys?",
    "summary": "I've been taking a closer look at how these two businesses could become more profitable over the coming years.",
    "source": "Motley Fool Australia",
@@ -253,7 +385,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.7,
+   "change": 1.04,
    "headline": "CBA or Macquarie shares: Where would I invest $10,000 today?",
    "summary": "Which of these powerhouses would I buy? Let's find out.",
    "source": "Motley Fool Australia",
@@ -285,7 +417,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -0.61,
+   "change": -0.56,
    "headline": "3 ASX shares, including BHP, I would be comfortable holding until retirement",
    "summary": "I've been looking at businesses that I believe could still have plenty of growth ahead of them in 20 years.",
    "source": "Motley Fool Australia",
@@ -301,7 +433,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.91,
+   "change": 0.0,
    "headline": "Breaking: Woolworths misled customers with fake discounts, court finds",
    "summary": "Federal court judge Michael O'Bryan has found that Woolworths misled shoppers with fake discounts because the products were not sold at a higher price for a reasonable period.",
    "source": "ABC News",
@@ -317,7 +449,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 3.18,
+   "change": 3.05,
    "headline": "Is the CSL share price good value after its 8% drop?",
    "summary": "I think there are a few things investors should consider before writing off the biotechnology giant.",
    "source": "Motley Fool Australia",
@@ -398,7 +530,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.31,
+   "change": 0.42,
    "headline": "Qantas shares: The recovery story is compelling, but what could go wrong from here?",
    "summary": "Qantas shares have rebounded 17% from the latest October-low.",
    "source": "Motley Fool Australia",
@@ -431,7 +563,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 1.42,
+   "change": 1.2,
    "headline": "Wesfarmers shares: I looked at the bull and the bear case, and here is where I stand",
    "summary": "Can Wesfarmers overcome the latest inflation headwinds?",
    "source": "Motley Fool Australia",
@@ -479,7 +611,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 7.12,
+   "change": 8.02,
    "headline": "Brokers name 3 ASX shares to buy (including Zip Co)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -511,7 +643,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -577,7 +709,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TCL",
    "name": "Transurban",
-   "change": 2.07,
+   "change": 1.93,
    "headline": "Why I'd buy Transurban and these ASX dividend shares for income",
    "summary": "Looking for an income boost? These shares offer generous yields.",
    "source": "Motley Fool Australia",
@@ -707,7 +839,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 7.12,
+   "change": 8.02,
    "headline": "Zip shares: Would I buy amid its US demerger plans?",
    "summary": "Is Zip a buy now or should investors wait until later?",
    "source": "Motley Fool Australia",
@@ -740,7 +872,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.7,
+   "change": 1.04,
    "headline": "CommBank boss says fall in house prices makes market more sustainable",
    "summary": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
    "source": "ABC News",
@@ -884,7 +1016,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -917,7 +1049,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.91,
+   "change": 0.0,
    "headline": "Woolworths shoppers left empty-handed by container giveaway",
    "summary": "The supermarket has been warned it might have broken \"bait advertising\" laws after promising popular food containers in exchange for shopping credits then failing to order enough.",
    "source": "ABC News",
@@ -950,7 +1082,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.91,
+   "change": 0.0,
    "headline": "Woolworths and 2 other ASX shares Warren Buffett would have bought",
    "summary": "The Oracle of Omaha leaves behind key investment philosophy which can help guide investors for decades.",
    "source": "Motley Fool Australia",
@@ -982,7 +1114,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
    "source": "CoinDesk",
@@ -999,7 +1131,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
    "source": "Cointelegraph",
@@ -1016,7 +1148,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.55,
+   "change": -2.71,
    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
    "source": "CNBC",
@@ -1113,7 +1245,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -12.48,
+   "change": -9.39,
    "headline": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
    "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
    "source": "CoinDesk",
@@ -1172,134 +1304,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Our top 10 things to watch in the stock market Thursday",
-   "summary": "Cybersecurity concerns are crushing bitcoin and hurting the stock market.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "published": "2026-12-03T14:05:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": -1.98,
-   "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-   "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-   "published": "2026-12-03T14:00:01Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Sequoia backs new crypto trading platform Twilight",
-   "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "published": "2026-12-03T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Buffett's best advice for most individual investors",
-   "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-   "published": "2026-12-03T13:46:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
-   "published": "2026-12-03T13:46:01Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "summary": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "published": "2026-12-03T13:45:02Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "change": -4.93,
-   "headline": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-03T13:41:28Z",
-   "tags": [
-    "CRM"
-   ],
-   "quote": "CRM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -1.17,
-   "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-   "summary": "Warren Buffett's unlikely bet on Apple made the legendary investor a cool $150 billion, making it one of his most memorable moves.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
-   "published": "2026-12-03T13:40:08Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
   }
  ]
 };
