@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T07:26:24Z",
+ "updated": "2026-12-04T09:13:12Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -8.75,
+   "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
+   "published": "2026-12-04T07:52:32Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
    "type": "crypto",
@@ -158,7 +175,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -6.23,
+   "change": -8.32,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -175,7 +192,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -208,7 +225,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -708,7 +725,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -1081,7 +1098,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -1179,7 +1196,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
    "source": "CoinDesk",
@@ -1196,7 +1213,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -8.8,
+   "change": -8.75,
    "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
    "source": "Cointelegraph",
@@ -1286,22 +1303,6 @@ window.TA_FEED = {
    "published": "2026-12-03T16:07:28Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-   "summary": "",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-   "published": "2026-12-03T16:00:00Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
