@@ -2,16 +2,263 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T12:07:22Z",
+ "updated": "2026-12-04T14:22:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "published": "2026-12-04T14:22:36Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Our top 10 things to watch in the stock market Friday",
+   "summary": "The November jobs report came in shockingly weak.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "published": "2026-12-04T14:20:33Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "published": "2026-12-04T14:13:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
+   "summary": "SpaceX's shares could nearly double as it takes more steps toward sending critical data center infrastructure to space, according to Bernstein.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+   "published": "2026-12-04T14:10:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-04T14:01:45Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+   "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+   "published": "2026-12-04T14:00:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "published": "2026-12-04T13:57:27Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
+   "summary": "The chipmaker had been in talks to build the factory, as it faces growing pressure from the ‌Trump administration to expand U.S. manufacturing or face tariffs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+   "published": "2026-12-04T13:53:11Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+   "type": "crypto",
+   "ticker": "HYPE",
+   "name": "Hyperliquid",
+   "change": 2.59,
+   "headline": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+   "published": "2026-12-04T13:49:00Z",
+   "tags": [
+    "HYPE",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "summary": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "published": "2026-12-04T13:39:52Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+   "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+   "published": "2026-12-04T13:32:32Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/05/ive-calculated-how-much-superannuation-youd-need-to-retire-on-56000-per-year-heres-what-i-found/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "I've calculated how much superannuation you'd need to retire on $56,000 per year. Here's what I found",
+   "summary": "I've run a case few scenarios.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/05/ive-calculated-how-much-superannuation-youd-need-to-retire-on-56000-per-year-heres-what-i-found/",
+   "published": "2026-12-04T13:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 1.17,
+   "headline": "BlackRock says L2 fee sharing may improve Ether value accrual",
+   "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
+   "published": "2026-12-04T13:01:00Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": -1.41,
+   "headline": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+   "summary": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
+   "published": "2026-12-04T12:38:40Z",
+   "tags": [
+    "AMZN",
+    "Crypto"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+   "summary": "Your day-ahead look for Dec. 4, 2026",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+   "published": "2026-12-04T12:17:26Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "source": "CNBC",
@@ -44,7 +291,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
    "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
    "source": "CoinDesk",
@@ -61,7 +308,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
    "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
    "source": "CNBC",
@@ -78,7 +325,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
    "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
    "source": "CoinDesk",
@@ -112,7 +359,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
    "summary": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
    "source": "CoinDesk",
@@ -129,7 +376,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
    "source": "Cointelegraph",
@@ -211,7 +458,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 7.84,
+   "change": 2.59,
    "headline": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
    "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
    "source": "CoinDesk",
@@ -260,7 +507,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
    "source": "Cointelegraph",
@@ -277,7 +524,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.22,
+   "change": 1.17,
    "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
    "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
    "source": "Cointelegraph",
@@ -424,7 +671,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -5.75,
+   "change": -6.29,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -441,7 +688,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -474,7 +721,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -974,7 +1221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -1.88,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -1067,248 +1314,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": "COIN"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/wires-wildlife-carers-warn-of-illegal-possum-removal-businesses/107417756",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Sydney residents pressured into paying thousands for possum removal",
-   "summary": "Some residents have fallen victim to unlawful and costly possum removal and pressured into paying more than $5,000 for services that include so-called possum repellent spray that is ineffective.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/wires-wildlife-carers-warn-of-illegal-possum-removal-businesses/107417756",
-   "published": "2026-12-03T21:05:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.76,
-   "headline": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
-   "summary": "Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "published": "2026-12-03T21:02:00Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-   "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-   "published": "2026-12-03T20:59:41Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-   "type": "stock",
-   "ticker": "CRWD",
-   "name": "CrowdStrike",
-   "change": 13.53,
-   "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-   "summary": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-   "published": "2026-12-03T20:31:42Z",
-   "tags": [
-    "CRWD"
-   ],
-   "quote": "CRWD"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/04/5-things-to-watch-on-the-asx-200-on-friday-04-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Friday",
-   "summary": "The market looks set to continue its positive run on Friday.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/04/5-things-to-watch-on-the-asx-200-on-friday-04-december-2026/",
-   "published": "2026-12-03T20:31:36Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.76,
-   "headline": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
-   "summary": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
-   "published": "2026-12-03T20:30:00Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/04/zip-shares-would-i-buy-amid-its-us-demerger-plans/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": 8.02,
-   "headline": "Zip shares: Would I buy amid its US demerger plans?",
-   "summary": "Is Zip a buy now or should investors wait until later?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/04/zip-shares-would-i-buy-amid-its-us-demerger-plans/",
-   "published": "2026-12-03T20:30:00Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.76,
-   "headline": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-   "summary": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
-   "published": "2026-12-03T20:19:09Z",
-   "tags": [
-    "NVDA",
-    "Crypto"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 1.04,
-   "headline": "CommBank boss says fall in house prices makes market more sustainable",
-   "summary": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
-   "published": "2026-12-03T19:59:51Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Australia faces uphill battle to loosen China's critical minerals grip",
-   "summary": "The Australian and US governments have promised $6 billion for new critical minerals projects in Australia but there are questions about how much has actually been delivered.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
-   "published": "2026-12-03T19:30:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "published": "2026-12-03T19:08:31Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Forestry plan hailed as 'the biggest nature commitment in NSW history'",
-   "summary": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/nsw-labor-commits-to-ending-native-forest-logging-by-2030/107456852",
-   "published": "2026-12-03T19:07:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -1.41,
-   "headline": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-   "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-   "published": "2026-12-03T19:02:13Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-   "summary": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-   "published": "2026-12-03T18:49:01Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Billionaire family offices bet on robotics startups outside the U.S.",
-   "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-   "published": "2026-12-03T18:33:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
