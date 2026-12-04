@@ -2,10 +2,107 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T21:54:54Z",
+ "updated": "2026-12-04T22:57:04Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "published": "2026-12-04T22:49:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -14.37,
+   "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+   "published": "2026-12-04T22:46:06Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/05/a-step-by-step-guide-to-turning-20000-into-250000-with-asx-shares/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "A step by step guide to turning $20,000 into $250,000 with ASX shares",
+   "summary": "It might not be as hard as you think to build this sort of wealth.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/05/a-step-by-step-guide-to-turning-20000-into-250000-with-asx-shares/",
+   "published": "2026-12-04T22:38:16Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/05/where-i-would-invest-10000-in-asx-200-shares-in-december/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Where I would invest $10,000 in ASX 200 shares in December",
+   "summary": "These shares could be worth considering this month.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/05/where-i-would-invest-10000-in-asx-200-shares-in-december/",
+   "published": "2026-12-04T22:32:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/05/2-asx-blue-chip-shares-offering-large-dividend-yields-4/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX blue-chip shares offering large dividend yields",
+   "summary": "These large stocks have exceptional dividend yields.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/05/2-asx-blue-chip-shares-offering-large-dividend-yields-4/",
+   "published": "2026-12-04T22:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-04T22:28:34Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
    "type": "stock",
@@ -108,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -141,7 +238,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -12.29,
+   "change": -18.91,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -191,7 +288,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -224,7 +321,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -563,7 +660,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
    "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
    "source": "Cointelegraph",
@@ -580,7 +677,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
    "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
    "source": "CoinDesk",
@@ -597,7 +694,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.16,
+   "change": 1.3,
    "headline": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
    "summary": "Bitcoin’s latest sell-off shows how quickly fears about advances in artificial intelligence and cryptography can undermine confidence in digital assets.",
    "source": "CNBC",
@@ -646,7 +743,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
    "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
    "source": "Cointelegraph",
@@ -728,7 +825,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -8.11,
+   "change": -13.81,
    "headline": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
    "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
    "source": "CoinDesk",
@@ -877,7 +974,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": -4.19,
+   "change": -8.12,
    "headline": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
    "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
    "source": "Cointelegraph",
@@ -959,7 +1056,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -8.11,
+   "change": -13.81,
    "headline": "BlackRock says L2 fee sharing may improve Ether value accrual",
    "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
    "source": "Cointelegraph",
@@ -1009,7 +1106,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "source": "CNBC",
@@ -1042,7 +1139,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
    "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
    "source": "CoinDesk",
@@ -1059,7 +1156,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
    "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
    "source": "CNBC",
@@ -1076,7 +1173,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
    "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
    "source": "CoinDesk",
@@ -1110,7 +1207,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
    "summary": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
    "source": "CoinDesk",
@@ -1127,7 +1224,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.38,
+   "change": -14.37,
    "headline": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
    "source": "Cointelegraph",
@@ -1209,7 +1306,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": -4.19,
+   "change": -8.12,
    "headline": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
    "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
    "source": "CoinDesk",
@@ -1218,104 +1315,6 @@ window.TA_FEED = {
    "tags": [
     "HYPE",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hardware wallet implants may share a source, Mark Karpelès says",
-   "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
-   "published": "2026-12-04T09:40:24Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-   "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-   "published": "2026-12-04T09:07:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -10.38,
-   "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
-   "published": "2026-12-04T07:52:32Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -8.11,
-   "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-   "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
-   "published": "2026-12-04T07:17:55Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-   "published": "2026-12-04T06:48:07Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-   "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-   "published": "2026-12-04T06:19:31Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
