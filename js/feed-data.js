@@ -2,10 +2,125 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T14:22:50Z",
+ "updated": "2026-12-04T16:05:58Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Connecticut attorney general asks Yale to disclose prediction market ties",
+   "summary": "Connecticut Attorney General William Tong urged Yale to disclose prediction market holdings and avoid investments in companies he said violate state law.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+   "published": "2026-12-04T16:03:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -6.74,
+   "headline": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+   "published": "2026-12-04T16:00:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+   "summary": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity changes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+   "published": "2026-12-04T15:35:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
+   "summary": "Caterpillar's shares are trading far below their 52-week high, but the fundamentals remain strong, according to Jefferies.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "published": "2026-12-04T15:19:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+   "summary": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+   "published": "2026-12-04T15:18:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+   "summary": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+   "published": "2026-12-04T15:15:11Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -3.89,
+   "headline": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+   "published": "2026-12-04T15:10:31Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
    "type": "markets",
@@ -77,7 +192,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.76,
+   "change": -8.6,
    "headline": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -143,7 +258,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 2.59,
+   "change": -5.4,
    "headline": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
    "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.",
    "source": "Cointelegraph",
@@ -160,7 +275,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.76,
+   "change": -8.6,
    "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
    "summary": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
    "source": "CNBC",
@@ -208,7 +323,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.17,
+   "change": -3.89,
    "headline": "BlackRock says L2 fee sharing may improve Ether value accrual",
    "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
    "source": "Cointelegraph",
@@ -225,7 +340,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -1.41,
+   "change": -2.13,
    "headline": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
    "summary": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.",
    "source": "Cointelegraph",
@@ -258,7 +373,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "source": "CNBC",
@@ -291,7 +406,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
    "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
    "source": "CoinDesk",
@@ -308,7 +423,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
    "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
    "source": "CNBC",
@@ -325,7 +440,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
    "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
    "source": "CoinDesk",
@@ -342,7 +457,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -9.92,
+   "change": -4.3,
    "headline": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
    "summary": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
    "source": "CoinDesk",
@@ -359,7 +474,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
    "summary": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
    "source": "CoinDesk",
@@ -376,7 +491,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
    "source": "Cointelegraph",
@@ -458,7 +573,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 2.59,
+   "change": -5.4,
    "headline": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
    "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
    "source": "CoinDesk",
@@ -507,7 +622,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
    "source": "Cointelegraph",
@@ -524,7 +639,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.17,
+   "change": -3.89,
    "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
    "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
    "source": "Cointelegraph",
@@ -671,7 +786,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -6.29,
+   "change": -10.05,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -688,7 +803,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -721,7 +836,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.88,
+   "change": -6.74,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -786,7 +901,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 1.72,
+   "change": -0.47,
    "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
    "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
    "source": "CNBC",
@@ -835,7 +950,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.76,
+   "change": -8.6,
    "headline": "Jensen Huang testimony shows national security commitment, Nvidia says",
    "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
    "source": "CNBC",
@@ -915,7 +1030,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 0.04,
+   "change": -3.12,
    "headline": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
    "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
    "source": "CNBC",
@@ -1124,7 +1239,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.76,
+   "change": -8.6,
    "headline": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
    "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
    "source": "Cointelegraph",
@@ -1173,7 +1288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.76,
+   "change": -8.6,
    "headline": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
    "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
    "source": "CNBC",
@@ -1199,121 +1314,6 @@ window.TA_FEED = {
     "ZIP"
    ],
    "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-   "summary": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
-   "published": "2026-12-03T21:58:24Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.88,
-   "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-   "published": "2026-12-03T21:42:27Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic rises 8%, closing above $111.50 debut price",
-   "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-   "published": "2026-12-03T21:40:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": 0.04,
-   "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "published": "2026-12-03T21:37:14Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "The big November jobs report will be released Friday. Here's what to expect",
-   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "published": "2026-12-03T21:28:10Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/04/why-id-buy-transurban-and-these-asx-dividend-shares-for-income/",
-   "type": "stock",
-   "ticker": "TCL",
-   "name": "Transurban",
-   "change": 1.93,
-   "headline": "Why I'd buy Transurban and these ASX dividend shares for income",
-   "summary": "Looking for an income boost? These shares offer generous yields.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/04/why-id-buy-transurban-and-these-asx-dividend-shares-for-income/",
-   "published": "2026-12-03T21:25:23Z",
-   "tags": [
-    "TCL"
-   ],
-   "quote": "TCL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": -9.92,
-   "headline": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-   "summary": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
-   "published": "2026-12-03T21:09:19Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
   }
  ]
 };
