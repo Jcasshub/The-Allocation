@@ -2,10 +2,94 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T11:01:43Z",
+ "updated": "2026-12-04T12:07:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.14,
+   "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "published": "2026-12-04T12:04:29Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+   "summary": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+   "published": "2026-12-04T11:57:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.14,
+   "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "published": "2026-12-04T11:55:07Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.14,
+   "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "published": "2026-12-04T11:52:59Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.14,
+   "headline": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+   "summary": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+   "published": "2026-12-04T11:20:46Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
    "type": "stock",
@@ -28,7 +112,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
    "summary": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
    "source": "CoinDesk",
@@ -45,7 +129,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
    "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
    "source": "Cointelegraph",
@@ -70,6 +154,22 @@ window.TA_FEED = {
    "published": "2026-12-04T10:45:01Z",
    "tags": [
     "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "published": "2026-12-04T10:35:14Z",
+   "tags": [
+    "Markets"
    ],
    "quote": null
   },
@@ -111,7 +211,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 4.12,
+   "change": 7.84,
    "headline": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
    "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
    "source": "CoinDesk",
@@ -160,7 +260,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
    "source": "Cointelegraph",
@@ -177,7 +277,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.89,
+   "change": 3.22,
    "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
    "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
    "source": "Cointelegraph",
@@ -324,7 +424,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -7.44,
+   "change": -5.75,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -341,7 +441,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -374,7 +474,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -874,7 +974,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.36,
+   "change": -2.14,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -1206,104 +1306,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
    "published": "2026-12-03T18:33:23Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/pedro-pascal-and-the-music-behind-behemoth/107440272",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Learning the cello 'hell and heaven' for Pedro Pascal in Behemoth!",
-   "summary": "Pedro Pascal, director Tony Gilroy and composer Emily Bear share what it was like making music the star in the new film Behemoth!.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/pedro-pascal-and-the-music-behind-behemoth/107440272",
-   "published": "2026-12-03T18:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-   "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-   "published": "2026-12-03T18:27:37Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -3.36,
-   "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-   "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
-   "published": "2026-12-03T18:06:57Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": 8.71,
-   "headline": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
-   "summary": "IBM's security software, enterprise ties and quantum investments could position it to benefit as post-quantum cryptography adoption accelerates.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
-   "published": "2026-12-03T18:06:39Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.0,
-   "headline": "Woolworths shoppers left empty-handed by container giveaway",
-   "summary": "The supermarket has been warned it might have broken \"bait advertising\" laws after promising popular food containers in exchange for shopping credits then failing to order enough.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752",
-   "published": "2026-12-03T18:00:00Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Australia 'flirting with recession' but some feel they're already in one",
-   "summary": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment. Are these signs of a recession that Australia is about to have?",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
-   "published": "2026-12-03T18:00:00Z",
-   "tags": [
-    "Rates",
     "Markets"
    ],
    "quote": null
