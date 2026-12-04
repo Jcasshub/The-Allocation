@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-04T06:04:21Z",
+ "updated": "2026-12-04T07:26:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -1.33,
+   "headline": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
+   "published": "2026-12-04T07:17:55Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+   "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+   "published": "2026-12-04T06:48:07Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+   "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+   "published": "2026-12-04T06:19:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+   "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+   "published": "2026-12-04T06:05:43Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "type": "markets",
@@ -93,7 +158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "XRP",
    "name": "XRP",
-   "change": -7.67,
+   "change": -6.23,
    "headline": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
    "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
    "source": "CoinDesk",
@@ -110,7 +175,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
    "source": "Cointelegraph",
@@ -143,7 +208,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
    "source": "CoinDesk",
@@ -643,7 +708,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -1016,7 +1081,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -1114,7 +1179,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
    "source": "CoinDesk",
@@ -1131,7 +1196,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -9.39,
+   "change": -8.8,
    "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
    "source": "Cointelegraph",
@@ -1148,7 +1213,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -2.71,
+   "change": -2.85,
    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
    "source": "CNBC",
@@ -1237,71 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-03T16:00:00Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -9.39,
-   "headline": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-   "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-   "published": "2026-12-03T15:26:36Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "summary": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "published": "2026-12-03T14:32:11Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Sky co-founder resigns as foundation director after liquidity crunch",
-   "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-   "published": "2026-12-03T14:19:39Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-   "published": "2026-12-03T14:10:22Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
