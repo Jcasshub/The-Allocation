@@ -2,16 +2,209 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-03T23:49:18Z",
+ "updated": "2026-12-04T02:17:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/04/why-i-would-buy-sigma-healthcare-and-these-2-asx-shares-for-the-next-20-years/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why I would buy Sigma Healthcare and these 2 ASX shares for the next 20 years",
+   "summary": "I think each of these businesses has a competitive advantage that could still be valuable 20 years from now.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/why-i-would-buy-sigma-healthcare-and-these-2-asx-shares-for-the-next-20-years/",
+   "published": "2026-12-04T02:16:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
+   "summary": "Traders looked ahead to November's payrolls report, which is due on Friday morning.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "published": "2026-12-04T02:09:20Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.76,
+   "headline": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "published": "2026-12-04T01:57:58Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/do-i-rate-wisetech-global-and-xero-shares-as-high-conviction-buys/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": 1.98,
+   "headline": "Do I rate WiseTech Global and Xero shares as high conviction buys?",
+   "summary": "I've been taking a closer look at how these two businesses could become more profitable over the coming years.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/do-i-rate-wisetech-global-and-xero-shares-as-high-conviction-buys/",
+   "published": "2026-12-04T01:50:03Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "published": "2026-12-04T01:49:17Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/why-the-uranium-price-could-double-and-the-asx-shares-to-watch/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why the uranium price could double, and the ASX shares to watch",
+   "summary": "Rising demand for uranium is currently not being met.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/why-the-uranium-price-could-double-and-the-asx-shares-to-watch/",
+   "published": "2026-12-04T00:53:26Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/should-i-buy-and-hold-the-betashares-hack-etf/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Should I buy and hold the Betashares HACK ETF?",
+   "summary": "I think the latest concerns about encryption technology highlight why cybersecurity could be a strong investment theme for years to come.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/should-i-buy-and-hold-the-betashares-hack-etf/",
+   "published": "2026-12-04T00:39:01Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": 0.04,
+   "headline": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+   "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "published": "2026-12-04T00:38:44Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/is-100-enough-to-start-investing-in-asx-shares/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Is $100 enough to start investing in ASX shares?",
+   "summary": "No matter how modest your start, compound interest is your friend.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/is-100-enough-to-start-investing-in-asx-shares/",
+   "published": "2026-12-04T00:38:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Trump signs law making data centers pay their own grid costs",
+   "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+   "published": "2026-12-04T00:37:19Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/04/cba-or-macquarie-shares-where-would-i-invest-10000-today/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": -0.41,
+   "headline": "CBA or Macquarie shares: Where would I invest $10,000 today?",
+   "summary": "Which of these powerhouses would I buy? Let's find out.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/04/cba-or-macquarie-shares-where-would-i-invest-10000-today/",
+   "published": "2026-12-04T00:11:04Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "The Dow Industrials ended a seven-session rally on Thursday. Nvidia shares ended slightly lower as a Senate panel grilled CEO Jensen Huang.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-04T00:07:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/04/3-asx-shares-including-bhp-i-would-be-comfortable-holding-until-retirement/",
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 0.71,
+   "change": 0.54,
    "headline": "3 ASX shares, including BHP, I would be comfortable holding until retirement",
    "summary": "I've been looking at businesses that I believe could still have plenty of growth ahead of them in 20 years.",
    "source": "Motley Fool Australia",
@@ -27,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.21,
+   "change": -1.24,
    "headline": "Breaking: Woolworths misled customers with fake discounts, court finds",
    "summary": "Federal court judge Michael O'Bryan has found that Woolworths misled shoppers with fake discounts because the products were not sold at a higher price for a reasonable period.",
    "source": "ABC News",
@@ -43,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 1.42,
+   "change": 1.91,
    "headline": "Is the CSL share price good value after its 8% drop?",
    "summary": "I think there are a few things investors should consider before writing off the biotechnology giant.",
    "source": "Motley Fool Australia",
@@ -124,7 +317,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.21,
+   "change": -0.37,
    "headline": "Qantas shares: The recovery story is compelling, but what could go wrong from here?",
    "summary": "Qantas shares have rebounded 17% from the latest October-low.",
    "source": "Motley Fool Australia",
@@ -157,7 +350,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.6,
+   "change": 0.66,
    "headline": "Wesfarmers shares: I looked at the bull and the bear case, and here is where I stand",
    "summary": "Can Wesfarmers overcome the latest inflation headwinds?",
    "source": "Motley Fool Australia",
@@ -205,7 +398,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 2.94,
+   "change": 8.7,
    "headline": "Brokers name 3 ASX shares to buy (including Zip Co)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -237,7 +430,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
    "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
    "source": "CoinDesk",
@@ -303,7 +496,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TCL",
    "name": "Transurban",
-   "change": 0.8,
+   "change": 1.37,
    "headline": "Why I'd buy Transurban and these ASX dividend shares for income",
    "summary": "Looking for an income boost? These shares offer generous yields.",
    "source": "Motley Fool Australia",
@@ -433,7 +626,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 2.94,
+   "change": 8.7,
    "headline": "Zip shares: Would I buy amid its US demerger plans?",
    "summary": "Is Zip a buy now or should investors wait until later?",
    "source": "Motley Fool Australia",
@@ -466,7 +659,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.0,
+   "change": -0.41,
    "headline": "CommBank boss says fall in house prices makes market more sustainable",
    "summary": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
    "source": "ABC News",
@@ -610,7 +803,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
    "source": "Cointelegraph",
@@ -643,7 +836,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.21,
+   "change": -1.24,
    "headline": "Woolworths shoppers left empty-handed by container giveaway",
    "summary": "The supermarket has been warned it might have broken \"bait advertising\" laws after promising popular food containers in exchange for shopping credits then failing to order enough.",
    "source": "ABC News",
@@ -676,7 +869,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.21,
+   "change": -1.24,
    "headline": "Woolworths and 2 other ASX shares Warren Buffett would have bought",
    "summary": "The Oracle of Omaha leaves behind key investment philosophy which can help guide investors for decades.",
    "source": "Motley Fool Australia",
@@ -708,7 +901,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
    "source": "CoinDesk",
@@ -725,7 +918,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
    "summary": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
    "source": "Cointelegraph",
@@ -742,7 +935,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.51,
+   "change": -0.59,
    "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
    "source": "CNBC",
@@ -839,7 +1032,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
    "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
    "source": "CoinDesk",
@@ -1096,7 +1289,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -10.14,
+   "change": -11.89,
    "headline": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
    "summary": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
    "source": "Cointelegraph",
@@ -1107,204 +1300,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -10.14,
-   "headline": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-   "published": "2026-12-03T11:48:26Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Sweeping cuts, lower tax collection in mid-year budget update",
-   "summary": "Treasurer Jim Chalmers will hand down the mid-year budget later this month, in what he describes as a \"difficult period\" for the economy.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
-   "published": "2026-12-03T11:30:00Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -10.14,
-   "headline": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-   "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
-   "published": "2026-12-03T11:23:21Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "South Korea delays crypto income tax for fourth time",
-   "summary": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-   "published": "2026-12-03T11:18:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html",
-   "type": "stock",
-   "ticker": "DIS",
-   "name": "Disney",
-   "change": -1.07,
-   "headline": "Disney's Super Bowl blitz",
-   "summary": "CNBC Sport went to Disney's New York headquarters to hear a nearly two-and-a-half hour presentation on everything the company has in store for the Super Bowl.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/disneys-super-bowl-blitz.html",
-   "published": "2026-12-03T11:17:25Z",
-   "tags": [
-    "DIS"
-   ],
-   "quote": "DIS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.76,
-   "headline": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "published": "2026-12-03T11:08:02Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -10.14,
-   "headline": "Bitcoin plunges 11% as quantum security worries grow",
-   "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-   "published": "2026-12-03T11:00:20Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.76,
-   "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "published": "2026-12-03T11:00:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
-   "summary": "Despite concerns about an AI bubble, billionaires are ramping up their bets on stocks and infrastructure, according to a new survey of 111 billionaires by UBS.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
-   "published": "2026-12-03T10:28:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-   "summary": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-   "published": "2026-12-03T10:27:34Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -10.14,
-   "headline": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-   "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "published": "2026-12-03T10:00:49Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": 0.03,
-   "headline": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-   "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
-   "published": "2026-12-03T09:13:18Z",
-   "tags": [
-    "GOOGL",
-    "Crypto"
-   ],
-   "quote": "GOOGL"
   }
  ]
 };
