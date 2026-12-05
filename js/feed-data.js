@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-05T18:55:20Z",
+ "updated": "2026-12-05T19:57:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/06/if-i-invest-7000-in-santos-and-woodside-shares-what-passive-income-could-i-earn-in-fy27/",
+   "type": "stock",
+   "ticker": "STO",
+   "name": "Santos",
+   "change": -1.98,
+   "headline": "If I invest $7,000 in Santos and Woodside shares, what passive income could I earn in FY27?",
+   "summary": "Find out how much you could earn off your ASX energy shares next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/06/if-i-invest-7000-in-santos-and-woodside-shares-what-passive-income-could-i-earn-in-fy27/",
+   "published": "2026-12-05T19:30:00Z",
+   "tags": [
+    "STO"
+   ],
+   "quote": "STO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -7.81,
+   "headline": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "published": "2026-12-05T19:16:29Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
+   "summary": "New economic modelling commissioned by Victoria's Treaty Authority has found the state's Treaty could generate $2.3 billion in economic value over 10 years if the agreement is maintained.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
+   "published": "2026-12-05T19:05:35Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
    "type": "markets",
@@ -28,7 +77,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -77,7 +126,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -159,7 +208,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -306,7 +355,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -340,7 +389,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -469,7 +518,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -647,7 +696,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -680,7 +729,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -10.29,
+   "change": -9.9,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -730,7 +779,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -763,7 +812,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -1102,7 +1151,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
    "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
    "source": "Cointelegraph",
@@ -1119,7 +1168,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
    "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
    "source": "CoinDesk",
@@ -1185,7 +1234,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -11.57,
+   "change": -11.61,
    "headline": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
    "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.",
    "source": "Cointelegraph",
@@ -1258,57 +1307,6 @@ window.TA_FEED = {
    "published": "2026-12-04T15:15:11Z",
    "tags": [
     "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -14.04,
-   "headline": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "published": "2026-12-04T15:10:31Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "published": "2026-12-04T14:22:36Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Our top 10 things to watch in the stock market Friday",
-   "summary": "The November jobs report came in shockingly weak.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "published": "2026-12-04T14:20:33Z",
-   "tags": [
-    "Economy",
     "Markets"
    ],
    "quote": null
