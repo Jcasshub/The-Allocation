@@ -2,10 +2,44 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T15:50:28Z",
+ "updated": "2026-12-06T16:51:45Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 8.66,
+   "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+   "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "published": "2026-12-06T16:31:23Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "5 big things we're watching in the stock market in the week ahead",
+   "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "published": "2026-12-06T16:09:14Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
    "type": "markets",
@@ -223,7 +257,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -272,7 +306,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -354,7 +388,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -501,7 +535,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -535,7 +569,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -664,7 +698,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -842,7 +876,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -875,7 +909,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 13.36,
+   "change": 13.25,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -925,7 +959,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -958,7 +992,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 9.66,
+   "change": 8.66,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -1275,39 +1309,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-   "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-   "published": "2026-12-04T17:11:04Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 9.66,
-   "headline": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
-   "published": "2026-12-04T17:02:57Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
