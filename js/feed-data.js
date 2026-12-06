@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T14:05:31Z",
+ "updated": "2026-12-06T14:55:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "published": "2026-12-06T14:19:33Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Payward wins conditional OCC approval for US national trust bank",
+   "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+   "published": "2026-12-06T14:08:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "France’s DeFi liability proposal could leave platforms paying",
+   "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
+   "published": "2026-12-06T14:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
    "type": "markets",
@@ -175,7 +223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -224,7 +272,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -306,7 +354,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -453,7 +501,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -487,7 +535,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -616,7 +664,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -794,7 +842,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -827,7 +875,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 10.2,
+   "change": 10.21,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -877,7 +925,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -910,7 +958,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -1249,7 +1297,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.22,
+   "change": 6.99,
    "headline": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
    "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
    "source": "Cointelegraph",
@@ -1258,56 +1306,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 8.22,
-   "headline": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
-   "summary": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "published": "2026-12-04T16:40:07Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/bitcoin-ai-encryption-risk-gold.html",
-   "type": "metal",
-   "ticker": "XAU",
-   "name": "Gold",
-   "change": 0.33,
-   "headline": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
-   "summary": "Bitcoin’s latest sell-off shows how quickly fears about advances in artificial intelligence and cryptography can undermine confidence in digital assets.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-ai-encryption-risk-gold.html",
-   "published": "2026-12-04T16:31:43Z",
-   "tags": [
-    "Gold",
-    "Metals"
-   ],
-   "quote": "GC=F"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're ringing the register on some shares of our biggest winner this week",
-   "summary": "Our discipline calls for us to trim stocks after extreme outperformance.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
-   "published": "2026-12-04T16:23:27Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
