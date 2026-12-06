@@ -2,16 +2,81 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T22:50:09Z",
+ "updated": "2026-12-06T23:47:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/07/goodman-or-pro-medicus-which-asx-growth-share-would-i-buy-today/",
+   "type": "stock",
+   "ticker": "PME",
+   "name": "Pro Medicus",
+   "change": -0.2,
+   "headline": "Goodman or Pro Medicus: Which ASX growth share would I buy today?",
+   "summary": "Both are quality companies but let's see which I would buy if forced to choose one.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/goodman-or-pro-medicus-which-asx-growth-share-would-i-buy-today/",
+   "published": "2026-12-06T23:47:29Z",
+   "tags": [
+    "PME"
+   ],
+   "quote": "PME.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Billion-dollar gas-fired power station to be built in Perth's south",
+   "summary": "The Western Australian government says a new 300-megawatt gas-fired power plant in Kwinana will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998",
+   "published": "2026-12-06T23:45:35Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+   "published": "2026-12-06T23:18:18Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/are-fortescue-shares-cheap-after-falling-over-30-this-year/",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": 1.03,
+   "headline": "Are Fortescue shares cheap after falling over 30% this year?",
+   "summary": "I think investors should look closely at the mining giant's earnings and dividend outlook before buying the dip.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/are-fortescue-shares-cheap-after-falling-over-30-this-year/",
+   "published": "2026-12-06T22:55:45Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/07/bank-of-queensland-shares-outperformed-the-pack-this-year-can-they-do-it-again/",
    "type": "stock",
    "ticker": "BOQ",
    "name": "Bank of Queensland",
-   "change": 0.82,
+   "change": -0.27,
    "headline": "Bank of Queensland shares outperformed the pack this year. Can they do it again?",
    "summary": "The smaller bank has upstaged its bigger rivals.",
    "source": "Motley Fool Australia",
@@ -141,7 +206,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -1.22,
+   "change": -0.52,
    "headline": "Why NextDC, DroneShield, and these ASX shares are the most shorted this week",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -253,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.35,
+   "change": 1.37,
    "headline": "Why WiseTech Global shares have rocketed to a 10-month high",
    "summary": "What's behind the company's recent rally, and can it continue?",
    "source": "Motley Fool Australia",
@@ -302,7 +367,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.33,
+   "change": 1.35,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -319,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -499,7 +564,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": -1.98,
+   "change": -0.42,
    "headline": "If I invest $7,000 in Santos and Woodside shares, what passive income could I earn in FY27?",
    "summary": "Find out how much you could earn off your ASX energy shares next year.",
    "source": "Motley Fool Australia",
@@ -565,7 +630,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -614,7 +679,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -696,7 +761,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -843,7 +908,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -877,7 +942,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -958,7 +1023,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.0,
+   "change": 1.0,
    "headline": "Woolworths warns customers to brace for scams after data breach",
    "summary": "The head of Woolworths has apologised for a major cyber attack that experts say could rank among Australia's largest data breaches.",
    "source": "ABC News",
@@ -1006,7 +1071,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -1184,7 +1249,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.75,
+   "change": 7.88,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -1217,7 +1282,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 7.14,
+   "change": 8.09,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -1234,7 +1299,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.42,
+   "change": 0.05,
    "headline": "Own Qantas shares? What dividend investors can expect next year",
    "summary": "Are Qantas shares worth getting on board with for dividends?",
    "source": "Motley Fool Australia",
@@ -1244,73 +1309,6 @@ window.TA_FEED = {
     "QAN"
    ],
    "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-   "published": "2026-12-04T20:28:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.75,
-   "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-   "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-   "published": "2026-12-04T20:22:40Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "type": "stock",
-   "ticker": "TSM",
-   "name": "TSMC",
-   "change": -4.69,
-   "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "published": "2026-12-04T20:17:42Z",
-   "tags": [
-    "TSM"
-   ],
-   "quote": "TSM"
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.75,
-   "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
-   "published": "2026-12-04T20:15:03Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
