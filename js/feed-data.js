@@ -2,10 +2,107 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T20:53:44Z",
+ "updated": "2026-12-06T21:51:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/07/which-asx-200-bank-stocks-are-a-buy-ahead-of-tomorrows-rba-cash-rate-meeting/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Which ASX 200 bank stocks are a buy ahead of tomorrow's RBA cash rate meeting?",
+   "summary": "Here's how Australia's biggest banks fared over the past week, and what brokers tip next.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/which-asx-200-bank-stocks-are-a-buy-ahead-of-tomorrows-rba-cash-rate-meeting/",
+   "published": "2026-12-06T21:47:39Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/this-beaten-down-betashares-etf-could-be-a-top-buy-according-to-an-expert/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "This beaten-down Betashares ETF could be a top buy according to an expert",
+   "summary": "Now could be the time to snap up this beaten down fund.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/this-beaten-down-betashares-etf-could-be-a-top-buy-according-to-an-expert/",
+   "published": "2026-12-06T21:45:21Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/growth-vs-governance-would-i-buy-the-dip-on-nvidia-shares/",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -7.81,
+   "headline": "Growth vs governance: Would I buy the dip on Nvidia shares?",
+   "summary": "After Jensen’s Capitol Hill grilling, is Nvidia’s worst-case scenario finally priced in?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/growth-vs-governance-would-i-buy-the-dip-on-nvidia-shares/",
+   "published": "2026-12-06T21:40:23Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/2-undervalued-asx-shares-tipped-to-grow-up-to-94-in-the-next-12-months/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 undervalued ASX shares tipped to grow up to 94% in the next 12 months",
+   "summary": "These businesses could produce significant returns…",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/2-undervalued-asx-shares-tipped-to-grow-up-to-94-in-the-next-12-months/",
+   "published": "2026-12-06T21:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/why-nextdc-droneshield-and-these-asx-shares-are-the-most-shorted-this-week/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": -1.22,
+   "headline": "Why NextDC, DroneShield, and these ASX shares are the most shorted this week",
+   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/why-nextdc-droneshield-and-these-asx-shares-are-the-most-shorted-this-week/",
+   "published": "2026-12-06T21:23:32Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/3-asx-shares-3-chances-to-more-than-double-your-money/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "3 ASX shares, 3 chances to more than double your money",
+   "summary": "These companies are high-risk, but potentially high reward.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/3-asx-shares-3-chances-to-more-than-double-your-money/",
+   "published": "2026-12-06T21:15:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/",
    "type": "markets",
@@ -157,7 +254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -403,7 +500,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -452,7 +549,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -534,7 +631,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -681,7 +778,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -715,7 +812,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -844,7 +941,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -1022,7 +1119,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -1055,7 +1152,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 10.27,
+   "change": 7.88,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -1105,7 +1202,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -1138,7 +1235,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.96,
+   "change": 6.59,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -1214,103 +1311,6 @@ window.TA_FEED = {
     "CRM"
    ],
    "quote": "CRM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -7.81,
-   "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "published": "2026-12-04T18:58:12Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Warren Buffett's extraordinary life a lesson in keeping it simple",
-   "summary": "The \"Oracle of Omaha\", who died this week, had an investment strategy that transformed markets, attracted a cult-like following and made him billions.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590",
-   "published": "2026-12-04T18:40:48Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
-   "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-   "published": "2026-12-04T18:32:44Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/05/is-it-time-to-get-greedy-with-droneshield-shares/",
-   "type": "stock",
-   "ticker": "DRO",
-   "name": "DroneShield",
-   "change": 0.34,
-   "headline": "Is it time to get greedy with DroneShield shares?",
-   "summary": "Find out what brokers tip, and what could drive the shares higher over the next 12 months.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/05/is-it-time-to-get-greedy-with-droneshield-shares/",
-   "published": "2026-12-04T18:30:00Z",
-   "tags": [
-    "DRO"
-   ],
-   "quote": "DRO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow",
-   "summary": "Digital security stocks and some crypto prices have been mirror images of each other.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/long-cybersecurity-stocks-short-bitcoin-becomes-winning-trade-as-encryption-security-fears-grow.html",
-   "published": "2026-12-04T18:26:22Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-   "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-   "published": "2026-12-04T18:25:37Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
