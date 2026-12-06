@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T21:51:52Z",
+ "updated": "2026-12-06T22:50:09Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/07/bank-of-queensland-shares-outperformed-the-pack-this-year-can-they-do-it-again/",
+   "type": "stock",
+   "ticker": "BOQ",
+   "name": "Bank of Queensland",
+   "change": 0.82,
+   "headline": "Bank of Queensland shares outperformed the pack this year. Can they do it again?",
+   "summary": "The smaller bank has upstaged its bigger rivals.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/bank-of-queensland-shares-outperformed-the-pack-this-year-can-they-do-it-again/",
+   "published": "2026-12-06T22:47:38Z",
+   "tags": [
+    "BOQ"
+   ],
+   "quote": "BOQ.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/the-three-warren-buffett-quotes-i-live-by-to-buy-asx-shares-cheaply/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The three Warren Buffett quotes I live by to buy ASX shares cheaply",
+   "summary": "Warren Buffett’s approach to investing is admirable and worth following.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/the-three-warren-buffett-quotes-i-live-by-to-buy-asx-shares-cheaply/",
+   "published": "2026-12-06T22:22:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/the-australian-economy-is-cooling-fast-could-the-rba-really-raise-interest-rates-again-tomorrow/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "The Australian economy is cooling fast. Could the RBA really raise interest rates again tomorrow?",
+   "summary": "What are the chances of the RBA pulling a 2023-style surprise?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/the-australian-economy-is-cooling-fast-could-the-rba-really-raise-interest-rates-again-tomorrow/",
+   "published": "2026-12-06T21:58:19Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/after-crashing-13-are-premier-investments-shares-the-best-black-friday-bargain-on-the-asx/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "After crashing 13%, are Premier Investments shares the best Black Friday bargain on the ASX?",
+   "summary": "Is this a chance to buy Premier Investments shares at the bottom of the cycle?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/after-crashing-13-are-premier-investments-shares-the-best-black-friday-bargain-on-the-asx/",
+   "published": "2026-12-06T21:53:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/07/which-asx-200-bank-stocks-are-a-buy-ahead-of-tomorrows-rba-cash-rate-meeting/",
    "type": "markets",
@@ -254,7 +319,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -500,7 +565,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -549,7 +614,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -631,7 +696,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -778,7 +843,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -812,7 +877,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -941,7 +1006,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -1119,7 +1184,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
    "source": "CNBC",
@@ -1152,7 +1217,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 7.88,
+   "change": 7.14,
    "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
    "source": "Cointelegraph",
@@ -1202,7 +1267,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
    "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
@@ -1235,7 +1300,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.59,
+   "change": 5.75,
    "headline": "Bitcoin exchange inflows reach highest level since FTX collapse",
    "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
    "source": "Cointelegraph",
@@ -1246,71 +1311,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-   "summary": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-   "published": "2026-12-04T20:11:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-05/geelong-refinery-owner-to-get-200-million-insurance-payout/107463464",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Viva Energy to receive $200m insurance payout for Geelong refinery fire",
-   "summary": "Geelong oil refinery operator Viva Energy expects the first $200 million tranche of an insurance payout by the end of the year.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-05/geelong-refinery-owner-to-get-200-million-insurance-payout/107463464",
-   "published": "2026-12-04T20:00:14Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Token Terminal to acquire Artemis’ crypto data business",
-   "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
-   "published": "2026-12-04T19:52:10Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-   "type": "stock",
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "change": -1.45,
-   "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-   "published": "2026-12-04T19:49:21Z",
-   "tags": [
-    "CRM"
-   ],
-   "quote": "CRM"
   }
  ]
 };
