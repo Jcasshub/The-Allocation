@@ -2,16 +2,161 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-06T23:47:33Z",
+ "updated": "2026-12-07T01:14:13Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+   "summary": "WHI Holdings is unlikely to be ready to announce pricing for its IPO on Monday as scheduled, instead focusing on its response to a cyberattack.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+   "published": "2026-12-07T01:06:48Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/leading-brokers-name-3-asx-shares-to-buy-including-goodman-group/",
+   "type": "stock",
+   "ticker": "GMG",
+   "name": "Goodman Group",
+   "change": 0.09,
+   "headline": "Leading brokers name 3 ASX shares to buy (including Goodman Group)",
+   "summary": "Brokers believe that now could be the time to buy these shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/leading-brokers-name-3-asx-shares-to-buy-including-goodman-group/",
+   "published": "2026-12-07T00:57:52Z",
+   "tags": [
+    "GMG"
+   ],
+   "quote": "GMG.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "published": "2026-12-07T00:57:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "published": "2026-12-07T00:52:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates",
+   "summary": "Traders are watching for fresh signals on the path of interest rates in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "published": "2026-12-07T00:35:00Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/could-treasury-wine-estates-shares-be-a-turnaround-investment-for-2027/",
+   "type": "stock",
+   "ticker": "TWE",
+   "name": "Treasury Wine Estates",
+   "change": -1.09,
+   "headline": "Could Treasury Wine Estates shares be a turnaround investment for 2027?",
+   "summary": "I've crunched the numbers to see how much of an earnings recovery the wine giant could deliver from its existing operations.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/could-treasury-wine-estates-shares-be-a-turnaround-investment-for-2027/",
+   "published": "2026-12-06T23:56:57Z",
+   "tags": [
+    "TWE"
+   ],
+   "quote": "TWE.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 0.05,
+   "headline": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+   "summary": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+   "published": "2026-12-06T23:49:34Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "published": "2026-12-06T23:49:31Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/3-asx-shares-including-qantas-i-think-could-beat-the-market-in-2027/",
+   "type": "stock",
+   "ticker": "QAN",
+   "name": "Qantas",
+   "change": 0.05,
+   "headline": "3 ASX shares, including Qantas, I think could beat the market in 2027",
+   "summary": "There are a few developments on the horizon that I think could make 2027 a rewarding year for shareholders.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/3-asx-shares-including-qantas-i-think-could-beat-the-market-in-2027/",
+   "published": "2026-12-06T23:48:18Z",
+   "tags": [
+    "QAN"
+   ],
+   "quote": "QAN.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/07/goodman-or-pro-medicus-which-asx-growth-share-would-i-buy-today/",
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -0.2,
+   "change": -0.34,
    "headline": "Goodman or Pro Medicus: Which ASX growth share would I buy today?",
    "summary": "Both are quality companies but let's see which I would buy if forced to choose one.",
    "source": "Motley Fool Australia",
@@ -60,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 1.03,
+   "change": 0.72,
    "headline": "Are Fortescue shares cheap after falling over 30% this year?",
    "summary": "I think investors should look closely at the mining giant's earnings and dividend outlook before buying the dip.",
    "source": "Motley Fool Australia",
@@ -76,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BOQ",
    "name": "Bank of Queensland",
-   "change": -0.27,
+   "change": -1.22,
    "headline": "Bank of Queensland shares outperformed the pack this year. Can they do it again?",
    "summary": "The smaller bank has upstaged its bigger rivals.",
    "source": "Motley Fool Australia",
@@ -206,7 +351,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -0.52,
+   "change": -1.75,
    "headline": "Why NextDC, DroneShield, and these ASX shares are the most shorted this week",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -318,7 +463,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.37,
+   "change": -0.1,
    "headline": "Why WiseTech Global shares have rocketed to a 10-month high",
    "summary": "What's behind the company's recent rally, and can it continue?",
    "source": "Motley Fool Australia",
@@ -367,7 +512,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.35,
+   "change": 0.99,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -384,7 +529,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -564,7 +709,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": -0.42,
+   "change": 0.21,
    "headline": "If I invest $7,000 in Santos and Woodside shares, what passive income could I earn in FY27?",
    "summary": "Find out how much you could earn off your ASX energy shares next year.",
    "source": "Motley Fool Australia",
@@ -630,7 +775,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -679,7 +824,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -761,7 +906,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -908,7 +1053,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -942,7 +1087,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -1023,7 +1168,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.0,
+   "change": 0.05,
    "headline": "Woolworths warns customers to brace for scams after data breach",
    "summary": "The head of Woolworths has apologised for a major cyber attack that experts say could rank among Australia's largest data breaches.",
    "source": "ABC News",
@@ -1071,7 +1216,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.88,
+   "change": 6.61,
    "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
    "source": "Cointelegraph",
@@ -1162,153 +1307,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
-   "published": "2026-12-04T21:48:33Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -7.81,
-   "headline": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-   "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "published": "2026-12-04T21:25:21Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-   "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-   "published": "2026-12-04T21:18:52Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-   "summary": "By the end of next week, investors are hoping for more clarity on the interest rate outlook entering 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
-   "published": "2026-12-04T21:09:31Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "CFTC finalizes rules for reviewing prediction-market event contracts",
-   "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-   "published": "2026-12-04T21:05:59Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 7.88,
-   "headline": "Bitcoin faces a race against time to prepare for quantum threat",
-   "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "published": "2026-12-04T20:52:17Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-   "published": "2026-12-04T20:51:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
-   "type": "crypto",
-   "ticker": "SOL",
-   "name": "Solana",
-   "change": 8.09,
-   "headline": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-   "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
-   "published": "2026-12-04T20:39:45Z",
-   "tags": [
-    "SOL",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/05/own-qantas-shares-what-dividend-investors-can-expect-next-year/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": 0.05,
-   "headline": "Own Qantas shares? What dividend investors can expect next year",
-   "summary": "Are Qantas shares worth getting on board with for dividends?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/05/own-qantas-shares-what-dividend-investors-can-expect-next-year/",
-   "published": "2026-12-04T20:30:00Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
   }
  ]
 };
