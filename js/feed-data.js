@@ -2,10 +2,92 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T22:03:18Z",
+ "updated": "2026-12-07T23:09:47Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/08/is-the-bhp-share-price-good-value-at-57-85/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 1.33,
+   "headline": "Is the BHP share price good value at $57.85?",
+   "summary": "Here's what I think about the mining giant at current prices.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/is-the-bhp-share-price-good-value-at-57-85/",
+   "published": "2026-12-07T22:49:21Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/are-premier-investments-shares-worth-buying-by-tomorrow-for-the-6-8-dividend-yield/",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Are Premier Investments shares worth buying (by tomorrow) for the 6.8% dividend yield?",
+   "summary": "Will payouts hold up amid difficult economic conditions?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/are-premier-investments-shares-worth-buying-by-tomorrow-for-the-6-8-dividend-yield/",
+   "published": "2026-12-07T22:30:00Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/2-asx-miners-shaw-partners-tips-to-grow-more-than-170/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX miners Shaw & Partners tips to grow more than 170%",
+   "summary": "Projects at home and abroad have caught the broker's eye.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/2-asx-miners-shaw-partners-tips-to-grow-more-than-170/",
+   "published": "2026-12-07T22:21:16Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.11,
+   "headline": "Bitcoin treasury firms split on strategy amid market downturn",
+   "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn",
+   "published": "2026-12-07T22:18:21Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+   "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair",
+   "published": "2026-12-07T22:05:31Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
    "type": "stock",
@@ -27,7 +109,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -221,7 +303,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -238,7 +320,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -271,7 +353,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -432,7 +514,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
    "source": "Cointelegraph",
@@ -658,7 +740,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
    "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
    "source": "Cointelegraph",
@@ -691,7 +773,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin’s AI security risks are harder to predict than quantum threats",
    "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
    "source": "Cointelegraph",
@@ -788,7 +870,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
    "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
    "source": "Cointelegraph",
@@ -838,7 +920,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
    "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
    "source": "Cointelegraph",
@@ -919,7 +1001,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
    "source": "Cointelegraph",
@@ -969,7 +1051,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.89,
+   "change": 1.27,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -1050,7 +1132,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.54,
+   "change": 0.55,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -1067,7 +1149,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.95,
+   "change": 3.11,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -1223,87 +1305,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates",
-   "summary": "Traders are watching for fresh signals on the path of interest rates in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "published": "2026-12-07T00:35:00Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/could-treasury-wine-estates-shares-be-a-turnaround-investment-for-2027/",
-   "type": "stock",
-   "ticker": "TWE",
-   "name": "Treasury Wine Estates",
-   "change": -0.62,
-   "headline": "Could Treasury Wine Estates shares be a turnaround investment for 2027?",
-   "summary": "I've crunched the numbers to see how much of an earnings recovery the wine giant could deliver from its existing operations.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/could-treasury-wine-estates-shares-be-a-turnaround-investment-for-2027/",
-   "published": "2026-12-06T23:56:57Z",
-   "tags": [
-    "TWE"
-   ],
-   "quote": "TWE.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -0.67,
-   "headline": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
-   "summary": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-   "published": "2026-12-06T23:49:34Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
-   "published": "2026-12-06T23:49:31Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/3-asx-shares-including-qantas-i-think-could-beat-the-market-in-2027/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": 0.52,
-   "headline": "3 ASX shares, including Qantas, I think could beat the market in 2027",
-   "summary": "There are a few developments on the horizon that I think could make 2027 a rewarding year for shareholders.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/3-asx-shares-including-qantas-i-think-could-beat-the-market-in-2027/",
-   "published": "2026-12-06T23:48:18Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
   }
  ]
 };
