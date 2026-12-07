@@ -2,10 +2,107 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T12:02:03Z",
+ "updated": "2026-12-07T13:22:28Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": -3.32,
+   "headline": "Stocks making the biggest moves premarket: Tesla, CoreWeave, Modexus, GE Vernova & more",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-07T13:09:56Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.14,
+   "headline": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
+   "published": "2026-12-07T13:08:46Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -7.81,
+   "headline": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
+   "summary": "Here are the biggest calls on Wall Street on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html",
+   "published": "2026-12-07T13:02:54Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": -3.32,
+   "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "published": "2026-12-07T12:58:50Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Search for missing Malaysia Airlines flight MH370 resumes",
+   "summary": "More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
+   "published": "2026-12-07T12:50:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+   "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+   "published": "2026-12-07T12:28:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
    "type": "stock",
@@ -27,7 +124,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
    "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
    "source": "Cointelegraph",
@@ -77,7 +174,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
    "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
    "source": "Cointelegraph",
@@ -158,7 +255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
    "source": "Cointelegraph",
@@ -208,7 +305,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.39,
+   "change": 1.95,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -289,7 +386,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.16,
+   "change": 0.02,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -306,7 +403,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -905,7 +1002,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.16,
+   "change": 0.02,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -922,7 +1019,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -947,6 +1044,23 @@ window.TA_FEED = {
    "published": "2026-12-06T16:09:14Z",
    "tags": [
     "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "AI is changing the labor market — even if it’s not killing jobs",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "published": "2026-12-06T15:06:45Z",
+   "tags": [
+    "Economy",
     "Markets"
    ],
    "quote": null
@@ -1184,7 +1298,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.98,
+   "change": -0.14,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -1192,120 +1306,6 @@ window.TA_FEED = {
    "published": "2026-12-05T17:56:00Z",
    "tags": [
     "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/06/this-is-how-warren-buffett-would-tell-most-australians-to-invest/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This is how Warren Buffett would tell most Australians to invest",
-   "summary": "Buffett's advice is surprisingly simple.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/06/this-is-how-warren-buffett-would-tell-most-australians-to-invest/",
-   "published": "2026-12-05T17:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-   "published": "2026-12-05T16:10:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.98,
-   "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-   "published": "2026-12-05T15:23:35Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-   "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-   "published": "2026-12-05T15:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-   "summary": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
-   "published": "2026-12-05T14:45:08Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-   "published": "2026-12-05T14:28:51Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance announces post-quantum upgrade for blockchain security",
-   "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
-   "published": "2026-12-05T14:23:00Z",
-   "tags": [
     "Crypto"
    ],
    "quote": null
