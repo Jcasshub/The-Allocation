@@ -2,10 +2,109 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T10:22:33Z",
+ "updated": "2026-12-07T12:02:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": -4.47,
+   "headline": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
+   "summary": "Micron Technology was cut to market-perform from outperform at Bernstein, which said some memory prices are likely soften, an analyst note said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+   "published": "2026-12-07T11:48:22Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 5.98,
+   "headline": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
+   "published": "2026-12-07T11:38:28Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "type": "stock",
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "change": 2.38,
+   "headline": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+   "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "published": "2026-12-07T11:30:01Z",
+   "tags": [
+    "LLY"
+   ],
+   "quote": "LLY"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "published": "2026-12-07T11:01:00Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 5.98,
+   "headline": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+   "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week",
+   "published": "2026-12-07T10:36:57Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "published": "2026-12-07T10:30:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
    "type": "crypto",
@@ -59,7 +158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.96,
+   "change": 5.98,
    "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
    "source": "Cointelegraph",
@@ -109,7 +208,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.99,
+   "change": 5.39,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -190,7 +289,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.62,
+   "change": 0.16,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -207,7 +306,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.96,
+   "change": 5.98,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -806,7 +905,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.62,
+   "change": 0.16,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -823,7 +922,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.96,
+   "change": 5.98,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -1085,7 +1184,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.96,
+   "change": 5.98,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -1134,7 +1233,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.96,
+   "change": 5.98,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -1206,104 +1305,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
    "published": "2026-12-05T14:23:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 6.96,
-   "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
-   "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
-   "published": "2026-12-05T14:00:27Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
-   "type": "stock",
-   "ticker": "BAC",
-   "name": "Bank of America",
-   "change": -0.78,
-   "headline": "Buy these stocks before 2026 ends, Bank of America says",
-   "summary": "Bank of America named a slew of stocks that have plenty of upside before the quarter ends.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
-   "published": "2026-12-05T13:55:45Z",
-   "tags": [
-    "BAC"
-   ],
-   "quote": "BAC"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -7.81,
-   "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-   "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-   "published": "2026-12-05T13:52:30Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-   "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-   "published": "2026-12-05T13:06:29Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "AI is changing the labor market — even if it’s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "published": "2026-12-05T13:00:01Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "published": "2026-12-05T13:00:00Z",
    "tags": [
     "Crypto"
    ],
