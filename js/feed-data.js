@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T08:48:32Z",
+ "updated": "2026-12-07T10:22:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "UK targets near-final tokenized securities framework by mid-2028",
+   "summary": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+   "published": "2026-12-07T10:08:30Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+   "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+   "published": "2026-12-07T09:54:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": 0.28,
+   "headline": "Fortescue a step closer to building outback data centre",
+   "summary": "Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022",
+   "published": "2026-12-07T09:40:17Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 6.96,
+   "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
+   "published": "2026-12-07T08:40:22Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/07/singulus-spacex-solar-deutsche.html",
    "type": "markets",
@@ -44,7 +109,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 7.37,
+   "change": 5.99,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -125,7 +190,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.8,
+   "change": 0.62,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -142,7 +207,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 10.12,
+   "change": 6.96,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -741,7 +806,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.8,
+   "change": 0.62,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -758,7 +823,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 10.12,
+   "change": 6.96,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -1020,7 +1085,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 10.12,
+   "change": 6.96,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -1069,7 +1134,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 10.12,
+   "change": 6.96,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -1151,7 +1216,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 10.12,
+   "change": 6.96,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -1240,72 +1305,6 @@ window.TA_FEED = {
    "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
    "published": "2026-12-05T13:00:00Z",
    "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-   "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-   "published": "2026-12-05T12:15:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": -6.22,
-   "headline": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-   "published": "2026-12-05T10:23:00Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
-  },
-  {
-   "id": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-   "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-   "published": "2026-12-05T09:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 10.12,
-   "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-   "published": "2026-12-05T07:46:00Z",
-   "tags": [
-    "BTC",
     "Crypto"
    ],
    "quote": null
