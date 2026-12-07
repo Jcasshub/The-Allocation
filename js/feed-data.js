@@ -2,10 +2,139 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T15:08:20Z",
+ "updated": "2026-12-07T17:07:04Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
+   "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+   "published": "2026-12-07T17:01:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+   "type": "stock",
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "change": 0.24,
+   "headline": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
+   "summary": "Lilly CEO David Ricks will speak to CNBC after the event ends on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+   "published": "2026-12-07T16:54:44Z",
+   "tags": [
+    "LLY"
+   ],
+   "quote": "LLY"
+  },
+  {
+   "id": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+   "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+   "published": "2026-12-07T16:52:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+   "type": "stock",
+   "ticker": "IBM",
+   "name": "IBM",
+   "change": -0.51,
+   "headline": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
+   "summary": "IBM stock is outperforming a weak market Monday as investors see Big Blue as a winner in a post-quantum cryptography world.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
+   "published": "2026-12-07T16:24:27Z",
+   "tags": [
+    "IBM"
+   ],
+   "quote": "IBM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+   "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+   "published": "2026-12-07T16:23:00Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
+   "summary": "Spotify was the subject of our very first column for CNBC Pro on May 1st, 2025.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html",
+   "published": "2026-12-07T16:14:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "We're booking big profits in our other cybersecurity stock",
+   "summary": "The stocks are simply too hot, and our discipline dictates we take some profits when shares run up this quickly.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
+   "published": "2026-12-07T16:07:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": -10.85,
+   "headline": "Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks",
+   "summary": "The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462",
+   "published": "2026-12-07T15:21:52Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
    "type": "markets",
@@ -59,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BAC",
    "name": "Bank of America",
-   "change": -0.41,
+   "change": -0.29,
    "headline": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
    "summary": "Roblox shares have surged lately, and the debut of GTA VI has done little to disrupt the momentum, according to Bank of America.",
    "source": "CNBC",
@@ -75,7 +204,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
    "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
    "source": "Cointelegraph",
@@ -92,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": -11.72,
+   "change": -10.85,
    "headline": "Stocks making the biggest moves premarket: Tesla, CoreWeave, Modexus, GE Vernova & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -108,7 +237,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Bitcoin’s AI security risks are harder to predict than quantum threats",
    "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
    "source": "Cointelegraph",
@@ -125,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -6.16,
+   "change": -5.97,
    "headline": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -141,7 +270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": -11.72,
+   "change": -10.85,
    "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
    "source": "CNBC",
@@ -189,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -8.29,
+   "change": -7.2,
    "headline": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
    "summary": "Micron Technology was cut to market-perform from outperform at Bernstein, which said some memory prices are likely soften, an analyst note said.",
    "source": "CNBC",
@@ -205,7 +334,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
    "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
    "source": "Cointelegraph",
@@ -222,7 +351,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "LLY",
    "name": "Eli Lilly",
-   "change": -0.22,
+   "change": 0.24,
    "headline": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
    "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
    "source": "CNBC",
@@ -255,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
    "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
    "source": "Cointelegraph",
@@ -336,7 +465,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
    "source": "Cointelegraph",
@@ -386,7 +515,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.25,
+   "change": -0.25,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -467,7 +596,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.67,
+   "change": 0.04,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -484,7 +613,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -890,7 +1019,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -6.16,
+   "change": -5.97,
    "headline": "Growth vs governance: Would I buy the dip on Nvidia shares?",
    "summary": "After Jensen’s Capitol Hill grilling, is Nvidia’s worst-case scenario finally priced in?",
    "source": "Motley Fool Australia",
@@ -970,7 +1099,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -6.16,
+   "change": -5.97,
    "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
    "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
    "source": "CNBC",
@@ -1002,7 +1131,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -6.16,
+   "change": -5.97,
    "headline": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
    "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
    "source": "CNBC",
@@ -1083,7 +1212,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.67,
+   "change": 0.04,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -1100,7 +1229,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.83,
+   "change": 1.26,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -1177,136 +1306,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Payward wins conditional OCC approval for US national trust bank",
-   "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
-   "published": "2026-12-06T14:08:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "France’s DeFi liability proposal could leave platforms paying",
-   "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
-   "published": "2026-12-06T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-   "summary": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-   "published": "2026-12-06T13:50:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
-   "type": "stock",
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "change": 3.71,
-   "headline": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-   "summary": "Regulations went into effect last December to address concerns about children’s health.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
-   "published": "2026-12-06T10:40:00Z",
-   "tags": [
-    "META",
-    "Crypto"
-   ],
-   "quote": "META"
-  },
-  {
-   "id": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
-   "published": "2026-12-06T07:40:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/06/why-id-buy-and-hold-ivv-and-this-asx-etf-for-10-years/",
-   "type": "etf",
-   "ticker": "IVV",
-   "name": "iShares Core S&P 500 ETF",
-   "change": -0.57,
-   "headline": "Why I'd buy and hold IVV and this ASX ETF for 10 years",
-   "summary": "There are good reasons why these two funds could be great long-term picks.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/06/why-id-buy-and-hold-ivv-and-this-asx-etf-for-10-years/",
-   "published": "2026-12-05T23:18:59Z",
-   "tags": [
-    "IVV",
-    "ETFs"
-   ],
-   "quote": "IVV"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/06/top-brokers-name-3-asx-shares-to-buy-next-week-6-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Top brokers name 3 ASX shares to buy next week",
-   "summary": "Brokers gave buy ratings to these ASX shares last week. Why are they bullish?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/06/top-brokers-name-3-asx-shares-to-buy-next-week-6-december-2026/",
-   "published": "2026-12-05T22:32:27Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -6.16,
-   "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-   "published": "2026-12-05T21:18:36Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
