@@ -2,10 +2,125 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T01:14:13Z",
+ "updated": "2026-12-07T03:01:12Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/07/newmont-just-surged-6-why-are-asx-gold-stocks-outrunning-bullion-today/",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": 0.32,
+   "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
+   "summary": "What's driving the ASX gold miner today?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/newmont-just-surged-6-why-are-asx-gold-stocks-outrunning-bullion-today/",
+   "published": "2026-12-07T02:45:52Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 8.28,
+   "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "published": "2026-12-07T02:30:31Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/could-the-csl-share-price-recover-to-250-in-2027/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": 2.42,
+   "headline": "Could the CSL share price recover to $250 in 2027?",
+   "summary": "Several developments could have a big influence on the biotechnology giant's share price performance next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/could-the-csl-share-price-recover-to-250-in-2027/",
+   "published": "2026-12-07T02:25:15Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
+   "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+   "published": "2026-12-07T02:20:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/nextdc-gets-booted-out-of-a-key-index-what-it-means-for-shareholders/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": -1.44,
+   "headline": "NextDC gets booted out of a key index. What it means for shareholders",
+   "summary": "The company's shares have been under pressure.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/nextdc-gets-booted-out-of-a-key-index-what-it-means-for-shareholders/",
+   "published": "2026-12-07T02:13:21Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/could-zips-us-business-be-worth-more-than-the-entire-company-is-today/",
+   "type": "stock",
+   "ticker": "ZIP",
+   "name": "Zip Co",
+   "change": 1.25,
+   "headline": "Could Zip's US business be worth more than the entire company is today?",
+   "summary": "I think the proposed demerger could give investors a new perspective on the company's valuation.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/could-zips-us-business-be-worth-more-than-the-entire-company-is-today/",
+   "published": "2026-12-07T01:50:38Z",
+   "tags": [
+    "ZIP"
+   ],
+   "quote": "ZIP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/07/the-aussie-dollar-just-hit-a-one-year-low-these-asx-shares-could-benefit/",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "The Aussie dollar just hit a one year low. These ASX shares could benefit",
+   "summary": "The weaker dollar is not all bad news.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/07/the-aussie-dollar-just-hit-a-one-year-low-these-asx-shares-could-benefit/",
+   "published": "2026-12-07T01:22:43Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
    "type": "markets",
@@ -27,7 +142,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GMG",
    "name": "Goodman Group",
-   "change": 0.09,
+   "change": -0.3,
    "headline": "Leading brokers name 3 ASX shares to buy (including Goodman Group)",
    "summary": "Brokers believe that now could be the time to buy these shares.",
    "source": "Motley Fool Australia",
@@ -92,7 +207,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TWE",
    "name": "Treasury Wine Estates",
-   "change": -1.09,
+   "change": -0.54,
    "headline": "Could Treasury Wine Estates shares be a turnaround investment for 2027?",
    "summary": "I've crunched the numbers to see how much of an earnings recovery the wine giant could deliver from its existing operations.",
    "source": "Motley Fool Australia",
@@ -108,7 +223,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.05,
+   "change": -0.34,
    "headline": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
    "summary": "The data accessed by hackers on Friday has been listed for sale on the dark web for a price between $US100,000 and $US200,000.",
    "source": "ABC News",
@@ -140,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.05,
+   "change": 0.26,
    "headline": "3 ASX shares, including Qantas, I think could beat the market in 2027",
    "summary": "There are a few developments on the horizon that I think could make 2027 a rewarding year for shareholders.",
    "source": "Motley Fool Australia",
@@ -156,7 +271,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -0.34,
+   "change": -0.76,
    "headline": "Goodman or Pro Medicus: Which ASX growth share would I buy today?",
    "summary": "Both are quality companies but let's see which I would buy if forced to choose one.",
    "source": "Motley Fool Australia",
@@ -205,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.72,
+   "change": 0.62,
    "headline": "Are Fortescue shares cheap after falling over 30% this year?",
    "summary": "I think investors should look closely at the mining giant's earnings and dividend outlook before buying the dip.",
    "source": "Motley Fool Australia",
@@ -221,7 +336,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BOQ",
    "name": "Bank of Queensland",
-   "change": -1.22,
+   "change": -1.62,
    "headline": "Bank of Queensland shares outperformed the pack this year. Can they do it again?",
    "summary": "The smaller bank has upstaged its bigger rivals.",
    "source": "Motley Fool Australia",
@@ -351,7 +466,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -1.75,
+   "change": -1.44,
    "headline": "Why NextDC, DroneShield, and these ASX shares are the most shorted this week",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -463,7 +578,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": -0.1,
+   "change": -0.08,
    "headline": "Why WiseTech Global shares have rocketed to a 10-month high",
    "summary": "What's behind the company's recent rally, and can it continue?",
    "source": "Motley Fool Australia",
@@ -512,7 +627,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.99,
+   "change": 0.32,
    "headline": "Gold price to head higher in 2027: UBS names its ASX gold sector picks",
    "summary": "There are plenty to choose from in the sector.",
    "source": "Motley Fool Australia",
@@ -529,7 +644,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
@@ -709,7 +824,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.21,
+   "change": 0.8,
    "headline": "If I invest $7,000 in Santos and Woodside shares, what passive income could I earn in FY27?",
    "summary": "Find out how much you could earn off your ASX energy shares next year.",
    "source": "Motley Fool Australia",
@@ -775,7 +890,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
@@ -824,7 +939,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "source": "CNBC",
@@ -906,7 +1021,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Bitcoin drop just triggered a chart pattern that portends further losses",
    "summary": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
    "source": "CNBC",
@@ -1053,7 +1168,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
    "source": "Cointelegraph",
@@ -1087,7 +1202,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.61,
+   "change": 8.28,
    "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
@@ -1168,7 +1283,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.05,
+   "change": -0.34,
    "headline": "Woolworths warns customers to brace for scams after data breach",
    "summary": "The head of Woolworths has apologised for a major cyber attack that experts say could rank among Australia's largest data breaches.",
    "source": "ABC News",
@@ -1194,119 +1309,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-   "published": "2026-12-04T22:49:55Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 6.61,
-   "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
-   "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-   "published": "2026-12-04T22:46:06Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/05/a-step-by-step-guide-to-turning-20000-into-250000-with-asx-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "A step by step guide to turning $20,000 into $250,000 with ASX shares",
-   "summary": "It might not be as hard as you think to build this sort of wealth.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/05/a-step-by-step-guide-to-turning-20000-into-250000-with-asx-shares/",
-   "published": "2026-12-04T22:38:16Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/05/where-i-would-invest-10000-in-asx-200-shares-in-december/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Where I would invest $10,000 in ASX 200 shares in December",
-   "summary": "These shares could be worth considering this month.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/05/where-i-would-invest-10000-in-asx-200-shares-in-december/",
-   "published": "2026-12-04T22:32:31Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/05/2-asx-blue-chip-shares-offering-large-dividend-yields-4/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX blue-chip shares offering large dividend yields",
-   "summary": "These large stocks have exceptional dividend yields.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/05/2-asx-blue-chip-shares-offering-large-dividend-yields-4/",
-   "published": "2026-12-04T22:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-04T22:28:34Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -7.81,
-   "headline": "Nvidia says quarterly earnings filing will be delayed",
-   "summary": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "published": "2026-12-04T21:53:37Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
