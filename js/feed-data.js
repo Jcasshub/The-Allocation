@@ -2,16 +2,50 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T06:05:18Z",
+ "updated": "2026-12-08T07:25:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields little changed ahead of Fed’s December meeting",
+   "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "published": "2026-12-08T07:17:47Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.52,
+   "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+   "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+   "published": "2026-12-08T07:14:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -44,7 +78,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -370,7 +404,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -436,7 +470,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.53,
+   "change": -3.77,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -614,7 +648,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -663,7 +697,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -857,7 +891,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -874,7 +908,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -907,7 +941,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -1068,7 +1102,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.82,
+   "change": -1.52,
    "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
    "source": "Cointelegraph",
@@ -1269,39 +1303,6 @@ window.TA_FEED = {
    "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization",
    "published": "2026-12-07T13:51:07Z",
    "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/grand-theft-auto-vi-unlikely-to-derail-roblox-recovery-bank-of-america-says-.html",
-   "type": "stock",
-   "ticker": "BAC",
-   "name": "Bank of America",
-   "change": -0.56,
-   "headline": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
-   "summary": "Roblox shares have surged lately, and the debut of GTA VI has done little to disrupt the momentum, according to Bank of America.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/grand-theft-auto-vi-unlikely-to-derail-roblox-recovery-bank-of-america-says-.html",
-   "published": "2026-12-07T13:49:05Z",
-   "tags": [
-    "BAC"
-   ],
-   "quote": "BAC"
-  },
-  {
-   "id": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.82,
-   "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-   "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses",
-   "published": "2026-12-07T13:29:45Z",
-   "tags": [
-    "BTC",
     "Crypto"
    ],
    "quote": null
