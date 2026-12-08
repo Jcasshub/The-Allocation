@@ -2,16 +2,161 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-07T23:09:47Z",
+ "updated": "2026-12-08T01:17:42Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/08/fortescue-shares-i-looked-at-the-bull-vs-the-bear-case-and-heres-what-i-found/",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": -0.72,
+   "headline": "Fortescue shares: I looked at the bull vs the bear case, and here's what I found",
+   "summary": "What can we expect out of the ASX mining giant over the next 12 months?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/fortescue-shares-i-looked-at-the-bull-vs-the-bear-case-and-heres-what-i-found/",
+   "published": "2026-12-08T01:06:35Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 0.14,
+   "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+   "published": "2026-12-08T00:57:41Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/buy-hold-sell-bhp-bendigo-bank-wisetech-shares/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 0.27,
+   "headline": "Buy, hold, sell: BHP, Bendigo Bank, WiseTech shares",
+   "summary": "Here are some new views from the experts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/buy-hold-sell-bhp-bendigo-bank-wisetech-shares/",
+   "published": "2026-12-08T00:44:03Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Japanese residents suing over data centre built 11m from their home",
+   "summary": "Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722",
+   "published": "2026-12-08T00:36:33Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/why-are-wisetech-global-shares-plunging-more-than-7/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": -9.85,
+   "headline": "Why are WiseTech Global shares plunging more than 7%?",
+   "summary": "Richard White's personal life is news once more.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/why-are-wisetech-global-shares-plunging-more-than-7/",
+   "published": "2026-12-08T00:34:04Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "published": "2026-12-08T00:14:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/what-could-my-10000-in-xero-shares-become-in-10-years/",
+   "type": "stock",
+   "ticker": "XRO",
+   "name": "Xero",
+   "change": -1.6,
+   "headline": "What could my $10,000 in Xero shares become in 10 years?",
+   "summary": "I believe there is plenty of scope for the accounting software giant to become more profitable over the next decade.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/what-could-my-10000-in-xero-shares-become-in-10-years/",
+   "published": "2026-12-07T23:53:31Z",
+   "tags": [
+    "XRO"
+   ],
+   "quote": "XRO.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/i-still-think-aristocrat-shares-are-a-bargain-buy-after-hitting-a-52-week-high-heres-why/",
+   "type": "stock",
+   "ticker": "ALL",
+   "name": "Aristocrat Leisure",
+   "change": 0.55,
+   "headline": "I still think Aristocrat shares are a bargain buy after hitting a 52-week high: Here's why",
+   "summary": "Brokers are also bullish about the gaming stock?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/i-still-think-aristocrat-shares-are-a-bargain-buy-after-hitting-a-52-week-high-heres-why/",
+   "published": "2026-12-07T23:37:01Z",
+   "tags": [
+    "ALL"
+   ],
+   "quote": "ALL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/08/an-all-night-asx-stock-market-would-be-a-nightmare-heres-why/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "An all-night ASX stock market would be a nightmare. Here's why",
+   "summary": "More trading time might be worse than you might think.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/08/an-all-night-asx-stock-market-would-be-a-nightmare-heres-why/",
+   "published": "2026-12-07T23:21:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/08/is-the-bhp-share-price-good-value-at-57-85/",
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.33,
+   "change": 0.27,
    "headline": "Is the BHP share price good value at $57.85?",
    "summary": "Here's what I think about the mining giant at current prices.",
    "source": "Motley Fool Australia",
@@ -60,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -109,7 +254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -126,7 +271,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.52,
+   "change": -0.47,
    "headline": "Why I'd buy and hold these ASX dividend shares (including Qantas)",
    "summary": "These shares could be top long-term picks for income investors. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -175,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 2.71,
+   "change": -0.26,
    "headline": "Why it could be time to accumulate CSL shares",
    "summary": "Morgans has given its verdict on the biotech giant.",
    "source": "Motley Fool Australia",
@@ -303,7 +448,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -320,7 +465,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -353,7 +498,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -386,7 +531,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.93,
+   "change": 1.33,
    "headline": "NAB, ANZ and Westpac dividends land this month. Here's when you'll get paid",
    "summary": "Bank investors will get a welcome payout shortly.",
    "source": "Motley Fool Australia",
@@ -514,7 +659,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
    "source": "Cointelegraph",
@@ -740,7 +885,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
    "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
    "source": "Cointelegraph",
@@ -773,7 +918,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin’s AI security risks are harder to predict than quantum threats",
    "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
    "source": "Cointelegraph",
@@ -870,7 +1015,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
    "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
    "source": "Cointelegraph",
@@ -920,7 +1065,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
    "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
    "source": "Cointelegraph",
@@ -985,7 +1130,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.28,
+   "change": -0.72,
    "headline": "Fortescue a step closer to building outback data centre",
    "summary": "Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.",
    "source": "ABC News",
@@ -1001,7 +1146,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
    "source": "Cointelegraph",
@@ -1051,7 +1196,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.27,
+   "change": 0.14,
    "headline": "BN254 explained: What Ethereum’s warning means for crypto",
    "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
    "source": "Cointelegraph",
@@ -1132,7 +1277,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.55,
+   "change": 0.21,
    "headline": "Newmont just surged 6%. Why are ASX Gold stocks outrunning bullion today?",
    "summary": "What's driving the ASX gold miner today?",
    "source": "Motley Fool Australia",
@@ -1149,7 +1294,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.11,
+   "change": 1.38,
    "headline": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
    "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
    "source": "CNBC",
@@ -1158,151 +1303,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/could-the-csl-share-price-recover-to-250-in-2027/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": 2.71,
-   "headline": "Could the CSL share price recover to $250 in 2027?",
-   "summary": "Several developments could have a big influence on the biotechnology giant's share price performance next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/could-the-csl-share-price-recover-to-250-in-2027/",
-   "published": "2026-12-07T02:25:15Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
-   "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-   "published": "2026-12-07T02:20:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/nextdc-gets-booted-out-of-a-key-index-what-it-means-for-shareholders/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": -1.75,
-   "headline": "NextDC gets booted out of a key index. What it means for shareholders",
-   "summary": "The company's shares have been under pressure.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/nextdc-gets-booted-out-of-a-key-index-what-it-means-for-shareholders/",
-   "published": "2026-12-07T02:13:21Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/could-zips-us-business-be-worth-more-than-the-entire-company-is-today/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": -1.67,
-   "headline": "Could Zip's US business be worth more than the entire company is today?",
-   "summary": "I think the proposed demerger could give investors a new perspective on the company's valuation.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/could-zips-us-business-be-worth-more-than-the-entire-company-is-today/",
-   "published": "2026-12-07T01:50:38Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/the-aussie-dollar-just-hit-a-one-year-low-these-asx-shares-could-benefit/",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "The Aussie dollar just hit a one year low. These ASX shares could benefit",
-   "summary": "The weaker dollar is not all bad news.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/the-aussie-dollar-just-hit-a-one-year-low-these-asx-shares-could-benefit/",
-   "published": "2026-12-07T01:22:43Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
-   "summary": "WHI Holdings is unlikely to be ready to announce pricing for its IPO on Monday as scheduled, instead focusing on its response to a cyberattack.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
-   "published": "2026-12-07T01:06:48Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/07/leading-brokers-name-3-asx-shares-to-buy-including-goodman-group/",
-   "type": "stock",
-   "ticker": "GMG",
-   "name": "Goodman Group",
-   "change": -1.4,
-   "headline": "Leading brokers name 3 ASX shares to buy (including Goodman Group)",
-   "summary": "Brokers believe that now could be the time to buy these shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/07/leading-brokers-name-3-asx-shares-to-buy-including-goodman-group/",
-   "published": "2026-12-07T00:57:52Z",
-   "tags": [
-    "GMG"
-   ],
-   "quote": "GMG.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
-   "published": "2026-12-07T00:57:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "published": "2026-12-07T00:52:54Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
