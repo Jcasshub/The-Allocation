@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T11:02:10Z",
+ "updated": "2026-12-08T12:06:32Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": 1.9,
+   "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "published": "2026-12-08T12:00:01Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T12:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -5.72,
+   "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "published": "2026-12-08T11:53:36Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
+   "published": "2026-12-08T11:00:47Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
    "type": "crypto",
@@ -27,7 +92,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
    "source": "Cointelegraph",
@@ -77,7 +142,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -111,7 +176,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -177,7 +242,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -210,7 +275,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -243,7 +308,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -585,7 +650,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -651,7 +716,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.9,
+   "change": -1.36,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -829,7 +894,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -878,7 +943,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -1088,7 +1153,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -1105,7 +1170,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -1138,7 +1203,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.3,
+   "change": 0.72,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -1243,71 +1308,6 @@ window.TA_FEED = {
    "published": "2026-12-07T18:08:25Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-   "type": "stock",
-   "ticker": "AMD",
-   "name": "AMD",
-   "change": -4.98,
-   "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-   "published": "2026-12-07T18:00:00Z",
-   "tags": [
-    "AMD"
-   ],
-   "quote": "AMD"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Mortgage pain, rent rises and falling prices define 2026 housing market",
-   "summary": "The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332",
-   "published": "2026-12-07T18:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/07/whats-working-and-not-working-in-this-market-and-what-were-doing-about-it.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What's working and not working in this market, and what we're doing about it",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/whats-working-and-not-working-in-this-market-and-what-were-doing-about-it.html",
-   "published": "2026-12-07T17:20:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.3,
-   "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown",
-   "published": "2026-12-07T17:17:35Z",
-   "tags": [
-    "BTC",
-    "Crypto"
    ],
    "quote": null
   }
