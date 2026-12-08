@@ -2,16 +2,129 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T13:26:03Z",
+ "updated": "2026-12-08T15:08:32Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+   "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+   "published": "2026-12-08T15:03:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "published": "2026-12-08T14:40:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+   "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes",
+   "published": "2026-12-08T14:20:01Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
+   "summary": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "published": "2026-12-08T14:08:42Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 1.11,
+   "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+   "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+   "published": "2026-12-08T14:00:01Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zcash poll sees near-unanimous support for quantum security measures",
+   "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures",
+   "published": "2026-12-08T13:43:40Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 0.05,
+   "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+   "published": "2026-12-08T13:30:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": -1.08,
+   "change": -1.88,
    "headline": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
    "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
    "source": "CNBC",
@@ -43,7 +156,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.78,
+   "change": -2.36,
    "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
    "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
    "source": "Cointelegraph",
@@ -60,7 +173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.29,
+   "change": 1.11,
    "headline": "Amazon has withstood the tech wreckage. Stifel says buy it",
    "summary": "Stifel initiated Amazon at buy with a $325 target, citing accelerating AWS growth and hyperscalers’ funding advantage in the AI buildout.",
    "source": "CNBC",
@@ -92,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.9,
+   "change": 2.34,
    "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
    "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
    "source": "CNBC",
@@ -125,7 +238,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.72,
+   "change": 0.24,
    "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
    "source": "CNBC",
@@ -173,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
    "source": "Cointelegraph",
@@ -207,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.29,
+   "change": 1.11,
    "headline": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
    "summary": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech.",
    "source": "CNBC",
@@ -223,7 +336,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -257,7 +370,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -290,7 +403,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.72,
+   "change": 0.24,
    "headline": "Nvidia investor sues board for damage caused by rehiring Huang",
    "summary": "The lawsuit filed on Friday also alleged Huang breached his fiduciary duties by concealing his relationship with former Megaspeed executive Alice Huang.",
    "source": "CNBC",
@@ -323,7 +436,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -356,7 +469,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -389,7 +502,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -553,7 +666,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 7.92,
+   "change": -1.21,
    "headline": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
    "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
    "source": "Cointelegraph",
@@ -618,7 +731,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.72,
+   "change": 0.24,
    "headline": "Could Nvidia shares trade below $100 before the end of next week?",
    "summary": "17 December could be particularly explosive.",
    "source": "Motley Fool Australia",
@@ -667,7 +780,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.72,
+   "change": 0.24,
    "headline": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
    "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
    "source": "CNBC",
@@ -731,7 +844,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -797,7 +910,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.78,
+   "change": -2.36,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -975,7 +1088,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -1008,7 +1121,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.72,
+   "change": 0.24,
    "headline": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
    "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
    "source": "CNBC",
@@ -1024,7 +1137,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 0.05,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -1196,121 +1309,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/2-asx-stocks-highly-recommended-to-buy-experts/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX stocks highly recommended to buy: Experts",
-   "summary": "Analysts are excited about the potential of these stocks…",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/2-asx-stocks-highly-recommended-to-buy-experts/",
-   "published": "2026-12-07T20:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/record-inflows-booming-profits-and-a-bargain-price-tag.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This undervalued wide-moat stock is near a 10-year-low P/E, even with record inflows and big profits",
-   "summary": "Schwab boasts high trust in an industry where it matters greatly, plus a wide-moat distribution and custody platform. Misunderstanding around rates and the resilience of the business have driven a big discount to history. We think you can double your money in about four years at…",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/record-inflows-booming-profits-and-a-bargain-price-tag.html",
-   "published": "2026-12-07T19:57:05Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 2.04,
-   "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
-   "published": "2026-12-07T19:56:18Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 2.04,
-   "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
-   "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-   "published": "2026-12-07T19:53:26Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-   "type": "stock",
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "change": 0.31,
-   "headline": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-   "published": "2026-12-07T19:47:37Z",
-   "tags": [
-    "LLY"
-   ],
-   "quote": "LLY"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 2.04,
-   "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-   "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "published": "2026-12-07T19:44:55Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": -10.36,
-   "headline": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-   "summary": "Kalshi traders placed a 55% chance that a merger between SpaceX and Tesla will happen before 2028 despite SEC filings showing such talks have terminated.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-   "published": "2026-12-07T19:34:54Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
   }
  ]
 };
