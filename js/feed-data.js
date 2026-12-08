@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T12:06:32Z",
+ "updated": "2026-12-08T13:26:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "UBER",
+   "name": "Uber",
+   "change": -1.08,
+   "headline": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+   "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-08T13:14:38Z",
+   "tags": [
+    "UBER"
+   ],
+   "quote": "UBER"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
+   "summary": "Guggenheim initiated Booking Holdings at buy with a $195 target, arguing its supply, brand strength and AI partnerships can help offset agent risk.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html",
+   "published": "2026-12-08T13:04:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -0.78,
+   "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+   "published": "2026-12-08T12:33:11Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 0.29,
+   "headline": "Amazon has withstood the tech wreckage. Stifel says buy it",
+   "summary": "Stifel initiated Amazon at buy with a $325 target, citing accelerating AWS growth and hyperscalers’ funding advantage in the AI buildout.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
+   "published": "2026-12-08T12:11:22Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
+   "published": "2026-12-08T12:11:06Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
    "type": "stock",
@@ -92,7 +173,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
    "source": "Cointelegraph",
@@ -142,7 +223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -176,7 +257,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -242,7 +323,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -275,7 +356,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -308,7 +389,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -650,7 +731,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -716,7 +797,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.36,
+   "change": -0.78,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -894,7 +975,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -943,7 +1024,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -1153,7 +1234,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -1170,7 +1251,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -1203,7 +1284,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.72,
+   "change": 2.04,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -1230,86 +1311,6 @@ window.TA_FEED = {
     "TSLA"
    ],
    "quote": "TSLA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/nab-anz-and-westpac-dividends-land-this-month-heres-when-youll-get-paid/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": 1.28,
-   "headline": "NAB, ANZ and Westpac dividends land this month. Here's when you'll get paid",
-   "summary": "Bank investors will get a welcome payout shortly.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/nab-anz-and-westpac-dividends-land-this-month-heres-when-youll-get-paid/",
-   "published": "2026-12-07T19:00:00Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "CSIRO modelling finds renewable-heavy grid the cheapest",
-   "summary": "Australia's science agency and the energy market operator say renewable energy sources remain the cheapest way to build new electricity generation.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
-   "published": "2026-12-07T18:39:42Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/want-a-7-yield-from-property-id-buy-charter-hall-long-wale-reit-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Want a 7% yield from property? I'd buy Charter Hall Long WALE REIT shares",
-   "summary": "This business is attractively priced and offers pleasing passive income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/want-a-7-yield-from-property-id-buy-charter-hall-long-wale-reit-shares/",
-   "published": "2026-12-07T18:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-   "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption",
-   "published": "2026-12-07T18:29:37Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "published": "2026-12-07T18:08:25Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
