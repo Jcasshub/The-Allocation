@@ -2,10 +2,122 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T19:02:58Z",
+ "updated": "2026-12-08T20:10:08Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
+   "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+   "published": "2026-12-08T20:05:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -2.49,
+   "headline": "Online shoppers in limbo as Woolworths hack disrupts purchases",
+   "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
+   "published": "2026-12-08T19:45:45Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/bhp-apa-ramelius-resources-shares-buy-hold-or-sell/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 0.43,
+   "headline": "BHP, APA, Ramelius Resources shares: Buy, hold, or sell?",
+   "summary": "Experts share their views and ratings on three ASX 200 shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/bhp-apa-ramelius-resources-shares-buy-hold-or-sell/",
+   "published": "2026-12-08T19:39:30Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+   "published": "2026-12-08T19:36:24Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "published": "2026-12-08T19:31:25Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/if-i-invest-10000-in-cba-shares-how-much-passive-income-will-i-receive-in-2027-3/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 0.53,
+   "headline": "If I invest $10,000 in CBA shares, how much passive income will I receive in 2027?",
+   "summary": "Can Commonwealth investors bank on good passive income?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/if-i-invest-10000-in-cba-shares-how-much-passive-income-will-i-receive-in-2027-3/",
+   "published": "2026-12-08T19:30:00Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/how-id-build-an-asx-passive-income-portfolio-without-owning-the-big-four-banks/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How I'd build an ASX passive income portfolio without owning the big four banks",
+   "summary": "Not sure about the banks? Here are four alternatives.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/how-id-build-an-asx-passive-income-portfolio-without-owning-the-big-four-banks/",
+   "published": "2026-12-08T19:20:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
    "type": "markets",
@@ -76,7 +188,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -109,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.11,
+   "change": -0.08,
    "headline": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "source": "CNBC",
@@ -142,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.74,
+   "change": 2.01,
    "headline": "Amazon testing four-legged delivery robots in Austin",
    "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
    "source": "CNBC",
@@ -158,7 +270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMD",
    "name": "AMD",
-   "change": -1.97,
+   "change": -2.31,
    "headline": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -207,7 +319,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
    "source": "Cointelegraph",
@@ -304,7 +416,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.74,
+   "change": 2.01,
    "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
    "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
    "source": "CNBC",
@@ -336,7 +448,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
    "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
    "source": "Cointelegraph",
@@ -353,7 +465,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": -2.84,
+   "change": -2.35,
    "headline": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
    "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
    "source": "CNBC",
@@ -385,7 +497,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.11,
+   "change": -1.42,
    "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
    "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
    "source": "Cointelegraph",
@@ -402,7 +514,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.74,
+   "change": 2.01,
    "headline": "Amazon has withstood the tech wreckage. Stifel says buy it",
    "summary": "Stifel initiated Amazon at buy with a $325 target, citing accelerating AWS growth and hyperscalers’ funding advantage in the AI buildout.",
    "source": "CNBC",
@@ -434,7 +546,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 3.23,
+   "change": 3.96,
    "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
    "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
    "source": "CNBC",
@@ -467,7 +579,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.11,
+   "change": -0.08,
    "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
    "source": "CNBC",
@@ -515,7 +627,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
    "source": "Cointelegraph",
@@ -549,7 +661,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.74,
+   "change": 2.01,
    "headline": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
    "summary": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech.",
    "source": "CNBC",
@@ -565,7 +677,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -599,7 +711,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -632,7 +744,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.11,
+   "change": -0.08,
    "headline": "Nvidia investor sues board for damage caused by rehiring Huang",
    "summary": "The lawsuit filed on Friday also alleged Huang breached his fiduciary duties by concealing his relationship with former Megaspeed executive Alice Huang.",
    "source": "CNBC",
@@ -665,7 +777,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -698,7 +810,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -731,7 +843,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -895,7 +1007,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 0.25,
+   "change": 0.98,
    "headline": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
    "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
    "source": "Cointelegraph",
@@ -960,7 +1072,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.11,
+   "change": -0.08,
    "headline": "Could Nvidia shares trade below $100 before the end of next week?",
    "summary": "17 December could be particularly explosive.",
    "source": "Motley Fool Australia",
@@ -1009,7 +1121,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.11,
+   "change": -0.08,
    "headline": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
    "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
    "source": "CNBC",
@@ -1073,7 +1185,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.18,
+   "change": 0.19,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -1139,7 +1251,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.11,
+   "change": -1.42,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -1198,119 +1310,6 @@ window.TA_FEED = {
     "WTC"
    ],
    "quote": "WTC.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "published": "2026-12-08T00:14:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/what-could-my-10000-in-xero-shares-become-in-10-years/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": -1.58,
-   "headline": "What could my $10,000 in Xero shares become in 10 years?",
-   "summary": "I believe there is plenty of scope for the accounting software giant to become more profitable over the next decade.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/what-could-my-10000-in-xero-shares-become-in-10-years/",
-   "published": "2026-12-07T23:53:31Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/i-still-think-aristocrat-shares-are-a-bargain-buy-after-hitting-a-52-week-high-heres-why/",
-   "type": "stock",
-   "ticker": "ALL",
-   "name": "Aristocrat Leisure",
-   "change": -0.18,
-   "headline": "I still think Aristocrat shares are a bargain buy after hitting a 52-week high: Here's why",
-   "summary": "Brokers are also bullish about the gaming stock?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/i-still-think-aristocrat-shares-are-a-bargain-buy-after-hitting-a-52-week-high-heres-why/",
-   "published": "2026-12-07T23:37:01Z",
-   "tags": [
-    "ALL"
-   ],
-   "quote": "ALL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/an-all-night-asx-stock-market-would-be-a-nightmare-heres-why/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "An all-night ASX stock market would be a nightmare. Here's why",
-   "summary": "More trading time might be worse than you might think.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/an-all-night-asx-stock-market-would-be-a-nightmare-heres-why/",
-   "published": "2026-12-07T23:21:55Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/is-the-bhp-share-price-good-value-at-57-85/",
-   "type": "stock",
-   "ticker": "BHP",
-   "name": "BHP Group",
-   "change": 0.43,
-   "headline": "Is the BHP share price good value at $57.85?",
-   "summary": "Here's what I think about the mining giant at current prices.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/is-the-bhp-share-price-good-value-at-57-85/",
-   "published": "2026-12-07T22:49:21Z",
-   "tags": [
-    "BHP"
-   ],
-   "quote": "BHP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/are-premier-investments-shares-worth-buying-by-tomorrow-for-the-6-8-dividend-yield/",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Are Premier Investments shares worth buying (by tomorrow) for the 6.8% dividend yield?",
-   "summary": "Will payouts hold up amid difficult economic conditions?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/are-premier-investments-shares-worth-buying-by-tomorrow-for-the-6-8-dividend-yield/",
-   "published": "2026-12-07T22:30:00Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/2-asx-miners-shaw-partners-tips-to-grow-more-than-170/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX miners Shaw & Partners tips to grow more than 170%",
-   "summary": "Projects at home and abroad have caught the broker's eye.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/2-asx-miners-shaw-partners-tips-to-grow-more-than-170/",
-   "published": "2026-12-07T22:21:16Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
