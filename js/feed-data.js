@@ -2,16 +2,82 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T09:10:49Z",
+ "updated": "2026-12-08T11:02:10Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
+   "published": "2026-12-08T10:31:57Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 0.3,
+   "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
+   "published": "2026-12-08T10:03:06Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T10:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 0.29,
+   "headline": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "summary": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+   "published": "2026-12-08T09:57:31Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
   {
    "id": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -45,7 +111,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -111,7 +177,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -124,11 +190,27 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-08T06:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -161,7 +243,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -435,6 +517,22 @@ window.TA_FEED = {
    "quote": "VGS.AX"
   },
   {
+   "id": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -5.72,
+   "headline": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "published": "2026-12-08T02:17:56Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
    "id": "https://www.fool.com.au/2026/12/08/megaport-and-2-other-asx-shares-tipped-by-brokers-to-climb-96-to-119/",
    "type": "markets",
    "ticker": "MKTS",
@@ -487,7 +585,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -553,7 +651,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.19,
+   "change": -1.9,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -731,7 +829,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -780,7 +878,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -922,6 +1020,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -2.49,
+   "headline": "Woolworths cyber incident shuts down online shopping services — as it happened",
+   "summary": "Woolworths has taken its online shopping services offline amid a cyber incident, with the move impacting associated businesses as well. Look back on the day's business blog.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304",
+   "published": "2026-12-07T20:18:48Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/07/wells-fargo-says-the-sp-500-should-climb-for-another-year-even-in-a-show-me-market-.html",
    "type": "markets",
    "ticker": "MKTS",
@@ -974,7 +1088,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -991,7 +1105,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -1024,7 +1138,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -1185,7 +1299,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.65,
+   "change": 0.3,
    "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
    "source": "Cointelegraph",
@@ -1194,119 +1308,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
-   "summary": "Uncle Nearest co-founders Fawn Weaver and Keith Weaver by 2023 were \"simply making up revenue to hit their forecasts,\" New York federal prosecutors said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-   "published": "2026-12-07T17:01:44Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "type": "stock",
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "change": 0.31,
-   "headline": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
-   "summary": "Lilly CEO David Ricks will speak to CNBC after the event ends on Monday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "published": "2026-12-07T16:54:44Z",
-   "tags": [
-    "LLY"
-   ],
-   "quote": "LLY"
-  },
-  {
-   "id": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-   "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
-   "published": "2026-12-07T16:52:29Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": -0.94,
-   "headline": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
-   "summary": "IBM stock is outperforming a weak market Monday as investors see Big Blue as a winner in a post-quantum cryptography world.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/ibm-bucks-tech-sell-off-as-quantum-security-bets-pick-up-on-wall-street.html",
-   "published": "2026-12-07T16:24:27Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-   "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-   "published": "2026-12-07T16:23:00Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
-   "summary": "Spotify was the subject of our very first column for CNBC Pro on May 1st, 2025.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/this-is-one-of-the-first-best-stocks-ever-josh-brown-on-how-to-trade-the-recent-breakout.html",
-   "published": "2026-12-07T16:14:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're booking big profits in our other cybersecurity stock",
-   "summary": "The stocks are simply too hot, and our discipline dictates we take some profits when shares run up this quickly.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
-   "published": "2026-12-07T16:07:53Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
