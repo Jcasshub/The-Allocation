@@ -2,10 +2,93 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T07:25:05Z",
+ "updated": "2026-12-08T09:10:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.65,
+   "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+   "published": "2026-12-08T08:31:57Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "published": "2026-12-08T07:53:49Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.65,
+   "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push",
+   "published": "2026-12-08T07:43:49Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australia sues China-linked rare earths investors on national security grounds",
+   "summary": "Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358",
+   "published": "2026-12-08T07:39:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -5.72,
+   "headline": "Nvidia investor sues board for damage caused by rehiring Huang",
+   "summary": "The lawsuit filed on Friday also alleged Huang breached his fiduciary duties by concealing his relationship with former Megaspeed executive Alice Huang.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html",
+   "published": "2026-12-08T07:32:39Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
    "type": "markets",
@@ -28,7 +111,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -45,7 +128,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -78,7 +161,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -404,7 +487,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin has been a terrible five-year investment. Why it could get worse",
    "summary": "Bitcoin is facing a new threat to its relevance.",
    "source": "Motley Fool Australia",
@@ -470,7 +553,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.77,
+   "change": -4.19,
    "headline": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
    "source": "Cointelegraph",
@@ -648,7 +731,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin treasury firms split on strategy amid market downturn",
    "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
    "source": "Cointelegraph",
@@ -697,7 +780,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
    "source": "Cointelegraph",
@@ -891,7 +974,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
    "source": "Cointelegraph",
@@ -908,7 +991,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
    "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
    "source": "CNBC",
@@ -941,7 +1024,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
    "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
    "source": "CNBC",
@@ -1102,7 +1185,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.52,
+   "change": -1.65,
    "headline": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
    "source": "Cointelegraph",
@@ -1224,86 +1307,6 @@ window.TA_FEED = {
    "published": "2026-12-07T16:07:53Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": -10.36,
-   "headline": "Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks",
-   "summary": "The collapse of talks is a blow to Elon Musk's plan to unify his trillion-dollar empire.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462",
-   "published": "2026-12-07T15:21:52Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "New York Times to acquire film review platform Letterboxd",
-   "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-   "published": "2026-12-07T14:28:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're cutting our position in this embattled stock by more than a third",
-   "summary": "This move is consistent with the guidance we've shared regarding the need to take some off the table to preserve capital.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
-   "published": "2026-12-07T14:17:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-07T14:10:09Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "UK to extend digital securities sandbox to 2032 under Project Athena",
-   "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization",
-   "published": "2026-12-07T13:51:07Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
