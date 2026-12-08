@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-08T21:59:28Z",
+ "updated": "2026-12-08T23:02:04Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.77,
+   "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "published": "2026-12-08T22:56:25Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/2-appealing-asx-blue-chip-shares-that-experts-think-are-buys/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 appealing ASX blue-chip shares that experts think are buys",
+   "summary": "These businesses could be underrated opportunities…",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/2-appealing-asx-blue-chip-shares-that-experts-think-are-buys/",
+   "published": "2026-12-08T22:55:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/3-reasons-id-load-up-on-csl-shares-before-the-end-of-the-year/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": -0.81,
+   "headline": "3 reasons I'd load up on CSL shares before the end of the year",
+   "summary": "The ASX biotech company claims 2026 as a reset year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/3-reasons-id-load-up-on-csl-shares-before-the-end-of-the-year/",
+   "published": "2026-12-08T22:40:00Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/the-2-asx-shares-im-buying-my-kids-for-christmas-and-how-to-do-it/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 2 ASX shares I'm buying my kids for Christmas, and how to do it",
+   "summary": "The gift that hopefully keeps on giving.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/the-2-asx-shares-im-buying-my-kids-for-christmas-and-how-to-do-it/",
+   "published": "2026-12-08T22:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/how-much-income-could-i-make-from-nab-shares-by-2030/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": 1.28,
+   "headline": "How much income could I make from NAB shares by 2030?",
+   "summary": "I've been looking at how much the banking giant could afford to pay its shareholders over the next few years.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/how-much-income-could-i-make-from-nab-shares-by-2030/",
+   "published": "2026-12-08T22:19:25Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/09/woolworths-cybersecurity-issues-mount-is-it-time-to-bet-on-coles/",
    "type": "stock",
@@ -380,7 +460,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -511,7 +591,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
    "source": "Cointelegraph",
@@ -640,7 +720,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
    "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
    "source": "Cointelegraph",
@@ -689,7 +769,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.27,
+   "change": -1.1,
    "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
    "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
    "source": "Cointelegraph",
@@ -819,7 +899,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
    "source": "Cointelegraph",
@@ -869,7 +949,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
    "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
    "source": "Cointelegraph",
@@ -903,7 +983,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
    "source": "Cointelegraph",
@@ -969,7 +1049,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
    "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
    "source": "CNBC",
@@ -1002,7 +1082,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
    "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
    "source": "Cointelegraph",
@@ -1035,7 +1115,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.54,
+   "change": -0.08,
    "headline": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
    "source": "Cointelegraph",
@@ -1226,87 +1306,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/bhp-shares-back-on-top-as-recovery-morphs-into-potential-santa-rally/",
-   "type": "stock",
-   "ticker": "BHP",
-   "name": "BHP Group",
-   "change": 0.43,
-   "headline": "BHP shares back on top as recovery morphs into potential Santa rally",
-   "summary": "The ASX 200 is already up 2.5% this month.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/bhp-shares-back-on-top-as-recovery-morphs-into-potential-santa-rally/",
-   "published": "2026-12-08T02:57:35Z",
-   "tags": [
-    "BHP"
-   ],
-   "quote": "BHP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/down-63-what-on-earth-happened-to-droneshield-shares-in-2026/",
-   "type": "stock",
-   "ticker": "DRO",
-   "name": "DroneShield",
-   "change": -3.1,
-   "headline": "Down 63%: What on earth happened to DroneShield shares in 2026?",
-   "summary": "Is there any chance of a rebound ahead?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/down-63-what-on-earth-happened-to-droneshield-shares-in-2026/",
-   "published": "2026-12-08T02:32:37Z",
-   "tags": [
-    "DRO"
-   ],
-   "quote": "DRO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/could-nvidia-shares-trade-below-100-before-the-end-of-next-week/",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.77,
-   "headline": "Could Nvidia shares trade below $100 before the end of next week?",
-   "summary": "17 December could be particularly explosive.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/could-nvidia-shares-trade-below-100-before-the-end-of-next-week/",
-   "published": "2026-12-08T02:26:36Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/is-the-nab-share-price-a-cheap-buy-in-december/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": 1.28,
-   "headline": "Is the NAB share price a cheap buy in December?",
-   "summary": "There is one area of the Australian economy that I think could give this bank an advantage heading into 2027.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/is-the-nab-share-price-a-cheap-buy-in-december/",
-   "published": "2026-12-08T02:23:40Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/08/why-i-would-make-the-vanguard-vgs-etf-one-of-my-first-investments-in-2027/",
-   "type": "etf",
-   "ticker": "VGS",
-   "name": "Vanguard International Shares ETF",
-   "change": 0.13,
-   "headline": "Why I would make the Vanguard VGS ETF one of my first investments in 2027",
-   "summary": "I think there are opportunities in global share markets that extend well beyond the current AI investment boom.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/08/why-i-would-make-the-vanguard-vgs-etf-one-of-my-first-investments-in-2027/",
-   "published": "2026-12-08T02:22:12Z",
-   "tags": [
-    "VGS",
-    "ETFs"
-   ],
-   "quote": "VGS.AX"
   }
  ]
 };
