@@ -2,10 +2,124 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T11:43:56Z",
+ "updated": "2026-12-09T13:38:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 4.72,
+   "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
+   "published": "2026-12-09T13:30:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": -1.91,
+   "headline": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
+   "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-09T13:21:02Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T13:05:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "published": "2026-12-09T13:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "AI anxiety and housing costs push young US adults toward speculation",
+   "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
+   "published": "2026-12-09T12:59:48Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
+   "summary": "Piper Sandler kept Robinhood overweight and cut its target to $110, still implying nearly 59% upside from Tuesday's $69.38 close.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+   "published": "2026-12-09T12:48:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+   "summary": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+   "published": "2026-12-09T12:44:52Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
    "type": "markets",
@@ -44,7 +158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.43,
+   "change": 4.72,
    "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
    "source": "Cointelegraph",
@@ -61,7 +175,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 2.36,
+   "change": 9.01,
    "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
    "source": "Cointelegraph",
@@ -127,7 +241,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.05,
+   "change": 2.58,
    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
    "source": "Cointelegraph",
@@ -160,7 +274,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.43,
+   "change": 4.72,
    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
    "source": "Cointelegraph",
@@ -242,7 +356,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.05,
+   "change": 2.58,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -648,7 +762,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.43,
+   "change": 4.72,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -1178,7 +1292,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.43,
+   "change": 4.72,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -1186,120 +1300,6 @@ window.TA_FEED = {
    "published": "2026-12-08T17:01:59Z",
    "tags": [
     "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
-   "summary": "The company is benefiting from AI data-center and defense demand, while debt, acquisitions and customer delays weigh on the stock.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-   "published": "2026-12-08T17:01:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.77,
-   "headline": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "published": "2026-12-08T16:59:24Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-   "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-   "published": "2026-12-08T16:58:06Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.63,
-   "headline": "Amazon testing four-legged delivery robots in Austin",
-   "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "published": "2026-12-08T16:56:42Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
-   "type": "stock",
-   "ticker": "AMD",
-   "name": "AMD",
-   "change": -2.27,
-   "headline": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
-   "published": "2026-12-08T16:54:37Z",
-   "tags": [
-    "AMD"
-   ],
-   "quote": "AMD"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-   "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-   "published": "2026-12-08T16:27:27Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-   "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
-   "published": "2026-12-08T16:18:59Z",
-   "tags": [
     "Crypto"
    ],
    "quote": null
