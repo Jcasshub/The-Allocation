@@ -2,16 +2,129 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T15:43:31Z",
+ "updated": "2026-12-09T17:33:35Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Wall Street already has the customers crypto wants",
+   "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+   "published": "2026-12-09T17:21:03Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "type": "stock",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": 0.05,
+   "headline": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+   "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "published": "2026-12-09T17:10:11Z",
+   "tags": [
+    "AVGO"
+   ],
+   "quote": "AVGO"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
+   "summary": "Alger CEO Dan Chung remains bullish on AI after the sell-off, highlighting Anthropic, TSMC, cybersecurity and other long-term opportunities.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+   "published": "2026-12-09T17:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+   "published": "2026-12-09T16:53:48Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "type": "stock",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": -1.2,
+   "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "published": "2026-12-09T16:52:43Z",
+   "tags": [
+    "GOOGL"
+   ],
+   "quote": "GOOGL"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 7.81,
+   "headline": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
+   "published": "2026-12-09T16:27:50Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
+   "summary": "Lattice Semiconductor is likely to gain ground as advancements in quantum computing spark calls for more sophisticated security solutions, per Deutsche Bank.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
+   "published": "2026-12-09T16:02:33Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.34,
+   "change": 1.89,
    "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
    "summary": "Oracle options are implying an historically large move when it reports next week",
    "source": "CNBC",
@@ -27,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": -2.0,
+   "change": -2.46,
    "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
    "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
    "source": "CNBC",
@@ -59,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.34,
+   "change": 1.89,
    "headline": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
    "summary": "Canaccord initiated Nvidia and CoreWeave at buy, citing durable AI demand and discounts created by investor fears.",
    "source": "CNBC",
@@ -75,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 1.35,
+   "change": 0.83,
    "headline": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
    "summary": "Goldman says the S&P 500 could rise about 1% if the Fed's 2027 median dot signals one hike after Wednesday's meeting.",
    "source": "CNBC",
@@ -107,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "INTC",
    "name": "Intel",
-   "change": 2.37,
+   "change": 1.17,
    "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
    "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
    "source": "CNBC",
@@ -140,7 +253,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.8,
+   "change": 7.81,
    "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
    "source": "Cointelegraph",
@@ -157,7 +270,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.8,
+   "change": 7.81,
    "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
    "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
    "source": "Cointelegraph",
@@ -174,7 +287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.42,
+   "change": 5.32,
    "headline": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
    "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
    "source": "Cointelegraph",
@@ -191,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 9.97,
+   "change": 9.79,
    "headline": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
    "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
    "source": "CNBC",
@@ -305,7 +418,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SPOT",
    "name": "Spotify",
-   "change": 0.72,
+   "change": 0.7,
    "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
    "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
    "source": "CNBC",
@@ -321,7 +434,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.8,
+   "change": 7.81,
    "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
    "source": "Cointelegraph",
@@ -338,7 +451,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 10.0,
+   "change": 8.54,
    "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
    "source": "Cointelegraph",
@@ -404,7 +517,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.42,
+   "change": 5.32,
    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
    "source": "Cointelegraph",
@@ -437,7 +550,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.8,
+   "change": 7.81,
    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
    "source": "Cointelegraph",
@@ -519,7 +632,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.42,
+   "change": 5.32,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -893,7 +1006,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GM",
    "name": "General Motors",
-   "change": 0.18,
+   "change": -0.52,
    "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
    "source": "CNBC",
@@ -925,7 +1038,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 8.8,
+   "change": 7.81,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -990,7 +1103,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.34,
+   "change": 1.89,
    "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
    "source": "CNBC",
@@ -1192,118 +1305,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/qantas-shares-dividend-dates-for-2027/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": -1.46,
-   "headline": "Qantas shares: Dividend dates for 2027",
-   "summary": "Despite soaring fuel costs, Qantas paid a decent dividend of 39.6 cents per share for FY26.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/qantas-shares-dividend-dates-for-2027/",
-   "published": "2026-12-08T20:30:00Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "published": "2026-12-08T20:29:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-   "type": "stock",
-   "ticker": "BA",
-   "name": "Boeing",
-   "change": -0.24,
-   "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-   "published": "2026-12-08T20:26:50Z",
-   "tags": [
-    "BA"
-   ],
-   "quote": "BA"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
-   "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
-   "published": "2026-12-08T20:05:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-   "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-   "published": "2026-12-08T20:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.59,
-   "headline": "Online shoppers in limbo as Woolworths hack disrupts purchases",
-   "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-cyber-incident-online-shopping/107477270",
-   "published": "2026-12-08T19:45:45Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/bhp-apa-ramelius-resources-shares-buy-hold-or-sell/",
-   "type": "stock",
-   "ticker": "BHP",
-   "name": "BHP Group",
-   "change": -0.52,
-   "headline": "BHP, APA, Ramelius Resources shares: Buy, hold, or sell?",
-   "summary": "Experts share their views and ratings on three ASX 200 shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/bhp-apa-ramelius-resources-shares-buy-hold-or-sell/",
-   "published": "2026-12-08T19:39:30Z",
-   "tags": [
-    "BHP"
-   ],
-   "quote": "BHP.AX"
   }
  ]
 };
