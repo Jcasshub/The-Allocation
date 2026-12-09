@@ -2,10 +2,77 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T07:50:54Z",
+ "updated": "2026-12-09T09:57:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "summary": "Treasury yields fell on Wednesday as investors await the Federal Reserve's final interest rate decision of 2026 later in the session.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+   "published": "2026-12-09T09:48:57Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -0.6,
+   "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+   "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+   "published": "2026-12-09T08:56:39Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+   "summary": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "published": "2026-12-09T08:49:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 1.21,
+   "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+   "published": "2026-12-09T08:20:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
    "type": "stock",
@@ -76,7 +143,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.15,
+   "change": -0.6,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -482,7 +549,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.45,
+   "change": 1.21,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -1012,7 +1079,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.45,
+   "change": 1.21,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -1160,7 +1227,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.45,
+   "change": 1.21,
    "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
    "source": "Cointelegraph",
@@ -1234,70 +1301,6 @@ window.TA_FEED = {
    "tags": [
     "Rates",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-   "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes",
-   "published": "2026-12-08T14:20:01Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-   "summary": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "published": "2026-12-08T14:08:42Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.63,
-   "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-   "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-   "published": "2026-12-08T14:00:01Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash poll sees near-unanimous support for quantum security measures",
-   "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures",
-   "published": "2026-12-08T13:43:40Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
