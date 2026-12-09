@@ -2,10 +2,109 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T09:57:22Z",
+ "updated": "2026-12-09T11:43:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+   "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "published": "2026-12-09T11:39:59Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "type": "stock",
+   "ticker": "SPOT",
+   "name": "Spotify",
+   "change": 1.07,
+   "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "published": "2026-12-09T11:06:49Z",
+   "tags": [
+    "SPOT"
+   ],
+   "quote": "SPOT"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 1.43,
+   "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash",
+   "published": "2026-12-09T11:05:16Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
+   "type": "crypto",
+   "ticker": "HYPE",
+   "name": "Hyperliquid",
+   "change": 2.36,
+   "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
+   "published": "2026-12-09T10:51:03Z",
+   "tags": [
+    "HYPE",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+   "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+   "published": "2026-12-09T10:27:38Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
+   "published": "2026-12-09T10:01:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
    "type": "markets",
@@ -28,7 +127,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.6,
+   "change": -1.05,
    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
    "source": "Cointelegraph",
@@ -61,7 +160,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.21,
+   "change": 1.43,
    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
    "source": "Cointelegraph",
@@ -143,7 +242,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.6,
+   "change": -1.05,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -549,7 +648,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.21,
+   "change": 1.43,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -1079,7 +1178,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.21,
+   "change": 1.43,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -1202,105 +1301,6 @@ window.TA_FEED = {
    "published": "2026-12-08T16:18:59Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Peterson: Why this could be the last boring Fed meeting",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "published": "2026-12-08T16:05:05Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.21,
-   "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
-   "published": "2026-12-08T15:43:28Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-   "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi",
-   "published": "2026-12-08T15:29:27Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-   "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-   "published": "2026-12-08T15:03:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "published": "2026-12-08T14:40:10Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "published": "2026-12-08T14:32:57Z",
-   "tags": [
-    "Rates",
-    "Markets"
    ],
    "quote": null
   }
