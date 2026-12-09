@@ -2,16 +2,162 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T13:38:56Z",
+ "updated": "2026-12-09T15:43:31Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.34,
+   "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "summary": "Oracle options are implying an historically large move when it reports next week",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+   "published": "2026-12-09T15:31:37Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": -2.0,
+   "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "published": "2026-12-09T15:17:20Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "November home sales plunge nearly 15%, even as prices finally fall",
+   "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+   "published": "2026-12-09T15:02:52Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.34,
+   "headline": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
+   "summary": "Canaccord initiated Nvidia and CoreWeave at buy, citing durable AI demand and discounts created by investor fears.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
+   "published": "2026-12-09T15:01:04Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": 1.35,
+   "headline": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
+   "summary": "Goldman says the S&P 500 could rise about 1% if the Fed's 2027 median dot signals one hike after Wednesday's meeting.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
+   "published": "2026-12-09T14:53:17Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
+   "id": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Polymarket says funding commitments exceed target amid delay report",
+   "summary": "Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
+   "published": "2026-12-09T14:41:15Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+   "type": "stock",
+   "ticker": "INTC",
+   "name": "Intel",
+   "change": 2.37,
+   "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+   "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+   "published": "2026-12-09T14:37:50Z",
+   "tags": [
+    "INTC"
+   ],
+   "quote": "INTC"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+   "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "published": "2026-12-09T14:35:51Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 8.8,
+   "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
+   "published": "2026-12-09T14:16:46Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.72,
+   "change": 8.8,
    "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
    "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
    "source": "Cointelegraph",
@@ -24,11 +170,28 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 8.42,
+   "headline": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+   "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
+   "published": "2026-12-09T13:30:00Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -1.91,
+   "change": 9.97,
    "headline": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
    "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
    "source": "CNBC",
@@ -142,7 +305,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SPOT",
    "name": "Spotify",
-   "change": 1.07,
+   "change": 0.72,
    "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
    "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
    "source": "CNBC",
@@ -158,7 +321,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.72,
+   "change": 8.8,
    "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
    "source": "Cointelegraph",
@@ -175,7 +338,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 9.01,
+   "change": 10.0,
    "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
    "source": "Cointelegraph",
@@ -241,7 +404,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.58,
+   "change": 8.42,
    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
    "source": "Cointelegraph",
@@ -274,7 +437,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.72,
+   "change": 8.8,
    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
    "source": "Cointelegraph",
@@ -356,7 +519,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.58,
+   "change": 8.42,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -730,7 +893,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GM",
    "name": "General Motors",
-   "change": -0.76,
+   "change": 0.18,
    "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
    "source": "CNBC",
@@ -762,7 +925,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.72,
+   "change": 8.8,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -827,7 +990,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.77,
+   "change": 2.34,
    "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
    "source": "CNBC",
@@ -1067,7 +1230,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -0.65,
+   "change": -0.24,
    "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1141,168 +1304,6 @@ window.TA_FEED = {
     "BHP"
    ],
    "quote": "BHP.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-   "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
-   "published": "2026-12-08T19:36:24Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-   "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "published": "2026-12-08T19:31:25Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/if-i-invest-10000-in-cba-shares-how-much-passive-income-will-i-receive-in-2027-3/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": -0.96,
-   "headline": "If I invest $10,000 in CBA shares, how much passive income will I receive in 2027?",
-   "summary": "Can Commonwealth investors bank on good passive income?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/if-i-invest-10000-in-cba-shares-how-much-passive-income-will-i-receive-in-2027-3/",
-   "published": "2026-12-08T19:30:00Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/how-id-build-an-asx-passive-income-portfolio-without-owning-the-big-four-banks/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How I'd build an ASX passive income portfolio without owning the big four banks",
-   "summary": "Not sure about the banks? Here are four alternatives.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/how-id-build-an-asx-passive-income-portfolio-without-owning-the-big-four-banks/",
-   "published": "2026-12-08T19:20:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-   "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-   "published": "2026-12-08T18:33:07Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-   "summary": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
-   "published": "2026-12-08T18:14:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Borrowers pay an extra $68m a day after year of rate hikes",
-   "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-   "published": "2026-12-08T18:00:00Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.59,
-   "headline": "Woolworths still reeling from cyber attack as online services remain shut down",
-   "summary": "The website and rewards program of Australia's largest supermarket remain \"temporarily unavailable\" after its second cyber incident in under a week.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
-   "published": "2026-12-08T17:11:23Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.59,
-   "headline": "Woolworths to refund online orders as company scrambles to respond to hack",
-   "summary": "The website and rewards program of the supermarket giant remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
-   "published": "2026-12-08T17:11:23Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 4.72,
-   "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
-   "published": "2026-12-08T17:01:59Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
