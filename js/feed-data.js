@@ -2,10 +2,190 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T17:33:35Z",
+ "updated": "2026-12-09T19:03:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+   "summary": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "published": "2026-12-09T19:02:41Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "summary": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "published": "2026-12-09T19:01:25Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+   "published": "2026-12-09T18:50:41Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+   "summary": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+   "published": "2026-12-09T18:46:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+   "type": "stock",
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "change": -1.43,
+   "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+   "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+   "published": "2026-12-09T18:43:35Z",
+   "tags": [
+    "PEP"
+   ],
+   "quote": "PEP"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/up-more-than-50-this-week-this-clothes-retailer-is-sitting-on-a-pile-of-cash/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Up more than 50% this week, this clothes retailer is sitting on a pile of cash",
+   "summary": "This company's turnaround appears to be on track.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/up-more-than-50-this-week-this-clothes-retailer-is-sitting-on-a-pile-of-cash/",
+   "published": "2026-12-09T18:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+   "published": "2026-12-09T18:21:30Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 1.69,
+   "headline": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "summary": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "published": "2026-12-09T18:00:35Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -3.59,
+   "headline": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
+   "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
+   "published": "2026-12-09T18:00:00Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
+   "summary": "Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240",
+   "published": "2026-12-09T18:00:00Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "published": "2026-12-09T17:40:53Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
    "type": "crypto",
@@ -27,7 +207,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 0.05,
+   "change": 0.31,
    "headline": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
    "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
    "source": "CNBC",
@@ -75,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.2,
+   "change": -1.1,
    "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
    "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
    "source": "CNBC",
@@ -91,7 +271,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "Bitcoin reclaims $50K as markets await Fed rate decision",
    "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
    "source": "Cointelegraph",
@@ -124,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.89,
+   "change": 1.69,
    "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
    "summary": "Oracle options are implying an historically large move when it reports next week",
    "source": "CNBC",
@@ -140,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": -2.46,
+   "change": -2.78,
    "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
    "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
    "source": "CNBC",
@@ -172,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.89,
+   "change": 1.69,
    "headline": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
    "summary": "Canaccord initiated Nvidia and CoreWeave at buy, citing durable AI demand and discounts created by investor fears.",
    "source": "CNBC",
@@ -188,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.83,
+   "change": 0.8,
    "headline": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
    "summary": "Goldman says the S&P 500 could rise about 1% if the Fed's 2027 median dot signals one hike after Wednesday's meeting.",
    "source": "CNBC",
@@ -220,7 +400,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "INTC",
    "name": "Intel",
-   "change": 1.17,
+   "change": 1.9,
    "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
    "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
    "source": "CNBC",
@@ -253,7 +433,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
    "source": "Cointelegraph",
@@ -270,7 +450,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
    "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
    "source": "Cointelegraph",
@@ -287,7 +467,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.32,
+   "change": 4.64,
    "headline": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
    "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
    "source": "Cointelegraph",
@@ -304,7 +484,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 9.79,
+   "change": 10.24,
    "headline": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
    "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
    "source": "CNBC",
@@ -418,7 +598,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SPOT",
    "name": "Spotify",
-   "change": 0.7,
+   "change": 0.57,
    "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
    "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
    "source": "CNBC",
@@ -434,7 +614,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
    "source": "Cointelegraph",
@@ -451,7 +631,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "HYPE",
    "name": "Hyperliquid",
-   "change": 8.54,
+   "change": 5.33,
    "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
    "source": "Cointelegraph",
@@ -517,7 +697,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.32,
+   "change": 4.64,
    "headline": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
    "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
    "source": "Cointelegraph",
@@ -550,7 +730,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
    "source": "Cointelegraph",
@@ -632,7 +812,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.32,
+   "change": 4.64,
    "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "source": "Cointelegraph",
@@ -1006,7 +1186,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GM",
    "name": "General Motors",
-   "change": -0.52,
+   "change": -0.56,
    "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
    "source": "CNBC",
@@ -1038,7 +1218,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.81,
+   "change": 6.31,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -1103,7 +1283,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.89,
+   "change": 1.69,
    "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
    "source": "CNBC",
@@ -1125,182 +1305,6 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/09/2-appealing-asx-blue-chip-shares-that-experts-think-are-buys/",
    "published": "2026-12-08T22:55:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/3-reasons-id-load-up-on-csl-shares-before-the-end-of-the-year/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": -0.35,
-   "headline": "3 reasons I'd load up on CSL shares before the end of the year",
-   "summary": "The ASX biotech company claims 2026 as a reset year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/3-reasons-id-load-up-on-csl-shares-before-the-end-of-the-year/",
-   "published": "2026-12-08T22:40:00Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-08T22:34:51Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/the-2-asx-shares-im-buying-my-kids-for-christmas-and-how-to-do-it/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The 2 ASX shares I'm buying my kids for Christmas, and how to do it",
-   "summary": "The gift that hopefully keeps on giving.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/the-2-asx-shares-im-buying-my-kids-for-christmas-and-how-to-do-it/",
-   "published": "2026-12-08T22:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/how-much-income-could-i-make-from-nab-shares-by-2030/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": -1.03,
-   "headline": "How much income could I make from NAB shares by 2030?",
-   "summary": "I've been looking at how much the banking giant could afford to pay its shareholders over the next few years.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/how-much-income-could-i-make-from-nab-shares-by-2030/",
-   "published": "2026-12-08T22:19:25Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/woolworths-cybersecurity-issues-mount-is-it-time-to-bet-on-coles/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.59,
-   "headline": "Woolworths' cybersecurity issues mount. Is it time to bet on Coles?",
-   "summary": "Woolworths remains offline as cyber crisis deepens.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/woolworths-cybersecurity-issues-mount-is-it-time-to-bet-on-coles/",
-   "published": "2026-12-08T21:44:51Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/why-id-buy-these-asx-dividend-shares-for-both-income-and-capital-growth-including-universal-store/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why I'd buy these ASX dividend shares for both income and capital growth (including Universal Store)",
-   "summary": "Let's see what sort of yields these shares offer.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/why-id-buy-these-asx-dividend-shares-for-both-income-and-capital-growth-including-universal-store/",
-   "published": "2026-12-08T21:40:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/baby-bunting-bounce-what-the-brokers-are-saying-about-the-share-price/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Baby Bunting bounce? What the brokers are saying about the share price",
-   "summary": "This retailer's shares are looking like a bargain.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/baby-bunting-bounce-what-the-brokers-are-saying-about-the-share-price/",
-   "published": "2026-12-08T21:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
-   "summary": "U.S. stocks rose on Tuesday as the three major averages recovered a bit from their recent losses.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "published": "2026-12-08T21:20:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-   "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
-   "published": "2026-12-08T21:19:13Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/why-wesfarmers-shares-are-a-retirees-dream-for-fy27-2/",
-   "type": "stock",
-   "ticker": "WES",
-   "name": "Wesfarmers",
-   "change": -0.55,
-   "headline": "Why Wesfarmers shares are a retiree's dream for FY27",
-   "summary": "The Bunnings and Kmart owner has a strong offering for retirees.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/why-wesfarmers-shares-are-a-retirees-dream-for-fy27-2/",
-   "published": "2026-12-08T21:00:00Z",
-   "tags": [
-    "WES"
-   ],
-   "quote": "WES.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/09/5-things-to-watch-on-the-asx-200-on-wednesday-09-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Wednesday",
-   "summary": "Here's what to expect on the local market today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/09/5-things-to-watch-on-the-asx-200-on-wednesday-09-december-2026/",
-   "published": "2026-12-08T20:42:26Z",
    "tags": [
     "Markets"
    ],
