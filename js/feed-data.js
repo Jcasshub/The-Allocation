@@ -2,10 +2,139 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T03:14:50Z",
+ "updated": "2026-12-09T05:35:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Lawyer 'admits he misappropriated money' in missing deposits court case",
+   "summary": "Developer Landmark has alleged that in excess of $19 million has gone missing in relation to works at Dee Why and Blacktown.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260",
+   "published": "2026-12-09T05:22:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+   "summary": "The bank now expects Kospi to reach 7,500 next year, sharply lower than its estimates for 2026 at 10,000.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+   "published": "2026-12-09T05:04:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/unisuper-was-recently-named-superannuation-fund-of-the-year-what-are-its-top-10-investments/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "UniSuper was recently named superannuation fund of the year. What are its top 10 investments?",
+   "summary": "Let's have a look under the hood.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/unisuper-was-recently-named-superannuation-fund-of-the-year-what-are-its-top-10-investments/",
+   "published": "2026-12-09T04:05:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/which-heavy-hitter-has-just-joined-the-droneshield-board/",
+   "type": "stock",
+   "ticker": "DRO",
+   "name": "DroneShield",
+   "change": 4.0,
+   "headline": "Which heavy hitter has just joined the DroneShield board?",
+   "summary": "The company now has a depth of experience advising it.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/which-heavy-hitter-has-just-joined-the-droneshield-board/",
+   "published": "2026-12-09T03:53:29Z",
+   "tags": [
+    "DRO"
+   ],
+   "quote": "DRO.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/nyrstar-port-pirie-hobart-smelters-in-bleak-trafigura-report/107478450",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australian smelter operations valued at 'nil' in bleak statement",
+   "summary": "The latest annual report from Nyrstar's parent company has painted a grim picture of the state of its Australian operations, fuelling further uncertainty for more than 1,000 workers at the Port Pirie and Hobart smelters.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/nyrstar-port-pirie-hobart-smelters-in-bleak-trafigura-report/107478450",
+   "published": "2026-12-09T03:35:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+   "summary": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "published": "2026-12-09T03:34:04Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/09/xero-and-2-other-asx-shares-tipped-by-brokers-to-climb-up-to-64/",
+   "type": "stock",
+   "ticker": "XRO",
+   "name": "Xero",
+   "change": 6.02,
+   "headline": "Xero and 2 other ASX shares tipped by brokers to climb up to 64%",
+   "summary": "Experts tip more upside ahead for these ASX shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/09/xero-and-2-other-asx-shares-tipped-by-brokers-to-climb-up-to-64/",
+   "published": "2026-12-09T03:31:25Z",
+   "tags": [
+    "XRO"
+   ],
+   "quote": "XRO.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+   "published": "2026-12-09T03:20:41Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
    "type": "markets",
@@ -45,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "HUB",
    "name": "HUB24",
-   "change": 1.44,
+   "change": 0.45,
    "headline": "Why I would buy HUB24 shares and hold them for 10 years",
    "summary": "There are a few reasons why I would be prepared to pay a premium to own this business for the next decade.",
    "source": "Motley Fool Australia",
@@ -61,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 1.79,
+   "change": 0.97,
    "headline": "Pro Medicus, Qantas, CBA shares: Buy, hold, or sell?",
    "summary": "Do you have any of these shares in your portfolio?",
    "source": "Motley Fool Australia",
@@ -110,7 +239,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 5.74,
+   "change": 4.59,
    "headline": "Why I would buy Zip and these ASX shares for 2027",
    "summary": "I think investors could start to see more of the financial benefits of these companies' recent investments next year.",
    "source": "Motley Fool Australia",
@@ -126,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 1.79,
+   "change": 0.97,
    "headline": "Pro Medicus signs fourth major deal in recent months",
    "summary": "The wins are stacking up for this technology company.",
    "source": "Motley Fool Australia",
@@ -175,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NST",
    "name": "Northern Star",
-   "change": -8.86,
+   "change": -9.16,
    "headline": "Northern Star shares plunge after takeover suitor walks away",
    "summary": "A revised offer was not enough to get the board over the line.",
    "source": "Motley Fool Australia",
@@ -191,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -0.46,
+   "change": -0.4,
    "headline": "Could the Macquarie share price hit $300 in 2027?",
    "summary": "I've identified two ways the investment bank's shares could reach this milestone.",
    "source": "Motley Fool Australia",
@@ -207,7 +336,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.37,
+   "change": -3.59,
    "headline": "Woolworths distribution centres move to manual systems in wake of hack",
    "summary": "The transport union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.",
    "source": "ABC News",
@@ -223,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 8.39,
+   "change": 8.7,
    "headline": "NextDC shares jump 10%. Is it a takeover target?",
    "summary": "This data centre operator is catching the eye of investors on Wednesday.",
    "source": "Motley Fool Australia",
@@ -271,7 +400,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.8,
+   "change": 0.83,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -320,7 +449,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GMG",
    "name": "Goodman Group",
-   "change": 0.99,
+   "change": 0.07,
    "headline": "Top brokers name 3 ASX shares to buy now (including Goodman Group)",
    "summary": "Here's what brokers are recommending as buys this week.",
    "source": "Motley Fool Australia",
@@ -368,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -0.07,
+   "change": -0.35,
    "headline": "3 reasons I'd load up on CSL shares before the end of the year",
    "summary": "The ASX biotech company claims 2026 as a reset year.",
    "source": "Motley Fool Australia",
@@ -378,6 +507,22 @@ window.TA_FEED = {
     "CSL"
    ],
    "quote": "CSL.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-08T22:34:51Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.fool.com.au/2026/12/09/the-2-asx-shares-im-buying-my-kids-for-christmas-and-how-to-do-it/",
@@ -400,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.26,
+   "change": -1.03,
    "headline": "How much income could I make from NAB shares by 2030?",
    "summary": "I've been looking at how much the banking giant could afford to pay its shareholders over the next few years.",
    "source": "Motley Fool Australia",
@@ -416,7 +561,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.37,
+   "change": -3.59,
    "headline": "Woolworths' cybersecurity issues mount. Is it time to bet on Coles?",
    "summary": "Woolworths remains offline as cyber crisis deepens.",
    "source": "Motley Fool Australia",
@@ -496,7 +641,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.12,
+   "change": -0.55,
    "headline": "Why Wesfarmers shares are a retiree's dream for FY27",
    "summary": "The Bunnings and Kmart owner has a strong offering for retirees.",
    "source": "Motley Fool Australia",
@@ -528,7 +673,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.16,
+   "change": -1.46,
    "headline": "Qantas shares: Dividend dates for 2027",
    "summary": "Despite soaring fuel costs, Qantas paid a decent dividend of 39.6 cents per share for FY26.",
    "source": "Motley Fool Australia",
@@ -608,7 +753,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.37,
+   "change": -3.59,
    "headline": "Online shoppers in limbo as Woolworths hack disrupts purchases",
    "summary": "Many Australians are in the dark about their online Woolworths orders following a cybersecurity incident, with the company yet to provide information about deliveries or potential refunds.",
    "source": "ABC News",
@@ -624,7 +769,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -0.51,
+   "change": -0.52,
    "headline": "BHP, APA, Ramelius Resources shares: Buy, hold, or sell?",
    "summary": "Experts share their views and ratings on three ASX 200 shares.",
    "source": "Motley Fool Australia",
@@ -672,7 +817,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.72,
+   "change": -0.96,
    "headline": "If I invest $10,000 in CBA shares, how much passive income will I receive in 2027?",
    "summary": "Can Commonwealth investors bank on good passive income?",
    "source": "Motley Fool Australia",
@@ -753,7 +898,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.37,
+   "change": -3.59,
    "headline": "Woolworths still reeling from cyber attack as online services remain shut down",
    "summary": "The website and rewards program of Australia's largest supermarket remain \"temporarily unavailable\" after its second cyber incident in under a week.",
    "source": "ABC News",
@@ -769,7 +914,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.37,
+   "change": -3.59,
    "headline": "Woolworths to refund online orders as company scrambles to respond to hack",
    "summary": "The website and rewards program of the supermarket giant remain offline for the second day running after the data of 14 million customers was accessed by cyber criminals last week.",
    "source": "ABC News",
@@ -785,7 +930,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.8,
+   "change": 0.83,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -916,7 +1061,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.8,
+   "change": 0.83,
    "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
    "source": "Cointelegraph",
@@ -1045,7 +1190,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.8,
+   "change": 0.83,
    "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
    "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
    "source": "Cointelegraph",
@@ -1094,7 +1239,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.93,
+   "change": -1.45,
    "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
    "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
    "source": "Cointelegraph",
@@ -1153,155 +1298,6 @@ window.TA_FEED = {
     "MSFT"
    ],
    "quote": "MSFT"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "published": "2026-12-08T12:00:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.77,
-   "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "published": "2026-12-08T11:53:36Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-   "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
-   "published": "2026-12-08T11:00:47Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-   "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
-   "published": "2026-12-08T10:31:57Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.8,
-   "headline": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
-   "published": "2026-12-08T10:03:06Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "published": "2026-12-08T10:00:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.63,
-   "headline": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
-   "summary": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
-   "published": "2026-12-08T09:57:31Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.8,
-   "headline": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
-   "published": "2026-12-08T08:31:57Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "published": "2026-12-08T07:53:49Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
