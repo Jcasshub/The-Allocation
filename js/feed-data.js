@@ -2,10 +2,92 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-09T05:35:56Z",
+ "updated": "2026-12-09T07:50:54Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": -1.03,
+   "headline": "NAB races to restore services after online banking goes down",
+   "summary": "NAB customers are reporting difficulty accessing the bank's online banking services.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+   "published": "2026-12-09T06:44:35Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australian company set to be named as preferred Whyalla steelworks buyer",
+   "summary": "The future of the Whyalla's steelworks has moved a step closer, with sources telling the ABC the identity of the government's preferred buyer.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/whyalla-steelworks-preferred-buyer-revealed/107447524",
+   "published": "2026-12-09T06:44:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "published": "2026-12-09T06:24:15Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -3.59,
+   "headline": "Woolworths CEO says cyber investigation in 'very early stages'",
+   "summary": "Amanda Bardwell says there is no timeframe for when the retail giant's online services will be restored, apologising to customers over the latest cyber incidents causing massive disruption to its operations.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740",
+   "published": "2026-12-09T05:49:51Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -0.15,
+   "headline": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+   "published": "2026-12-09T05:44:07Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-09/nsw-court-landmark-lawyer-ken-mark-neville-trust-funds/107480260",
    "type": "markets",
@@ -400,7 +482,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": 1.45,
    "headline": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "source": "Cointelegraph",
@@ -930,7 +1012,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": 1.45,
    "headline": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "source": "Cointelegraph",
@@ -1057,11 +1139,28 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Peterson: Why this could be the last boring Fed meeting",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T16:05:05Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": 1.45,
    "headline": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
    "source": "Cointelegraph",
@@ -1117,6 +1216,23 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
    "published": "2026-12-08T14:40:10Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T14:32:57Z",
+   "tags": [
+    "Rates",
     "Markets"
    ],
    "quote": null
@@ -1184,120 +1300,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.83,
-   "headline": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
-   "published": "2026-12-08T13:30:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "UBER",
-   "name": "Uber",
-   "change": -2.32,
-   "headline": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
-   "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-08T13:14:38Z",
-   "tags": [
-    "UBER"
-   ],
-   "quote": "UBER"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
-   "summary": "Guggenheim initiated Booking Holdings at buy with a $195 target, arguing its supply, brand strength and AI partnerships can help offset agent risk.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/booking-holdings-guggenheim-ai-travel.html",
-   "published": "2026-12-08T13:04:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.45,
-   "headline": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-   "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
-   "published": "2026-12-08T12:33:11Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.63,
-   "headline": "Amazon has withstood the tech wreckage. Stifel says buy it",
-   "summary": "Stifel initiated Amazon at buy with a $325 target, citing accelerating AWS growth and hyperscalers’ funding advantage in the AI buildout.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-has-withstood-the-tech-wreckage-stifel-says-buy-it.html",
-   "published": "2026-12-08T12:11:22Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-   "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
-   "published": "2026-12-08T12:11:06Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 3.99,
-   "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "published": "2026-12-08T12:00:01Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
   }
  ]
 };
