@@ -2,16 +2,227 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T00:09:20Z",
+ "updated": "2026-12-10T02:57:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
+   "summary": "CNBC's Jim Cramer cited promising clinical trial results for the company's hair-loss treatment, but cautioned that the stock is a speculative investment.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
+   "published": "2026-12-10T02:49:19Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
+   "summary": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "published": "2026-12-10T02:23:29Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/nab-shares-dip-as-bank-confirms-cyberattack-whats-the-real-cost/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": -0.42,
+   "headline": "NAB shares dip as bank confirms cyberattack. What's the real cost?",
+   "summary": "Management confirmed a cyberattack, and shareholders wasted zero time hitting the sell button.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/nab-shares-dip-as-bank-confirms-cyberattack-whats-the-real-cost/",
+   "published": "2026-12-10T01:50:13Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hobart stadium contract's break cost to be 'significant', Abetz says",
+   "summary": "There would be \"significant\" financial consequences if Tasmania scrapped a contract with the company building the Hobart stadium, Treasurer Eric Abetz says.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588",
+   "published": "2026-12-10T01:33:47Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/wisetech-and-2-other-asx-shares-tipped-by-a-broker-to-climb-22-to-100/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": -1.67,
+   "headline": "WiseTech and 2 other ASX shares tipped by a broker to climb 22% to 100%",
+   "summary": "I would be happy to buy two of these broker favourites at current levels.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/wisetech-and-2-other-asx-shares-tipped-by-a-broker-to-climb-22-to-100/",
+   "published": "2026-12-10T01:24:31Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/why-fortescue-is-lagging-bhp-and-rio-tinto/",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": 0.07,
+   "headline": "Why Fortescue is lagging BHP and Rio Tinto",
+   "summary": "Failure to lock in iron ore sales to China is hurting the company.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/why-fortescue-is-lagging-bhp-and-rio-tinto/",
+   "published": "2026-12-10T01:07:03Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/what-price-would-i-be-willing-to-pay-to-own-cba-shares/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 0.13,
+   "headline": "What price would I be willing to pay to own CBA shares?",
+   "summary": "Could Australia's largest bank be overvalued? I crunch the numbers.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/what-price-would-i-be-willing-to-pay-to-own-cba-shares/",
+   "published": "2026-12-10T01:03:28Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+   "published": "2026-12-10T01:03:24Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Whyalla preferred bidder 'not here to be a knight in shining armour'",
+   "summary": "M Resources has been confirmed as the preferred bidder for the Whyalla steelworks, with the company's boss telling local workers that he was not interested in empty promises or being a \"knight in shining armour\".",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
+   "published": "2026-12-10T00:49:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/wisetech-shares-slump-13-this-week-buy-sell-or-hold/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": -1.67,
+   "headline": "WiseTech shares slump 13% this week: Buy, sell, or hold?",
+   "summary": "The tech shares have come under more selling pressure this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/wisetech-shares-slump-13-this-week-buy-sell-or-hold/",
+   "published": "2026-12-10T00:48:23Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "published": "2026-12-10T00:25:35Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "The Dow Industrials closed marginally below the flatline Wednesday in volatile trading after the Federal Reserve forecast two more rate hikes in the new year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-10T00:23:10Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/could-the-coles-share-price-reach-30-by-2030/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": -0.73,
+   "headline": "Could the Coles share price reach $30 by 2030?",
+   "summary": "I think there is more scope for this supermarket giant to improve its profitability than some investors might realise.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/could-the-coles-share-price-reach-30-by-2030/",
+   "published": "2026-12-10T00:14:00Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/10/is-it-a-good-or-bad-idea-to-buy-anz-bank-shares-now/",
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.2,
+   "change": -0.1,
    "headline": "Is it a good or bad idea to buy ANZ Bank shares now?",
    "summary": "I think there is a price at which the bank's shares could offer a much better balance of risk and reward.",
    "source": "Motley Fool Australia",
@@ -27,7 +238,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.78,
+   "change": 0.13,
    "headline": "Woolworths warned of cyber attacks. Then it got shut down",
    "summary": "Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.",
    "source": "ABC News",
@@ -39,11 +250,27 @@ window.TA_FEED = {
    "quote": "WOW.AX"
   },
   {
+   "id": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
+   "type": "stock",
+   "ticker": "IBM",
+   "name": "IBM",
+   "change": -0.91,
+   "headline": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
+   "summary": "The view of IBM as an early winner in quantum is gaining traction.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
+   "published": "2026-12-09T23:42:28Z",
+   "tags": [
+    "IBM"
+   ],
+   "quote": "IBM"
+  },
+  {
    "id": "https://www.fool.com.au/2026/12/10/why-i-would-invest-my-first-10000-of-2027-in-csl-and-these-2-asx-shares/",
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -1.32,
+   "change": -1.16,
    "headline": "Why I would invest my first $10,000 of 2027 in CSL and these 2 ASX shares",
    "summary": "I think investors could be overlooking some of the growth opportunities within these three established businesses.",
    "source": "Motley Fool Australia",
@@ -66,6 +293,23 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
    "published": "2026-12-09T23:24:29Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+   "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+   "published": "2026-12-09T23:17:22Z",
+   "tags": [
+    "Rates",
     "Markets"
    ],
    "quote": null
@@ -124,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 19.24,
+   "change": 19.19,
    "headline": "NextDC is courting takeover talks as Goodman Group share raid confirmed",
    "summary": "A battle for control of NextDC seems almost certain.",
    "source": "Motley Fool Australia",
@@ -238,7 +482,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VGS",
    "name": "Vanguard International Shares ETF",
-   "change": 0.91,
+   "change": 0.04,
    "headline": "3 reasons to buy the Vanguard VGS ETF in 2027",
    "summary": "There is plenty to like about this popular fund ahead of the new year.",
    "source": "Motley Fool Australia",
@@ -271,7 +515,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 2.4,
+   "change": 1.43,
    "headline": "BHP shares: Buy, hold or sell? Here's the verdict from 19 experts",
    "summary": "Let’s dig into how appealing the mining giant is.",
    "source": "Motley Fool Australia",
@@ -368,7 +612,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.78,
+   "change": 0.13,
    "headline": "Should you buy the dip on Woolworths shares?",
    "summary": "Let's see if the cyber attack could have a material impact on the supermarket operator.",
    "source": "Motley Fool Australia",
@@ -531,7 +775,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.25,
+   "change": 0.13,
    "headline": "Here's what brokers tip for CBA shares over the next 12 months",
    "summary": "The ASX bank shares closed lower on Wednesday.",
    "source": "Motley Fool Australia",
@@ -547,7 +791,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "A200",
    "name": "Betashares Australia 200 ETF",
-   "change": 0.47,
+   "change": 0.32,
    "headline": "Should I buy Westpac shares or BetaShares Australia 200 ETF (A200) units?",
    "summary": "Which of these investments is more attractive?",
    "source": "Motley Fool Australia",
@@ -760,7 +1004,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.78,
+   "change": 0.13,
    "headline": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
    "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
    "source": "ABC News",
@@ -890,7 +1134,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.91,
+   "change": 3.88,
    "headline": "Bitcoin reclaims $50K as markets await Fed rate decision",
    "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
    "source": "Cointelegraph",
@@ -1052,7 +1296,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.91,
+   "change": 3.88,
    "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
    "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
    "source": "Cointelegraph",
@@ -1060,252 +1304,6 @@ window.TA_FEED = {
    "published": "2026-12-09T14:16:46Z",
    "tags": [
     "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.91,
-   "headline": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-   "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
-   "published": "2026-12-09T13:30:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": 5.33,
-   "headline": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-   "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
-   "published": "2026-12-09T13:30:00Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-09T13:24:23Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "MU",
-   "name": "Micron",
-   "change": 11.13,
-   "headline": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
-   "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-09T13:21:02Z",
-   "tags": [
-    "MU"
-   ],
-   "quote": "MU"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "published": "2026-12-09T13:05:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "published": "2026-12-09T13:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "AI anxiety and housing costs push young US adults toward speculation",
-   "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
-   "published": "2026-12-09T12:59:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
-   "summary": "Piper Sandler kept Robinhood overweight and cut its target to $110, still implying nearly 59% upside from Tuesday's $69.38 close.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-   "published": "2026-12-09T12:48:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-   "summary": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
-   "published": "2026-12-09T12:44:52Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-   "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-   "published": "2026-12-09T11:39:59Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "type": "stock",
-   "ticker": "SPOT",
-   "name": "Spotify",
-   "change": 0.3,
-   "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "published": "2026-12-09T11:06:49Z",
-   "tags": [
-    "SPOT"
-   ],
-   "quote": "SPOT"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.91,
-   "headline": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash",
-   "published": "2026-12-09T11:05:16Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
-   "type": "crypto",
-   "ticker": "HYPE",
-   "name": "Hyperliquid",
-   "change": 8.05,
-   "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-   "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
-   "published": "2026-12-09T10:51:03Z",
-   "tags": [
-    "HYPE",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-   "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-   "published": "2026-12-09T10:27:38Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-   "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
-   "published": "2026-12-09T10:01:29Z",
-   "tags": [
     "Crypto"
    ],
    "quote": null
