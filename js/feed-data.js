@@ -2,10 +2,124 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T04:52:00Z",
+ "updated": "2026-12-10T06:51:15Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+   "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+   "published": "2026-12-10T06:34:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
+   "type": "stock",
+   "ticker": "STO",
+   "name": "Santos",
+   "change": 0.1,
+   "headline": "Santos gas project set to go ahead after Federal Court dismisses appeal",
+   "summary": "A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
+   "published": "2026-12-10T06:33:46Z",
+   "tags": [
+    "STO"
+   ],
+   "quote": "STO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "type": "stock",
+   "ticker": "TSM",
+   "name": "TSMC",
+   "change": 1.12,
+   "headline": "TSMC’s November sales jump as AI chip demand stays strong",
+   "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "published": "2026-12-10T05:56:26Z",
+   "tags": [
+    "TSM"
+   ],
+   "quote": "TSM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": -0.72,
+   "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+   "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+   "published": "2026-12-10T05:47:09Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": -0.11,
+   "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "published": "2026-12-10T05:27:47Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "summary": "Unemployment insurance websites in several U.S. states were down Wednesday, with an affected state saying the disruption was caused by a cybersecurity incident.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+   "published": "2026-12-10T05:02:28Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Small village could be home to $3b hydrogen-powered steel plant",
+   "summary": "The population of Uranquinty could double if plans for a manufacturing hub powered by a hydrogen plant become a reality.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932",
+   "published": "2026-12-10T04:55:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/10/3-most-popular-asx-etfs-for-us-shares-investing/",
    "type": "etf",
@@ -75,7 +189,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": 1.45,
+   "change": 1.48,
    "headline": "What are Rio Tinto shares worth after two big announcements this week?",
    "summary": "The global miner has been busy in the US.",
    "source": "Motley Fool Australia",
@@ -91,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": 0.03,
+   "change": -0.28,
    "headline": "Could the ResMed share price double in 5 years?",
    "summary": "I've been looking at how much faster the company's earnings would need to grow to deliver returns of this magnitude.",
    "source": "Motley Fool Australia",
@@ -107,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 15.43,
+   "change": 16.68,
    "headline": "Up 30%: Are NextDC shares still in the buy zone?",
    "summary": "NextDC shares have now recovered all of its losses shed in 2026.",
    "source": "Motley Fool Australia",
@@ -155,7 +269,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": -0.76,
+   "change": -0.38,
    "headline": "Buy, hold, sell: Telstra, WiseTech, Woolworths shares",
    "summary": "These 3 ASX 200 shares are the largest companies within their respective market sectors.",
    "source": "Motley Fool Australia",
@@ -236,7 +350,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.68,
+   "change": -0.76,
    "headline": "NAB shares dip as bank confirms cyberattack. What's the real cost?",
    "summary": "Management confirmed a cyberattack, and shareholders wasted zero time hitting the sell button.",
    "source": "Motley Fool Australia",
@@ -268,7 +382,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": -1.42,
+   "change": -1.8,
    "headline": "WiseTech and 2 other ASX shares tipped by a broker to climb 22% to 100%",
    "summary": "I would be happy to buy two of these broker favourites at current levels.",
    "source": "Motley Fool Australia",
@@ -284,7 +398,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.35,
+   "change": 0.42,
    "headline": "Why Fortescue is lagging BHP and Rio Tinto",
    "summary": "Failure to lock in iron ore sales to China is hurting the company.",
    "source": "Motley Fool Australia",
@@ -300,7 +414,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.13,
+   "change": -0.43,
    "headline": "What price would I be willing to pay to own CBA shares?",
    "summary": "Could Australia's largest bank be overvalued? I crunch the numbers.",
    "source": "Motley Fool Australia",
@@ -348,7 +462,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": -1.42,
+   "change": -1.8,
    "headline": "WiseTech shares slump 13% this week: Buy, sell, or hold?",
    "summary": "The tech shares have come under more selling pressure this week.",
    "source": "Motley Fool Australia",
@@ -398,7 +512,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.45,
+   "change": -0.98,
    "headline": "Could the Coles share price reach $30 by 2030?",
    "summary": "I think there is more scope for this supermarket giant to improve its profitability than some investors might realise.",
    "source": "Motley Fool Australia",
@@ -414,7 +528,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.35,
+   "change": -0.25,
    "headline": "Is it a good or bad idea to buy ANZ Bank shares now?",
    "summary": "I think there is a price at which the bank's shares could offer a much better balance of risk and reward.",
    "source": "Motley Fool Australia",
@@ -430,7 +544,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.38,
+   "change": -0.46,
    "headline": "Woolworths warned of cyber attacks. Then it got shut down",
    "summary": "Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.",
    "source": "ABC News",
@@ -462,7 +576,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -2.34,
+   "change": -1.98,
    "headline": "Why I would invest my first $10,000 of 2027 in CSL and these 2 ASX shares",
    "summary": "I think investors could be overlooking some of the growth opportunities within these three established businesses.",
    "source": "Motley Fool Australia",
@@ -560,7 +674,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 15.43,
+   "change": 16.68,
    "headline": "NextDC is courting takeover talks as Goodman Group share raid confirmed",
    "summary": "A battle for control of NextDC seems almost certain.",
    "source": "Motley Fool Australia",
@@ -690,7 +804,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VGS",
    "name": "Vanguard International Shares ETF",
-   "change": 0.17,
+   "change": -0.07,
    "headline": "3 reasons to buy the Vanguard VGS ETF in 2027",
    "summary": "There is plenty to like about this popular fund ahead of the new year.",
    "source": "Motley Fool Australia",
@@ -723,7 +837,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 2.02,
+   "change": 1.33,
    "headline": "BHP shares: Buy, hold or sell? Here's the verdict from 19 experts",
    "summary": "Let’s dig into how appealing the mining giant is.",
    "source": "Motley Fool Australia",
@@ -820,7 +934,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.38,
+   "change": -0.46,
    "headline": "Should you buy the dip on Woolworths shares?",
    "summary": "Let's see if the cyber attack could have a material impact on the supermarket operator.",
    "source": "Motley Fool Australia",
@@ -983,7 +1097,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.13,
+   "change": -0.43,
    "headline": "Here's what brokers tip for CBA shares over the next 12 months",
    "summary": "The ASX bank shares closed lower on Wednesday.",
    "source": "Motley Fool Australia",
@@ -999,7 +1113,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "A200",
    "name": "Betashares Australia 200 ETF",
-   "change": 0.3,
+   "change": 0.13,
    "headline": "Should I buy Westpac shares or BetaShares Australia 200 ETF (A200) units?",
    "summary": "Which of these investments is more attractive?",
    "source": "Motley Fool Australia",
@@ -1190,121 +1304,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.28,
-   "headline": "Nvidia prioritized growth over governance. Now it's paying the price",
-   "summary": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-   "published": "2026-12-09T18:00:35Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.38,
-   "headline": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
-   "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
-   "published": "2026-12-09T18:00:00Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
-   "summary": "Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review. Green subsidies are in the firing line, but calls to pare back the fuel tax credit scheme are getting louder.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240",
-   "published": "2026-12-09T18:00:00Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "published": "2026-12-09T17:41:15Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-   "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-   "published": "2026-12-09T17:40:53Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Wall Street already has the customers crypto wants",
-   "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
-   "published": "2026-12-09T17:21:03Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "type": "stock",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "change": 1.39,
-   "headline": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-   "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "published": "2026-12-09T17:10:11Z",
-   "tags": [
-    "AVGO"
-   ],
-   "quote": "AVGO"
   }
  ]
 };
