@@ -2,10 +2,123 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T09:14:55Z",
+ "updated": "2026-12-10T11:47:46Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.83,
+   "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+   "published": "2026-12-10T11:34:16Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Government to cut spending by $13 billion, but almost none of it this year",
+   "summary": "Exact details of the savings are not yet known, but there have been hints at public service cuts, delays to infrastructure and a review of the home battery discount.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
+   "published": "2026-12-10T11:30:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+   "summary": "Bristol ⁠Myers Squibb ​agreed ​to acquire ​privately held ⁠biotech ‌Halia Therapeutics ⁠for $1.8 billion in cash ‌and additional ​payments, the drugmaker ⁠said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+   "published": "2026-12-10T11:12:38Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+   "summary": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
+   "published": "2026-12-10T11:11:15Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+   "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+   "published": "2026-12-10T11:09:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+   "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
+   "published": "2026-12-10T10:26:36Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "EU Council and Parliament reach agreement on digital euro rules",
+   "summary": "EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
+   "published": "2026-12-10T09:54:53Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
    "type": "markets",
@@ -123,7 +236,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.33,
+   "change": 0.15,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -1184,122 +1297,6 @@ window.TA_FEED = {
    "source": "ABC News",
    "url": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436",
    "published": "2026-12-09T19:27:17Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Here is what changed in the new Fed statement",
-   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "published": "2026-12-09T19:17:00Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "US Federal Reserve raises rates by a quarter of a percentage point",
-   "summary": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
-   "published": "2026-12-09T19:16:10Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-   "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
-   "published": "2026-12-09T19:05:45Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
-   "summary": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "published": "2026-12-09T19:02:41Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-   "summary": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-   "published": "2026-12-09T19:01:25Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-   "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
-   "published": "2026-12-09T18:50:41Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-   "summary": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-   "published": "2026-12-09T18:46:44Z",
    "tags": [
     "Markets"
    ],
