@@ -2,10 +2,157 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T17:38:34Z",
+ "updated": "2026-12-10T19:27:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.35,
+   "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+   "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots",
+   "published": "2026-12-10T19:01:26Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+   "summary": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+   "published": "2026-12-10T19:01:16Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/codan-shares-leap-more-than-100-in-2026-is-there-any-upside-left/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Codan shares leap more than 100% in 2026. Is there any upside left?",
+   "summary": "Find out what the experts tip next.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/codan-shares-leap-more-than-100-in-2026-is-there-any-upside-left/",
+   "published": "2026-12-10T19:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "summary": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "published": "2026-12-10T18:48:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "published": "2026-12-10T18:22:39Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "type": "stock",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "change": -2.31,
+   "headline": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+   "summary": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "published": "2026-12-10T18:15:30Z",
+   "tags": [
+    "ORCL"
+   ],
+   "quote": "ORCL"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "My biggest investing mistake of 2026 — and what I learned from it",
+   "summary": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
+   "published": "2026-12-10T18:07:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "summary": "President Trump's regulators are adopting sweeping regulations that will lower bank capital requirements, ending a years-long industry battle over ‌the changes",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
+   "published": "2026-12-10T18:07:14Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+   "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+   "published": "2026-12-10T17:56:41Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
    "type": "crypto",
@@ -27,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
    "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
    "source": "CNBC",
@@ -76,7 +223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.18,
+   "change": -4.35,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -125,7 +272,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
    "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
    "source": "CNBC",
@@ -157,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -2.89,
+   "change": -2.79,
    "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
    "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
    "source": "CNBC",
@@ -173,7 +320,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Mapping Nvidia's China problem: A visualization from the indictments",
    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
    "source": "CNBC",
@@ -223,7 +370,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -2.16,
+   "change": -2.62,
    "headline": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
    "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
    "source": "CNBC",
@@ -288,7 +435,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 2.85,
+   "change": 3.31,
    "headline": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
    "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
    "source": "CNBC",
@@ -300,11 +447,27 @@ window.TA_FEED = {
    "quote": "AVGO"
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-10T13:30:36Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
    "type": "stock",
    "ticker": "KO",
    "name": "Coca-Cola",
-   "change": -1.95,
+   "change": -1.14,
    "headline": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
    "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
    "source": "CNBC",
@@ -320,7 +483,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.92,
+   "change": -0.76,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -337,7 +500,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
    "summary": "Here are Thursday's biggest calls on Wall Street.",
    "source": "CNBC",
@@ -353,7 +516,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.47,
+   "change": -1.84,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -452,7 +615,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.18,
+   "change": -4.35,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -597,7 +760,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
    "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
    "source": "CNBC",
@@ -645,7 +808,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSM",
    "name": "TSMC",
-   "change": -3.98,
+   "change": -4.08,
    "headline": "TSMC’s November sales jump as AI chip demand stays strong",
    "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
    "source": "CNBC",
@@ -661,7 +824,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -2.16,
+   "change": -2.62,
    "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
    "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
    "source": "CNBC",
@@ -677,7 +840,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.47,
+   "change": -1.84,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -855,7 +1018,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
    "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
    "source": "CNBC",
@@ -887,7 +1050,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.65,
+   "change": -4.61,
    "headline": "Nvidia chief Jensen Huang cuts yearly pay to $1",
    "summary": "The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.",
    "source": "ABC News",
@@ -1140,168 +1303,6 @@ window.TA_FEED = {
     "ANZ"
    ],
    "quote": "ANZ.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -0.46,
-   "headline": "Woolworths warned of cyber attacks. Then it got shut down",
-   "summary": "Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044",
-   "published": "2026-12-09T23:55:52Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": -2.89,
-   "headline": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
-   "summary": "The view of IBM as an early winner in quantum is gaining traction.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
-   "published": "2026-12-09T23:42:28Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/why-i-would-invest-my-first-10000-of-2027-in-csl-and-these-2-asx-shares/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": -1.98,
-   "headline": "Why I would invest my first $10,000 of 2027 in CSL and these 2 ASX shares",
-   "summary": "I think investors could be overlooking some of the growth opportunities within these three established businesses.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/why-i-would-invest-my-first-10000-of-2027-in-csl-and-these-2-asx-shares/",
-   "published": "2026-12-09T23:41:59Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "House advances bill to curb congressional stock trading, with few legislative days left",
-   "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-   "published": "2026-12-09T23:24:29Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-   "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-   "published": "2026-12-09T23:17:22Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Broadridge pilots stock tokenization for employee shareholders",
-   "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
-   "published": "2026-12-09T23:10:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/the-pros-and-cons-of-buying-the-vanguard-diversified-high-growth-index-etf-vdhg/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "The pros and cons of buying the Vanguard Diversified High Growth Index ETF (VDHG)",
-   "summary": "This diversified ETF has a lot to offer.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/the-pros-and-cons-of-buying-the-vanguard-diversified-high-growth-index-etf-vdhg/",
-   "published": "2026-12-09T23:00:00Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "published": "2026-12-09T22:59:12Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/nextdc-is-courting-takeover-talks-as-goodman-group-share-raid-confirmed/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 16.68,
-   "headline": "NextDC is courting takeover talks as Goodman Group share raid confirmed",
-   "summary": "A battle for control of NextDC seems almost certain.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/nextdc-is-courting-takeover-talks-as-goodman-group-share-raid-confirmed/",
-   "published": "2026-12-09T22:52:44Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/this-emerging-asx-uranium-company-could-jump-almost-80-morgans/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This emerging ASX uranium company could jump almost 80%: Morgans",
-   "summary": "Alligator Energy has an interesting project in South Australia.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/this-emerging-asx-uranium-company-could-jump-almost-80-morgans/",
-   "published": "2026-12-09T22:40:27Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
