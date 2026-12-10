@@ -2,16 +2,197 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T11:47:46Z",
+ "updated": "2026-12-10T13:50:04Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "published": "2026-12-10T13:42:08Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": 1.39,
+   "headline": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+   "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-10T13:34:15Z",
+   "tags": [
+    "AVGO"
+   ],
+   "quote": "AVGO"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "type": "stock",
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "change": -1.0,
+   "headline": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+   "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "published": "2026-12-10T13:25:18Z",
+   "tags": [
+    "KO"
+   ],
+   "quote": "KO"
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -0.56,
+   "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+   "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+   "published": "2026-12-10T13:20:33Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.28,
+   "headline": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
+   "summary": "Here are Thursday's biggest calls on Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+   "published": "2026-12-10T13:09:42Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": 0.17,
+   "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+   "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+   "published": "2026-12-10T12:55:37Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
+   "summary": "LiveWire ⁠and ‌its subsidiaries, including ⁠its STACYC electric balance bike business, intend to sell substantially all of their assets, ‌the company said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html",
+   "published": "2026-12-10T12:50:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+   "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+   "published": "2026-12-10T12:49:50Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "published": "2026-12-10T12:23:25Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US bill targets anonymous access to foreign AI hacking tools",
+   "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+   "published": "2026-12-10T12:06:40Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "published": "2026-12-10T12:00:01Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.83,
+   "change": -3.3,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -236,7 +417,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.15,
+   "change": 0.17,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -1119,186 +1300,6 @@ window.TA_FEED = {
    "published": "2026-12-09T21:19:34Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-30/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 top ASX shares to buy and hold for the next decade",
-   "summary": "These businesses have a lot to offer long-term investors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-30/",
-   "published": "2026-12-09T21:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-   "summary": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
-   "published": "2026-12-09T20:54:53Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/5-things-to-watch-on-the-asx-200-on-thursday-10-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Thursday",
-   "summary": "Here's what to expect on the local market today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/5-things-to-watch-on-the-asx-200-on-thursday-10-december-2026/",
-   "published": "2026-12-09T20:44:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
-   "published": "2026-12-09T20:11:45Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "published": "2026-12-09T20:09:01Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-   "summary": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-   "published": "2026-12-09T20:08:08Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-   "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-   "published": "2026-12-09T20:04:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "New data reveals Canberra's most expensive and affordable suburbs to buy property",
-   "summary": "New data reveals the most expensive and affordable areas to buy property in Canberra, with median property values falling in most suburbs.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/canberra-median-property-prices-fall/107480978",
-   "published": "2026-12-09T19:49:29Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/heres-what-brokers-tip-for-cba-shares-over-the-next-12-months-3/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": -0.43,
-   "headline": "Here's what brokers tip for CBA shares over the next 12 months",
-   "summary": "The ASX bank shares closed lower on Wednesday.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/heres-what-brokers-tip-for-cba-shares-over-the-next-12-months-3/",
-   "published": "2026-12-09T19:39:38Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/should-i-buy-westpac-shares-or-betashares-australia-200-etf-a200-units/",
-   "type": "etf",
-   "ticker": "A200",
-   "name": "Betashares Australia 200 ETF",
-   "change": 0.13,
-   "headline": "Should I buy Westpac shares or BetaShares Australia 200 ETF (A200) units?",
-   "summary": "Which of these investments is more attractive?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/should-i-buy-westpac-shares-or-betashares-australia-200-etf-a200-units/",
-   "published": "2026-12-09T19:30:00Z",
-   "tags": [
-    "A200",
-    "ETFs"
-   ],
-   "quote": "A200.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "$9m bailout for Australia's last grower-owned sugar mill",
-   "summary": "Isis Central Sugar Mill has secured a three-year loan from the Queensland government to remain operational.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436",
-   "published": "2026-12-09T19:27:17Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
