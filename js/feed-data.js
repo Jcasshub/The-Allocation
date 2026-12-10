@@ -2,10 +2,202 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T02:57:33Z",
+ "updated": "2026-12-10T04:52:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/10/3-most-popular-asx-etfs-for-us-shares-investing/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "3 most popular ASX ETFs for US shares investing",
+   "summary": "Easy access to overseas markets is a big reason why Australian investors love ASX ETFs.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/3-most-popular-asx-etfs-for-us-shares-investing/",
+   "published": "2026-12-10T04:48:49Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+   "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+   "published": "2026-12-10T04:38:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/6-asx-shares-facing-broker-downgrades-while-the-market-rallies/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "6 ASX shares facing broker downgrades while the market rallies",
+   "summary": "Brokers cut their ratings on PLS Group, Metcash, Liontown, TPG, and other stocks this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/6-asx-shares-facing-broker-downgrades-while-the-market-rallies/",
+   "published": "2026-12-10T04:31:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/6-asx-shares-just-upgraded-as-santa-rally-potential-builds/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "6 ASX shares just upgraded as Santa rally potential builds",
+   "summary": "Brokers have increased their ratings on CSL, ARB Corporation, Superloop, and others this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/6-asx-shares-just-upgraded-as-santa-rally-potential-builds/",
+   "published": "2026-12-10T03:59:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/what-are-rio-tinto-shares-worth-after-two-big-announcements-this-week/",
+   "type": "stock",
+   "ticker": "RIO",
+   "name": "Rio Tinto",
+   "change": 1.45,
+   "headline": "What are Rio Tinto shares worth after two big announcements this week?",
+   "summary": "The global miner has been busy in the US.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/what-are-rio-tinto-shares-worth-after-two-big-announcements-this-week/",
+   "published": "2026-12-10T03:45:18Z",
+   "tags": [
+    "RIO"
+   ],
+   "quote": "RIO.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/could-the-resmed-share-price-double-in-5-years/",
+   "type": "stock",
+   "ticker": "RMD",
+   "name": "ResMed",
+   "change": 0.03,
+   "headline": "Could the ResMed share price double in 5 years?",
+   "summary": "I've been looking at how much faster the company's earnings would need to grow to deliver returns of this magnitude.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/could-the-resmed-share-price-double-in-5-years/",
+   "published": "2026-12-10T03:43:30Z",
+   "tags": [
+    "RMD"
+   ],
+   "quote": "RMD.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/up-30-are-nextdc-shares-still-in-the-buy-zone/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 15.43,
+   "headline": "Up 30%: Are NextDC shares still in the buy zone?",
+   "summary": "NextDC shares have now recovered all of its losses shed in 2026.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/up-30-are-nextdc-shares-still-in-the-buy-zone/",
+   "published": "2026-12-10T03:31:38Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Banks, super funds and insurers called to emergency cyber attack briefing",
+   "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+   "published": "2026-12-10T03:15:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.28,
+   "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "published": "2026-12-10T03:13:46Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/10/buy-hold-sell-telstra-wisetech-woolworths-shares/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": -0.76,
+   "headline": "Buy, hold, sell: Telstra, WiseTech, Woolworths shares",
+   "summary": "These 3 ASX 200 shares are the largest companies within their respective market sectors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/10/buy-hold-sell-telstra-wisetech-woolworths-shares/",
+   "published": "2026-12-10T03:10:00Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.28,
+   "headline": "Nvidia chief Jensen Huang cuts yearly pay to $1",
+   "summary": "The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
+   "published": "2026-12-10T03:04:21Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+   "published": "2026-12-10T03:03:46Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
    "type": "markets",
@@ -44,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.42,
+   "change": -0.68,
    "headline": "NAB shares dip as bank confirms cyberattack. What's the real cost?",
    "summary": "Management confirmed a cyberattack, and shareholders wasted zero time hitting the sell button.",
    "source": "Motley Fool Australia",
@@ -76,7 +268,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": -1.67,
+   "change": -1.42,
    "headline": "WiseTech and 2 other ASX shares tipped by a broker to climb 22% to 100%",
    "summary": "I would be happy to buy two of these broker favourites at current levels.",
    "source": "Motley Fool Australia",
@@ -92,7 +284,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.07,
+   "change": 0.35,
    "headline": "Why Fortescue is lagging BHP and Rio Tinto",
    "summary": "Failure to lock in iron ore sales to China is hurting the company.",
    "source": "Motley Fool Australia",
@@ -108,7 +300,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.13,
+   "change": -0.13,
    "headline": "What price would I be willing to pay to own CBA shares?",
    "summary": "Could Australia's largest bank be overvalued? I crunch the numbers.",
    "source": "Motley Fool Australia",
@@ -156,7 +348,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": -1.67,
+   "change": -1.42,
    "headline": "WiseTech shares slump 13% this week: Buy, sell, or hold?",
    "summary": "The tech shares have come under more selling pressure this week.",
    "source": "Motley Fool Australia",
@@ -206,7 +398,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.73,
+   "change": -0.45,
    "headline": "Could the Coles share price reach $30 by 2030?",
    "summary": "I think there is more scope for this supermarket giant to improve its profitability than some investors might realise.",
    "source": "Motley Fool Australia",
@@ -222,7 +414,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.1,
+   "change": -0.35,
    "headline": "Is it a good or bad idea to buy ANZ Bank shares now?",
    "summary": "I think there is a price at which the bank's shares could offer a much better balance of risk and reward.",
    "source": "Motley Fool Australia",
@@ -238,7 +430,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.13,
+   "change": 0.38,
    "headline": "Woolworths warned of cyber attacks. Then it got shut down",
    "summary": "Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.",
    "source": "ABC News",
@@ -270,7 +462,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -1.16,
+   "change": -2.34,
    "headline": "Why I would invest my first $10,000 of 2027 in CSL and these 2 ASX shares",
    "summary": "I think investors could be overlooking some of the growth opportunities within these three established businesses.",
    "source": "Motley Fool Australia",
@@ -368,7 +560,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 19.19,
+   "change": 15.43,
    "headline": "NextDC is courting takeover talks as Goodman Group share raid confirmed",
    "summary": "A battle for control of NextDC seems almost certain.",
    "source": "Motley Fool Australia",
@@ -429,6 +621,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-09T22:26:52Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
    "type": "crypto",
    "ticker": "CRYPTO",
@@ -482,7 +690,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VGS",
    "name": "Vanguard International Shares ETF",
-   "change": 0.04,
+   "change": 0.17,
    "headline": "3 reasons to buy the Vanguard VGS ETF in 2027",
    "summary": "There is plenty to like about this popular fund ahead of the new year.",
    "source": "Motley Fool Australia",
@@ -515,7 +723,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.43,
+   "change": 2.02,
    "headline": "BHP shares: Buy, hold or sell? Here's the verdict from 19 experts",
    "summary": "Let’s dig into how appealing the mining giant is.",
    "source": "Motley Fool Australia",
@@ -612,7 +820,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.13,
+   "change": 0.38,
    "headline": "Should you buy the dip on Woolworths shares?",
    "summary": "Let's see if the cyber attack could have a material impact on the supermarket operator.",
    "source": "Motley Fool Australia",
@@ -775,7 +983,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.13,
+   "change": -0.13,
    "headline": "Here's what brokers tip for CBA shares over the next 12 months",
    "summary": "The ASX bank shares closed lower on Wednesday.",
    "source": "Motley Fool Australia",
@@ -791,7 +999,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "A200",
    "name": "Betashares Australia 200 ETF",
-   "change": 0.32,
+   "change": 0.3,
    "headline": "Should I buy Westpac shares or BetaShares Australia 200 ETF (A200) units?",
    "summary": "Which of these investments is more attractive?",
    "source": "Motley Fool Australia",
@@ -1004,7 +1212,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.13,
+   "change": 0.38,
    "headline": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
    "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
    "source": "ABC News",
@@ -1028,6 +1236,23 @@ window.TA_FEED = {
    "published": "2026-12-09T18:00:00Z",
    "tags": [
     "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T17:41:15Z",
+   "tags": [
+    "Rates",
     "Markets"
    ],
    "quote": null
@@ -1080,233 +1305,6 @@ window.TA_FEED = {
     "AVGO"
    ],
    "quote": "AVGO"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
-   "summary": "Alger CEO Dan Chung remains bullish on AI after the sell-off, highlighting Anthropic, TSMC, cybersecurity and other long-term opportunities.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
-   "published": "2026-12-09T17:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
-   "published": "2026-12-09T16:53:48Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -0.71,
-   "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-   "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-   "published": "2026-12-09T16:52:43Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.88,
-   "headline": "Bitcoin reclaims $50K as markets await Fed rate decision",
-   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
-   "published": "2026-12-09T16:27:50Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
-   "summary": "Lattice Semiconductor is likely to gain ground as advancements in quantum computing spark calls for more sophisticated security solutions, per Deutsche Bank.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/buy-this-early-mover-in-post-quantum-security-says-deutsche-bank.html",
-   "published": "2026-12-09T16:02:33Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.28,
-   "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
-   "summary": "Oracle options are implying an historically large move when it reports next week",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-   "published": "2026-12-09T15:31:37Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": -4.3,
-   "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "published": "2026-12-09T15:17:20Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "November home sales plunge nearly 15%, even as prices finally fall",
-   "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-   "published": "2026-12-09T15:02:52Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.28,
-   "headline": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
-   "summary": "Canaccord initiated Nvidia and CoreWeave at buy, citing durable AI demand and discounts created by investor fears.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-and-this-beaten-down-neocloud-stock-are-buys-canaccord-says.html",
-   "published": "2026-12-09T15:01:04Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": 1.24,
-   "headline": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
-   "summary": "Goldman says the S&P 500 could rise about 1% if the Fed's 2027 median dot signals one hike after Wednesday's meeting.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
-   "published": "2026-12-09T14:53:17Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
-  },
-  {
-   "id": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Polymarket says funding commitments exceed target amid delay report",
-   "summary": "Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
-   "published": "2026-12-09T14:41:15Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "type": "stock",
-   "ticker": "INTC",
-   "name": "Intel",
-   "change": 3.98,
-   "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "published": "2026-12-09T14:37:50Z",
-   "tags": [
-    "INTC"
-   ],
-   "quote": "INTC"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-   "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-   "published": "2026-12-09T14:35:51Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.88,
-   "headline": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-   "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
-   "published": "2026-12-09T14:16:46Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
