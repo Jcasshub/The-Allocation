@@ -2,16 +2,209 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T21:19:40Z",
+ "updated": "2026-12-10T23:25:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
+   "published": "2026-12-10T23:16:48Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
+   "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+   "published": "2026-12-10T23:15:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456",
+   "type": "stock",
+   "ticker": "WDS",
+   "name": "Woodside Energy",
+   "change": -0.45,
+   "headline": "Breaking: Federal Court rejects challenges to Woodside gas project",
+   "summary": "Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456",
+   "published": "2026-12-10T23:04:28Z",
+   "tags": [
+    "WDS"
+   ],
+   "quote": "WDS.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/how-to-build-wealth-with-asx-etfs-without-falling-into-this-investing-trap/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "How to build wealth with ASX ETFs without falling into this investing trap",
+   "summary": "Too many ETFs can spoil the returns.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/how-to-build-wealth-with-asx-etfs-without-falling-into-this-investing-trap/",
+   "published": "2026-12-10T23:03:55Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 'missing link' that led to 400pc hikes in home insurance premiums",
+   "summary": "Suncorp has pledged to lower home insurance premiums by $1,500 in one western Queensland town in a partnership with the local council and state government.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586",
+   "published": "2026-12-10T22:43:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/this-asx-etf-has-returned-almost-30-annually-since-inception/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "This ASX ETF has returned almost 30% annually since inception",
+   "summary": "And one expert reckons there's room left to run.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/this-asx-etf-has-returned-almost-30-annually-since-inception/",
+   "published": "2026-12-10T22:30:00Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/how-much-do-you-need-in-etfs-to-generate-80000-a-year-from-superannuation/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "How much do you need in ETFs to generate $80,000 a year from superannuation?",
+   "summary": "The performance of most of the selected ETFs has been strong.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/how-much-do-you-need-in-etfs-to-generate-80000-a-year-from-superannuation/",
+   "published": "2026-12-10T22:21:22Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/this-asx-200-share-could-be-about-to-turn-a-corner-id-buy-it-now/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This ASX 200 share could be about to turn a corner. I'd buy it now",
+   "summary": "Let's see why this blue chip could be destined for a better period.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/this-asx-200-share-could-be-about-to-turn-a-corner-id-buy-it-now/",
+   "published": "2026-12-10T22:11:19Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/rox-resources-and-2-other-asx-miners-tipped-by-brokers-to-rise-more-than-96/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Rox Resources and 2 other ASX miners tipped by brokers to rise more than 96%",
+   "summary": "The share price gains for these three could be substantial.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/rox-resources-and-2-other-asx-miners-tipped-by-brokers-to-rise-more-than-96/",
+   "published": "2026-12-10T22:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/my-5-best-asx-dividend-shares-to-buy-with-5-yields/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "My 5 best ASX dividend shares to buy with 5%+ yields",
+   "summary": "These shares could be top picks for income investors. Let's find out why.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/my-5-best-asx-dividend-shares-to-buy-with-5-yields/",
+   "published": "2026-12-10T21:34:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -6.33,
+   "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+   "published": "2026-12-10T21:29:16Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US regulators push ahead with crypto rules before Democrats take control",
+   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+   "published": "2026-12-10T21:14:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/11/could-telix-shares-push-past-30-in-2027/",
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -0.38,
+   "change": -1.53,
    "headline": "Could Telix shares push past $30 in 2027?",
    "summary": "Find out if the ASX biotech stock is a buy, sell, or hold now.",
    "source": "Motley Fool Australia",
@@ -39,11 +232,27 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+   "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+   "published": "2026-12-10T20:58:39Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.18,
+   "change": -3.74,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -92,7 +301,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 1.0,
+   "change": -3.66,
    "headline": "By December 2027, $6,000 invested in Zip shares could turn into…",
    "summary": "Here's what the experts tip for Zip shares over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -124,7 +333,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.84,
+   "change": -6.33,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -336,7 +545,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.84,
+   "change": -6.33,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -596,7 +805,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.18,
+   "change": -3.74,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -629,7 +838,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -2.24,
+   "change": -1.09,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -728,7 +937,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.84,
+   "change": -6.33,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -905,7 +1114,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.1,
+   "change": -0.42,
    "headline": "Santos gas project set to go ahead after Federal Court dismisses appeal",
    "summary": "A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.",
    "source": "ABC News",
@@ -953,7 +1162,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -2.24,
+   "change": -1.09,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -1067,7 +1276,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": 1.48,
+   "change": -2.99,
    "headline": "What are Rio Tinto shares worth after two big announcements this week?",
    "summary": "The global miner has been busy in the US.",
    "source": "Motley Fool Australia",
@@ -1083,7 +1292,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": -0.28,
+   "change": -0.84,
    "headline": "Could the ResMed share price double in 5 years?",
    "summary": "I've been looking at how much faster the company's earnings would need to grow to deliver returns of this magnitude.",
    "source": "Motley Fool Australia",
@@ -1093,215 +1302,6 @@ window.TA_FEED = {
     "RMD"
    ],
    "quote": "RMD.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/up-30-are-nextdc-shares-still-in-the-buy-zone/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 16.68,
-   "headline": "Up 30%: Are NextDC shares still in the buy zone?",
-   "summary": "NextDC shares have now recovered all of its losses shed in 2026.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/up-30-are-nextdc-shares-still-in-the-buy-zone/",
-   "published": "2026-12-10T03:31:38Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Banks, super funds and insurers called to emergency cyber attack briefing",
-   "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
-   "published": "2026-12-10T03:15:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -5.46,
-   "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-   "published": "2026-12-10T03:13:46Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/buy-hold-sell-telstra-wisetech-woolworths-shares/",
-   "type": "stock",
-   "ticker": "TLS",
-   "name": "Telstra",
-   "change": -0.38,
-   "headline": "Buy, hold, sell: Telstra, WiseTech, Woolworths shares",
-   "summary": "These 3 ASX 200 shares are the largest companies within their respective market sectors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/buy-hold-sell-telstra-wisetech-woolworths-shares/",
-   "published": "2026-12-10T03:10:00Z",
-   "tags": [
-    "TLS"
-   ],
-   "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -5.46,
-   "headline": "Nvidia chief Jensen Huang cuts yearly pay to $1",
-   "summary": "The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
-   "published": "2026-12-10T03:04:21Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hong Kong passes crypto tax break, courting funds and family offices",
-   "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
-   "published": "2026-12-10T03:03:46Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
-   "summary": "CNBC's Jim Cramer cited promising clinical trial results for the company's hair-loss treatment, but cautioned that the stock is a speculative investment.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/this-stock-is-up-600percent-since-its-ipo-why-cramer-sees-more-upside.html",
-   "published": "2026-12-10T02:49:19Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
-   "summary": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "published": "2026-12-10T02:23:29Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/nab-shares-dip-as-bank-confirms-cyberattack-whats-the-real-cost/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": -0.76,
-   "headline": "NAB shares dip as bank confirms cyberattack. What's the real cost?",
-   "summary": "Management confirmed a cyberattack, and shareholders wasted zero time hitting the sell button.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/nab-shares-dip-as-bank-confirms-cyberattack-whats-the-real-cost/",
-   "published": "2026-12-10T01:50:13Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hobart stadium contract's break cost to be 'significant', Abetz says",
-   "summary": "There would be \"significant\" financial consequences if Tasmania scrapped a contract with the company building the Hobart stadium, Treasurer Eric Abetz says.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/hobart-stadium-contract-break-cost-significant-abetz-says/107482588",
-   "published": "2026-12-10T01:33:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/wisetech-and-2-other-asx-shares-tipped-by-a-broker-to-climb-22-to-100/",
-   "type": "stock",
-   "ticker": "WTC",
-   "name": "WiseTech Global",
-   "change": -1.8,
-   "headline": "WiseTech and 2 other ASX shares tipped by a broker to climb 22% to 100%",
-   "summary": "I would be happy to buy two of these broker favourites at current levels.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/wisetech-and-2-other-asx-shares-tipped-by-a-broker-to-climb-22-to-100/",
-   "published": "2026-12-10T01:24:31Z",
-   "tags": [
-    "WTC"
-   ],
-   "quote": "WTC.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/why-fortescue-is-lagging-bhp-and-rio-tinto/",
-   "type": "stock",
-   "ticker": "FMG",
-   "name": "Fortescue",
-   "change": 0.42,
-   "headline": "Why Fortescue is lagging BHP and Rio Tinto",
-   "summary": "Failure to lock in iron ore sales to China is hurting the company.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/why-fortescue-is-lagging-bhp-and-rio-tinto/",
-   "published": "2026-12-10T01:07:03Z",
-   "tags": [
-    "FMG"
-   ],
-   "quote": "FMG.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/what-price-would-i-be-willing-to-pay-to-own-cba-shares/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": -0.43,
-   "headline": "What price would I be willing to pay to own CBA shares?",
-   "summary": "Could Australia's largest bank be overvalued? I crunch the numbers.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/what-price-would-i-be-willing-to-pay-to-own-cba-shares/",
-   "published": "2026-12-10T01:03:28Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
   }
  ]
 };
