@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T06:51:15Z",
+ "updated": "2026-12-10T09:14:55Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Helicopter company appeals permanent grounding decision by CASA",
+   "summary": "A helicopter company working from WA and Queensland has been permanently banned from operating after allegedly ignoring a suspension from the Civil Aviation Safety Authority.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
+   "published": "2026-12-10T08:24:13Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australians share unease about digital reliance amid cyber attacks",
+   "summary": "Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a \"lump sum\" of cash to avoid online transactions.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870",
+   "published": "2026-12-10T08:01:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.28,
+   "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "published": "2026-12-10T07:18:01Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
    "type": "markets",
@@ -75,7 +123,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.11,
+   "change": -0.33,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -1254,54 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-09T18:46:44Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-   "type": "stock",
-   "ticker": "PEP",
-   "name": "PepsiCo",
-   "change": -0.47,
-   "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-   "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-   "published": "2026-12-09T18:43:35Z",
-   "tags": [
-    "PEP"
-   ],
-   "quote": "PEP"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/up-more-than-50-this-week-this-clothes-retailer-is-sitting-on-a-pile-of-cash/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Up more than 50% this week, this clothes retailer is sitting on a pile of cash",
-   "summary": "This company's turnaround appears to be on track.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/up-more-than-50-this-week-this-clothes-retailer-is-sitting-on-a-pile-of-cash/",
-   "published": "2026-12-09T18:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-   "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
-   "published": "2026-12-09T18:21:30Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
