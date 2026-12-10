@@ -2,16 +2,130 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T15:47:35Z",
+ "updated": "2026-12-10T17:38:34Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+   "summary": "US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
+   "published": "2026-12-10T17:30:39Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -4.65,
+   "headline": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+   "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "published": "2026-12-10T17:25:08Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
+   "summary": "Anthropic is likely to see significant upside as it rides AI-related tailwinds, per two Wall Street analysts.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
+   "published": "2026-12-10T17:00:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Here's the inflation breakdown for November 2026 — in one chart",
+   "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "published": "2026-12-10T16:46:10Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -6.18,
+   "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+   "published": "2026-12-10T16:45:07Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Aptos Labs names new CTO to lead post-quantum push",
+   "summary": "The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
+   "published": "2026-12-10T16:30:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+   "summary": "The magazine says Dario Amodei is the most influential person of 2026 because he is \"willing humanity into a new reality of his making\".",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
+   "published": "2026-12-10T15:44:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
    "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
    "source": "CNBC",
@@ -43,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": 0.22,
+   "change": -2.89,
    "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
    "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
    "source": "CNBC",
@@ -59,7 +173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Mapping Nvidia's China problem: A visualization from the indictments",
    "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
    "source": "CNBC",
@@ -109,7 +223,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -1.4,
+   "change": -2.16,
    "headline": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
    "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
    "source": "CNBC",
@@ -174,7 +288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 4.67,
+   "change": 2.85,
    "headline": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
    "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
    "source": "CNBC",
@@ -190,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "KO",
    "name": "Coca-Cola",
-   "change": -1.2,
+   "change": -1.95,
    "headline": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
    "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
    "source": "CNBC",
@@ -206,7 +320,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.51,
+   "change": -1.92,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -223,7 +337,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
    "summary": "Here are Thursday's biggest calls on Wall Street.",
    "source": "CNBC",
@@ -239,7 +353,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.99,
+   "change": -1.47,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -338,7 +452,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.97,
+   "change": -6.18,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -483,7 +597,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
    "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
    "source": "CNBC",
@@ -531,7 +645,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSM",
    "name": "TSMC",
-   "change": -2.43,
+   "change": -3.98,
    "headline": "TSMC’s November sales jump as AI chip demand stays strong",
    "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
    "source": "CNBC",
@@ -547,7 +661,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -1.4,
+   "change": -2.16,
    "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
    "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
    "source": "CNBC",
@@ -563,7 +677,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.99,
+   "change": -1.47,
    "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
    "source": "CNBC",
@@ -741,7 +855,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
    "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
    "source": "CNBC",
@@ -773,7 +887,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.31,
+   "change": -4.65,
    "headline": "Nvidia chief Jensen Huang cuts yearly pay to $1",
    "summary": "The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.",
    "source": "ABC News",
@@ -1048,7 +1162,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": 0.22,
+   "change": -2.89,
    "headline": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
    "summary": "The view of IBM as an early winner in quantum is gaining traction.",
    "source": "CNBC",
@@ -1188,121 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "published": "2026-12-09T22:31:06Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/how-much-is-needed-in-superannuation-to-target-a-105000-annual-passive-income/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How much is needed in superannuation to target a $105,000 annual passive income?",
-   "summary": "Superannuation could be the best way for Australians to invest for the long term.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/how-much-is-needed-in-superannuation-to-target-a-105000-annual-passive-income/",
-   "published": "2026-12-09T22:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-09T22:26:52Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-   "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
-   "published": "2026-12-09T22:23:37Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.31,
-   "headline": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "published": "2026-12-09T22:14:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "published": "2026-12-09T22:10:57Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/3-reasons-to-buy-the-vanguard-vgs-etf-in-2027/",
-   "type": "etf",
-   "ticker": "VGS",
-   "name": "Vanguard International Shares ETF",
-   "change": -0.07,
-   "headline": "3 reasons to buy the Vanguard VGS ETF in 2027",
-   "summary": "There is plenty to like about this popular fund ahead of the new year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/3-reasons-to-buy-the-vanguard-vgs-etf-in-2027/",
-   "published": "2026-12-09T22:09:20Z",
-   "tags": [
-    "VGS",
-    "ETFs"
-   ],
-   "quote": "VGS.AX"
   }
  ]
 };
