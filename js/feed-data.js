@@ -2,10 +2,125 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T15:39:11Z",
+ "updated": "2026-12-11T17:34:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+   "summary": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+   "published": "2026-12-11T17:05:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.73,
+   "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+   "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+   "published": "2026-12-11T17:05:44Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "What the 10-year Treasury yield is telling us about interest rates in 2027",
+   "summary": "The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
+   "published": "2026-12-11T17:00:02Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+   "published": "2026-12-11T16:39:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "published": "2026-12-11T16:23:44Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Software stocks are breaking from the pack. This AI winner could lead the way",
+   "summary": "Software stocks are showing renewed strength, with Palantir poised for a potential breakout.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+   "published": "2026-12-11T16:22:05Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+   "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "published": "2026-12-11T16:07:17Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
    "type": "markets",
@@ -59,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.14,
+   "change": 0.84,
    "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
    "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
    "source": "CNBC",
@@ -75,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 4.22,
+   "change": 7.39,
    "headline": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
    "summary": "Some AI stocks and consumer discretionary names are looking attractive, investor Stephanie Link tells CNBC",
    "source": "CNBC",
@@ -188,7 +303,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.14,
+   "change": 0.84,
    "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
    "source": "CNBC",
@@ -220,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ABNB",
    "name": "Airbnb",
-   "change": 3.06,
+   "change": 3.27,
    "headline": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
    "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
    "source": "CNBC",
@@ -269,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -335,7 +450,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -1.08,
+   "change": -2.35,
    "headline": "Washington state judge rules Coinbase staking is not a security",
    "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
    "source": "Cointelegraph",
@@ -368,7 +483,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -578,7 +693,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.2,
+   "change": -0.28,
    "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
    "summary": "It certainly looks like Costco has gotten back to its winning ways.",
    "source": "CNBC",
@@ -594,7 +709,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.2,
+   "change": -0.28,
    "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
    "source": "CNBC",
@@ -610,7 +725,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -677,7 +792,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -919,7 +1034,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -1000,7 +1115,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.87,
+   "change": -2.26,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -1097,7 +1212,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.66,
+   "change": -1.73,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -1179,7 +1294,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 1.09,
+   "change": 1.35,
    "headline": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
    "summary": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
    "source": "CNBC",
@@ -1189,120 +1304,6 @@ window.TA_FEED = {
     "ORCL"
    ],
    "quote": "ORCL"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "My biggest investing mistake of 2026 — and what I learned from it",
-   "summary": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
-   "published": "2026-12-10T18:07:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
-   "summary": "President Trump's regulators are adopting sweeping regulations that will lower bank capital requirements, ending a years-long industry battle over ‌the changes",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
-   "published": "2026-12-10T18:07:14Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-   "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
-   "published": "2026-12-10T17:56:41Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-   "summary": "US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
-   "published": "2026-12-10T17:30:39Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.14,
-   "headline": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-   "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "published": "2026-12-10T17:25:08Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
-   "summary": "Anthropic is likely to see significant upside as it rides AI-related tailwinds, per two Wall Street analysts.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/anthropic-gets-two-more-wall-street-endorsements-multi-year-upside.html",
-   "published": "2026-12-10T17:00:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "published": "2026-12-10T16:51:27Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
