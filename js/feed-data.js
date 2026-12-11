@@ -2,10 +2,122 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T13:39:58Z",
+ "updated": "2026-12-11T15:39:11Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "published": "2026-12-11T15:32:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The S&P 500 just had its worst day of 2026 by one measure. What it means for investors",
+   "summary": "Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+   "published": "2026-12-11T14:57:39Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+   "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+   "published": "2026-12-11T14:56:56Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.14,
+   "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+   "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+   "published": "2026-12-11T14:46:51Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
+   "type": "stock",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": 4.22,
+   "headline": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
+   "summary": "Some AI stocks and consumer discretionary names are looking attractive, investor Stephanie Link tells CNBC",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
+   "published": "2026-12-11T14:09:32Z",
+   "tags": [
+    "AVGO"
+   ],
+   "quote": "AVGO"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+   "summary": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "published": "2026-12-11T14:01:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-11T13:38:21Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/12/time-just-crowned-claudes-ceo-how-can-asx-investors-play-anthropics-ecosystem-in-2027/",
    "type": "markets",
@@ -76,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.46,
+   "change": -0.14,
    "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
    "source": "CNBC",
@@ -108,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ABNB",
    "name": "Airbnb",
-   "change": -2.91,
+   "change": 3.06,
    "headline": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
    "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
    "source": "CNBC",
@@ -157,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -223,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -6.33,
+   "change": -1.08,
    "headline": "Washington state judge rules Coinbase staking is not a security",
    "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
    "source": "Cointelegraph",
@@ -256,7 +368,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -466,7 +578,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.38,
+   "change": -1.2,
    "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
    "summary": "It certainly looks like Costco has gotten back to its winning ways.",
    "source": "CNBC",
@@ -482,7 +594,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.38,
+   "change": -1.2,
    "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
    "source": "CNBC",
@@ -498,7 +610,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -565,7 +677,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -690,6 +802,23 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "published": "2026-12-10T22:57:36Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586",
    "type": "markets",
    "ticker": "MKTS",
@@ -790,7 +919,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -871,7 +1000,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.59,
+   "change": -1.87,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -968,7 +1097,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.93,
+   "change": -2.66,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -1050,7 +1179,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": -2.61,
+   "change": 1.09,
    "headline": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
    "summary": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
    "source": "CNBC",
@@ -1131,7 +1260,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -5.46,
+   "change": -0.14,
    "headline": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
    "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
    "source": "CNBC",
@@ -1174,136 +1303,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Here's the inflation breakdown for November 2026 — in one chart",
-   "summary": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-   "published": "2026-12-10T16:46:10Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.93,
-   "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
-   "published": "2026-12-10T16:45:07Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Aptos Labs names new CTO to lead post-quantum push",
-   "summary": "The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
-   "published": "2026-12-10T16:30:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-   "summary": "The magazine says Dario Amodei is the most influential person of 2026 because he is \"willing humanity into a new reality of his making\".",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
-   "published": "2026-12-10T15:44:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -5.46,
-   "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "published": "2026-12-10T15:41:20Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Our top and bottom stocks over what has been a stunningly wild month in the market",
-   "summary": "We're looking back at the past four weeks ahead of Thursday's December Monthly Meeting livestream, which begins at noon ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
-   "published": "2026-12-10T15:41:15Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": -1.84,
-   "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "published": "2026-12-10T15:37:38Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -5.46,
-   "headline": "Mapping Nvidia's China problem: A visualization from the indictments",
-   "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-   "published": "2026-12-10T15:37:31Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
