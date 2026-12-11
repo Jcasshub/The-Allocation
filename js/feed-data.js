@@ -2,10 +2,44 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T07:51:56Z",
+ "updated": "2026-12-11T09:53:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -6.33,
+   "headline": "Washington state judge rules Coinbase staking is not a security",
+   "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+   "published": "2026-12-11T09:14:53Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.11,
+   "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
+   "published": "2026-12-11T07:58:36Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
    "type": "markets",
@@ -33,6 +67,22 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
    "published": "2026-12-11T06:02:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+   "published": "2026-12-11T06:00:01Z",
    "tags": [
     "Markets"
    ],
@@ -220,7 +270,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.59,
+   "change": -2.11,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -287,7 +337,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.59,
+   "change": -2.11,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -512,7 +562,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.59,
+   "change": -2.11,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -593,7 +643,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.53,
+   "change": -0.65,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -690,7 +740,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.59,
+   "change": -2.11,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -902,7 +952,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.59,
+   "change": -2.11,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -1162,7 +1212,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.53,
+   "change": -0.65,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -1195,7 +1245,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.05,
+   "change": 0.04,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -1253,56 +1303,6 @@ window.TA_FEED = {
    "tags": [
     "Rates",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US bill targets anonymous access to foreign AI hacking tools",
-   "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
-   "published": "2026-12-10T12:06:40Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "published": "2026-12-10T12:00:01Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -4.59,
-   "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
-   "published": "2026-12-10T11:34:16Z",
-   "tags": [
-    "BTC",
-    "Crypto"
    ],
    "quote": null
   }
