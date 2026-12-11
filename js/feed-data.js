@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T03:41:54Z",
+ "updated": "2026-12-11T05:42:11Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/11/guzman-y-gomez-shares-and-4-other-companies-elevated-into-asx-200/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Guzman y Gomez shares and 4 other companies elevated into ASX 200",
+   "summary": "What does this mean for investors?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/guzman-y-gomez-shares-and-4-other-companies-elevated-into-asx-200/",
+   "published": "2026-12-11T04:53:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/is-this-big-news-your-sign-to-buy-mineral-resources-shares/",
+   "type": "stock",
+   "ticker": "MIN",
+   "name": "Mineral Resources",
+   "change": -3.96,
+   "headline": "Is this big news your sign to buy Mineral Resources shares?",
+   "summary": "I like what management is doing with the proceeds from this deal.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/is-this-big-news-your-sign-to-buy-mineral-resources-shares/",
+   "published": "2026-12-11T04:46:45Z",
+   "tags": [
+    "MIN"
+   ],
+   "quote": "MIN.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "published": "2026-12-11T04:27:10Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/weebit-nano-and-4-other-asx-shares-booted-out-of-the-benchmark-index/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Weebit Nano and 4 other ASX shares booted out of the benchmark index",
+   "summary": "These stocks will exit the ASX 200 in the S&P Dow Jones Indices rebalance on 21 December.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/weebit-nano-and-4-other-asx-shares-booted-out-of-the-benchmark-index/",
+   "published": "2026-12-11T04:24:13Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself",
+   "published": "2026-12-11T03:51:23Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/11/agls-dividend-could-fall-in-the-coming-years-heres-why-id-still-buy-the-shares-for-passive-income/",
    "type": "markets",
@@ -43,7 +124,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -3.5,
+   "change": -3.37,
    "headline": "Brokers name 3 ASX shares to buy (including Rio Tinto)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -59,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DMP",
    "name": "Domino's Pizza Enterprises",
-   "change": -1.3,
+   "change": -1.18,
    "headline": "Buy, hold, sell: Domino's Pizza, Nine Entertainment, Woodside shares",
    "summary": "Let's check out some new ratings on ASX shares today.",
    "source": "Motley Fool Australia",
@@ -107,7 +188,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -174,7 +255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -191,7 +272,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -2.02,
+   "change": -1.41,
    "headline": "Is it too late to buy NextDC shares?",
    "summary": "My view of the business hasn't changed, but the price I'm being asked to pay for it certainly has.",
    "source": "Motley Fool Australia",
@@ -271,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -1.59,
+   "change": -1.34,
    "headline": "Breaking: Federal Court rejects challenges to Woodside gas project",
    "summary": "Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.",
    "source": "ABC News",
@@ -399,7 +480,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -432,7 +513,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -3.98,
+   "change": -2.83,
    "headline": "Could Telix shares push past $30 in 2027?",
    "summary": "Find out if the ASX biotech stock is a buy, sell, or hold now.",
    "source": "Motley Fool Australia",
@@ -480,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.14,
+   "change": -2.07,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -529,7 +610,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": -5.14,
+   "change": -5.34,
    "headline": "By December 2027, $6,000 invested in Zip shares could turn into…",
    "summary": "Here's what the experts tip for Zip shares over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -561,7 +642,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -773,7 +854,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -1033,7 +1114,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.14,
+   "change": -2.07,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -1066,7 +1147,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.93,
+   "change": -1.92,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -1165,7 +1246,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.68,
+   "change": -4.06,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -1222,86 +1303,6 @@ window.TA_FEED = {
    "published": "2026-12-10T11:11:15Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-   "summary": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "published": "2026-12-10T11:09:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-   "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
-   "published": "2026-12-10T10:26:36Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "EU Council and Parliament reach agreement on digital euro rules",
-   "summary": "EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
-   "published": "2026-12-10T09:54:53Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Helicopter company appeals permanent grounding decision by CASA",
-   "summary": "A helicopter company working from WA and Queensland has been permanently banned from operating after allegedly ignoring a suspension from the Civil Aviation Safety Authority.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
-   "published": "2026-12-10T08:24:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Australians share unease about digital reliance amid cyber attacks",
-   "summary": "Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a \"lump sum\" of cash to avoid online transactions.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870",
-   "published": "2026-12-10T08:01:34Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
