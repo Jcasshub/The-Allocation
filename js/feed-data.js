@@ -2,10 +2,174 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-10T23:25:33Z",
+ "updated": "2026-12-11T01:39:18Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+   "type": "stock",
+   "ticker": "COST",
+   "name": "Costco",
+   "change": -1.38,
+   "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+   "summary": "It certainly looks like Costco has gotten back to its winning ways.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+   "published": "2026-12-11T01:16:12Z",
+   "tags": [
+    "COST"
+   ],
+   "quote": "COST"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+   "type": "stock",
+   "ticker": "COST",
+   "name": "Costco",
+   "change": -1.38,
+   "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+   "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+   "published": "2026-12-11T00:56:16Z",
+   "tags": [
+    "COST"
+   ],
+   "quote": "COST"
+  },
+  {
+   "id": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.16,
+   "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+   "published": "2026-12-11T00:55:47Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/are-regis-resources-shares-dirt-cheap-around-7/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Are Regis Resources shares dirt cheap around $7?",
+   "summary": "I've crunched the numbers to see how cheap this gold miner would look even if analysts were to downgrade their earnings forecasts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/are-regis-resources-shares-dirt-cheap-around-7/",
+   "published": "2026-12-11T00:22:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "published": "2026-12-11T00:22:24Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "Stocks were rocked on Thursday as anxiety over the AI trade and data showing stubborn inflation dragged the Dow Industrials down by nearly 1,600 points.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-11T00:16:09Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.16,
+   "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
+   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+   "published": "2026-12-11T00:11:47Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/is-it-too-late-to-buy-nextdc-shares-2/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": -2.19,
+   "headline": "Is it too late to buy NextDC shares?",
+   "summary": "My view of the business hasn't changed, but the price I'm being asked to pay for it certainly has.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/is-it-too-late-to-buy-nextdc-shares-2/",
+   "published": "2026-12-11T00:03:09Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Cramer's lightning round: Buy Nextpower",
+   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+   "published": "2026-12-10T23:50:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+   "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+   "published": "2026-12-10T23:43:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
    "type": "crypto",
@@ -43,7 +207,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -0.45,
+   "change": -1.1,
    "headline": "Breaking: Federal Court rejects challenges to Woodside gas project",
    "summary": "Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.",
    "source": "ABC News",
@@ -171,7 +335,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.33,
+   "change": -4.16,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -204,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -1.53,
+   "change": -3.29,
    "headline": "Could Telix shares push past $30 in 2027?",
    "summary": "Find out if the ASX biotech stock is a buy, sell, or hold now.",
    "source": "Motley Fool Australia",
@@ -252,7 +416,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.74,
+   "change": -1.83,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -301,7 +465,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": -3.66,
+   "change": -3.36,
    "headline": "By December 2027, $6,000 invested in Zip shares could turn into…",
    "summary": "Here's what the experts tip for Zip shares over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -333,7 +497,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.33,
+   "change": -4.16,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -545,7 +709,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.33,
+   "change": -4.16,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -805,7 +969,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.74,
+   "change": -1.83,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -838,7 +1002,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.09,
+   "change": -1.75,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -937,7 +1101,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -6.33,
+   "change": -4.16,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -1114,7 +1278,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": -0.42,
+   "change": -0.47,
    "headline": "Santos gas project set to go ahead after Federal Court dismisses appeal",
    "summary": "A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.",
    "source": "ABC News",
@@ -1140,168 +1304,6 @@ window.TA_FEED = {
     "TSM"
    ],
    "quote": "TSM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -2.97,
-   "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-   "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-   "published": "2026-12-10T05:47:09Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "type": "metal",
-   "ticker": "XAU",
-   "name": "Gold",
-   "change": -1.09,
-   "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "published": "2026-12-10T05:27:47Z",
-   "tags": [
-    "Gold",
-    "Metals"
-   ],
-   "quote": "GC=F"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Unemployment insurance websites down in several US states after suspected cyberattack",
-   "summary": "Unemployment insurance websites in several U.S. states were down Wednesday, with an affected state saying the disruption was caused by a cybersecurity incident.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
-   "published": "2026-12-10T05:02:28Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Small village could be home to $3b hydrogen-powered steel plant",
-   "summary": "The population of Uranquinty could double if plans for a manufacturing hub powered by a hydrogen plant become a reality.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/greensteel-plans-for-manufacturing-precinct-near-wagga/107477932",
-   "published": "2026-12-10T04:55:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/3-most-popular-asx-etfs-for-us-shares-investing/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "3 most popular ASX ETFs for US shares investing",
-   "summary": "Easy access to overseas markets is a big reason why Australian investors love ASX ETFs.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/3-most-popular-asx-etfs-for-us-shares-investing/",
-   "published": "2026-12-10T04:48:49Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-   "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-   "published": "2026-12-10T04:38:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/6-asx-shares-facing-broker-downgrades-while-the-market-rallies/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "6 ASX shares facing broker downgrades while the market rallies",
-   "summary": "Brokers cut their ratings on PLS Group, Metcash, Liontown, TPG, and other stocks this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/6-asx-shares-facing-broker-downgrades-while-the-market-rallies/",
-   "published": "2026-12-10T04:31:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/6-asx-shares-just-upgraded-as-santa-rally-potential-builds/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "6 ASX shares just upgraded as Santa rally potential builds",
-   "summary": "Brokers have increased their ratings on CSL, ARB Corporation, Superloop, and others this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/6-asx-shares-just-upgraded-as-santa-rally-potential-builds/",
-   "published": "2026-12-10T03:59:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/what-are-rio-tinto-shares-worth-after-two-big-announcements-this-week/",
-   "type": "stock",
-   "ticker": "RIO",
-   "name": "Rio Tinto",
-   "change": -2.99,
-   "headline": "What are Rio Tinto shares worth after two big announcements this week?",
-   "summary": "The global miner has been busy in the US.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/what-are-rio-tinto-shares-worth-after-two-big-announcements-this-week/",
-   "published": "2026-12-10T03:45:18Z",
-   "tags": [
-    "RIO"
-   ],
-   "quote": "RIO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/10/could-the-resmed-share-price-double-in-5-years/",
-   "type": "stock",
-   "ticker": "RMD",
-   "name": "ResMed",
-   "change": -0.84,
-   "headline": "Could the ResMed share price double in 5 years?",
-   "summary": "I've been looking at how much faster the company's earnings would need to grow to deliver returns of this magnitude.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/10/could-the-resmed-share-price-double-in-5-years/",
-   "published": "2026-12-10T03:43:30Z",
-   "tags": [
-    "RMD"
-   ],
-   "quote": "RMD.AX"
   }
  ]
 };
