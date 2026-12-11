@@ -2,10 +2,173 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T11:37:27Z",
+ "updated": "2026-12-11T13:39:58Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/12/time-just-crowned-claudes-ceo-how-can-asx-investors-play-anthropics-ecosystem-in-2027/",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "TIME just crowned Claude's CEO. How can ASX investors play Anthropic's ecosystem in 2027?",
+   "summary": "TIME's selection of this prestigious award recipient underscores AI’s undeniable grip on the global economy.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/time-just-crowned-claudes-ceo-how-can-asx-investors-play-anthropics-ecosystem-in-2027/",
+   "published": "2026-12-11T13:30:00Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "published": "2026-12-11T13:29:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+   "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+   "published": "2026-12-11T13:15:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
+   "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-11T12:51:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -5.46,
+   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "published": "2026-12-11T12:42:27Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+   "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
+   "published": "2026-12-11T12:41:31Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
+   "type": "stock",
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "change": -2.91,
+   "headline": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
+   "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
+   "published": "2026-12-11T12:31:41Z",
+   "tags": [
+    "ABNB"
+   ],
+   "quote": "ABNB"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+   "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+   "published": "2026-12-11T12:03:29Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
+   "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "published": "2026-12-11T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.93,
+   "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
+   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+   "published": "2026-12-11T11:52:08Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
    "type": "crypto",
@@ -93,7 +256,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -335,7 +498,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -402,7 +565,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -627,7 +790,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -708,7 +871,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.85,
+   "change": -1.59,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -805,7 +968,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -1034,7 +1197,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.68,
+   "change": -2.93,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -1141,170 +1304,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "published": "2026-12-10T15:14:18Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated",
-   "summary": "Treasury yields could get much higher if inflation stays like this.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
-   "published": "2026-12-10T15:05:59Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -2.97,
-   "headline": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-   "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-   "published": "2026-12-10T15:00:01Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/five-below-loop-capital-upgrade.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Investors are underestimating this discount retailer, Loop Capital says",
-   "summary": "Five Below is likely to advance as it offers more products valued above its traditional $5 price cap in its stores, per Loop Capital.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/five-below-loop-capital-upgrade.html",
-   "published": "2026-12-10T14:56:05Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-   "summary": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-   "published": "2026-12-10T14:47:26Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "published": "2026-12-10T13:42:08Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "change": 1.99,
-   "headline": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-   "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-10T13:34:15Z",
-   "tags": [
-    "AVGO"
-   ],
-   "quote": "AVGO"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-10T13:30:36Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-   "type": "stock",
-   "ticker": "KO",
-   "name": "Coca-Cola",
-   "change": -0.94,
-   "headline": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-   "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-   "published": "2026-12-10T13:25:18Z",
-   "tags": [
-    "KO"
-   ],
-   "quote": "KO"
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -0.85,
-   "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-   "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
-   "published": "2026-12-10T13:20:33Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
