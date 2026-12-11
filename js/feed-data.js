@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T01:39:18Z",
+ "updated": "2026-12-11T03:41:54Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/11/agls-dividend-could-fall-in-the-coming-years-heres-why-id-still-buy-the-shares-for-passive-income/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "AGL's dividend could fall in the coming years. Here's why I'd still buy the shares for passive income",
+   "summary": "Analysts expect some changes to the company's dividends, but there is still a reason why I would be happy to buy its shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/agls-dividend-could-fall-in-the-coming-years-heres-why-id-still-buy-the-shares-for-passive-income/",
+   "published": "2026-12-11T03:20:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
+   "published": "2026-12-11T02:43:27Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/brokers-name-3-asx-shares-to-buy-including-rio-tinto/",
+   "type": "stock",
+   "ticker": "RIO",
+   "name": "Rio Tinto",
+   "change": -3.5,
+   "headline": "Brokers name 3 ASX shares to buy (including Rio Tinto)",
+   "summary": "Let's see why analysts are recommending these shares to clients.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/brokers-name-3-asx-shares-to-buy-including-rio-tinto/",
+   "published": "2026-12-11T02:42:54Z",
+   "tags": [
+    "RIO"
+   ],
+   "quote": "RIO.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/11/buy-hold-sell-dominos-pizza-nine-entertainment-woodside-shares/",
+   "type": "stock",
+   "ticker": "DMP",
+   "name": "Domino's Pizza Enterprises",
+   "change": -1.3,
+   "headline": "Buy, hold, sell: Domino's Pizza, Nine Entertainment, Woodside shares",
+   "summary": "Let's check out some new ratings on ASX shares today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/11/buy-hold-sell-dominos-pizza-nine-entertainment-woodside-shares/",
+   "published": "2026-12-11T01:58:09Z",
+   "tags": [
+    "DMP"
+   ],
+   "quote": "DMP.AX"
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
    "type": "stock",
@@ -43,7 +107,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -110,7 +174,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -127,7 +191,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -2.19,
+   "change": -2.02,
    "headline": "Is it too late to buy NextDC shares?",
    "summary": "My view of the business hasn't changed, but the price I'm being asked to pay for it certainly has.",
    "source": "Motley Fool Australia",
@@ -207,7 +271,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -1.1,
+   "change": -1.59,
    "headline": "Breaking: Federal Court rejects challenges to Woodside gas project",
    "summary": "Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.",
    "source": "ABC News",
@@ -335,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -368,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -3.29,
+   "change": -3.98,
    "headline": "Could Telix shares push past $30 in 2027?",
    "summary": "Find out if the ASX biotech stock is a buy, sell, or hold now.",
    "source": "Motley Fool Australia",
@@ -416,7 +480,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.83,
+   "change": -2.14,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -465,7 +529,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": -3.36,
+   "change": -5.14,
    "headline": "By December 2027, $6,000 invested in Zip shares could turn into…",
    "summary": "Here's what the experts tip for Zip shares over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -497,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -709,7 +773,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -969,7 +1033,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.83,
+   "change": -2.14,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -1002,7 +1066,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.75,
+   "change": -1.93,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -1101,7 +1165,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.16,
+   "change": -4.68,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -1240,70 +1304,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -5.46,
-   "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-   "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-   "published": "2026-12-10T07:18:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-   "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-   "published": "2026-12-10T06:34:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": -0.47,
-   "headline": "Santos gas project set to go ahead after Federal Court dismisses appeal",
-   "summary": "A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
-   "published": "2026-12-10T06:33:46Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-   "type": "stock",
-   "ticker": "TSM",
-   "name": "TSMC",
-   "change": -4.73,
-   "headline": "TSMC’s November sales jump as AI chip demand stays strong",
-   "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-   "published": "2026-12-10T05:56:26Z",
-   "tags": [
-    "TSM"
-   ],
-   "quote": "TSM"
   }
  ]
 };
