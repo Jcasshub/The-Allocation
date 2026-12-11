@@ -2,10 +2,122 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T21:12:36Z",
+ "updated": "2026-12-11T23:11:59Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/12/3-reasons-id-buy-woodside-shares-before-the-end-of-2026/",
+   "type": "stock",
+   "ticker": "WDS",
+   "name": "Woodside Energy",
+   "change": -1.34,
+   "headline": "3 reasons I'd buy Woodside shares before the end of 2026",
+   "summary": "The energy giant has a near-term milestone ahead.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/3-reasons-id-buy-woodside-shares-before-the-end-of-2026/",
+   "published": "2026-12-11T22:30:00Z",
+   "tags": [
+    "WDS"
+   ],
+   "quote": "WDS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 1.56,
+   "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "published": "2026-12-11T22:29:18Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US lawmaker moves to block CFTC’s prediction market framework",
+   "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
+   "published": "2026-12-11T21:52:25Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "type": "stock",
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "change": 0.36,
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "summary": "The agency first cleared Foundayo for weight management in April.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "published": "2026-12-11T21:43:24Z",
+   "tags": [
+    "LLY"
+   ],
+   "quote": "LLY"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/12/how-to-build-a-bulletproof-monthly-passive-income-portfolio-with-just-25000/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How to build a bulletproof monthly passive income portfolio with just $25,000",
+   "summary": "Looking to build a passive income? Here is one way you could do it.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/how-to-build-a-bulletproof-monthly-passive-income-portfolio-with-just-25000/",
+   "published": "2026-12-11T21:39:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+   "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+   "published": "2026-12-11T21:32:38Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/12/10-asx-shares-to-buy-before-christmas/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "10 ASX shares to buy before Christmas",
+   "summary": "I think these shares could be well-positioned for the future.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/10-asx-shares-to-buy-before-christmas/",
+   "published": "2026-12-11T21:22:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/12/why-i-rate-xero-and-these-asx-tech-shares-as-strong-buys/",
    "type": "stock",
@@ -35,6 +147,22 @@ window.TA_FEED = {
    "published": "2026-12-11T20:26:08Z",
    "tags": [
     "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/select/how-to-get-value-from-a-hilton-card/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits",
+   "summary": "You can use the Hilton Aspire's welcome bonus and its Free Night Reward to book a luxury weekend getaway worth $3,000+ at certain properties.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/select/how-to-get-value-from-a-hilton-card/",
+   "published": "2026-12-11T20:06:33Z",
+   "tags": [
     "Markets"
    ],
    "quote": null
@@ -174,7 +302,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -207,7 +335,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -564,7 +692,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -663,7 +791,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -905,7 +1033,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -972,7 +1100,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.39,
+   "change": -0.61,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -1174,136 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-10T22:11:19Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/rox-resources-and-2-other-asx-miners-tipped-by-brokers-to-rise-more-than-96/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Rox Resources and 2 other ASX miners tipped by brokers to rise more than 96%",
-   "summary": "The share price gains for these three could be substantial.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/rox-resources-and-2-other-asx-miners-tipped-by-brokers-to-rise-more-than-96/",
-   "published": "2026-12-10T22:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/my-5-best-asx-dividend-shares-to-buy-with-5-yields/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "My 5 best ASX dividend shares to buy with 5%+ yields",
-   "summary": "These shares could be top picks for income investors. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/my-5-best-asx-dividend-shares-to-buy-with-5-yields/",
-   "published": "2026-12-10T21:34:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.39,
-   "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-   "published": "2026-12-10T21:29:16Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US regulators push ahead with crypto rules before Democrats take control",
-   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
-   "published": "2026-12-10T21:14:54Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/could-telix-shares-push-past-30-in-2027/",
-   "type": "stock",
-   "ticker": "TLX",
-   "name": "Telix Pharmaceuticals",
-   "change": -2.83,
-   "headline": "Could Telix shares push past $30 in 2027?",
-   "summary": "Find out if the ASX biotech stock is a buy, sell, or hold now.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/could-telix-shares-push-past-30-in-2027/",
-   "published": "2026-12-10T21:00:00Z",
-   "tags": [
-    "TLX"
-   ],
-   "quote": "TLX.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-   "published": "2026-12-10T20:59:16Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-   "summary": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-   "published": "2026-12-10T20:58:39Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.34,
-   "headline": "Ethereum considers consensus overhaul in race against quantum threats",
-   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
-   "published": "2026-12-10T20:52:35Z",
-   "tags": [
-    "ETH",
-    "Crypto"
    ],
    "quote": null
   }
