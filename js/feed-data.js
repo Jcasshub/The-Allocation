@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T05:42:11Z",
+ "updated": "2026-12-11T07:51:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+   "published": "2026-12-11T07:02:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "published": "2026-12-11T06:02:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/11/guzman-y-gomez-shares-and-4-other-companies-elevated-into-asx-200/",
    "type": "markets",
@@ -188,7 +220,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -255,7 +287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -480,7 +512,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -561,7 +593,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.07,
+   "change": -3.53,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -584,6 +616,22 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/11/5-things-to-watch-on-the-asx-200-on-friday-11-december-2026/",
    "published": "2026-12-10T20:52:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "As it happened: David Jones closure dates announced, red across the ASX",
+   "summary": "The ABC has obtained the full list of what stores will close and on which date. The ASX has sunk more than 2 per cent, following steep losses across Wall Street. Look back at the day's developments.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+   "published": "2026-12-10T20:28:56Z",
    "tags": [
     "Markets"
    ],
@@ -642,7 +690,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
    "source": "Cointelegraph",
@@ -854,7 +902,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
    "source": "Cointelegraph",
@@ -1114,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.07,
+   "change": -3.53,
    "headline": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
    "source": "Cointelegraph",
@@ -1147,7 +1195,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.92,
+   "change": -1.05,
    "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
    "source": "CNBC",
@@ -1246,7 +1294,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.06,
+   "change": -4.59,
    "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
    "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
    "source": "Cointelegraph",
@@ -1254,54 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-10T11:34:16Z",
    "tags": [
     "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Government to cut spending by $13 billion, but almost none of it this year",
-   "summary": "Exact details of the savings are not yet known, but there have been hints at public service cuts, delays to infrastructure and a review of the home battery discount.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
-   "published": "2026-12-10T11:30:36Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
-   "summary": "Bristol ⁠Myers Squibb ​agreed ​to acquire ​privately held ⁠biotech ‌Halia Therapeutics ⁠for $1.8 billion in cash ‌and additional ​payments, the drugmaker ⁠said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
-   "published": "2026-12-10T11:12:38Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-   "summary": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
-   "published": "2026-12-10T11:11:15Z",
-   "tags": [
     "Crypto"
    ],
    "quote": null
