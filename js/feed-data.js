@@ -2,10 +2,141 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T17:34:05Z",
+ "updated": "2026-12-11T19:23:43Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+   "type": "stock",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": 4.98,
+   "headline": "Meta soars in a tough week for the market. What's going right there",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+   "published": "2026-12-11T19:23:22Z",
+   "tags": [
+    "META"
+   ],
+   "quote": "META"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How the home battery rebate is changing after the mid-year budget update",
+   "summary": "The Cheaper Home Batteries Program has been tightened to save $3 billion, with larger cuts for larger batteries. Here's what has changed and when those changes will take effect.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+   "published": "2026-12-11T19:11:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "published": "2026-12-11T18:52:51Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/12/experts-say-these-undervalued-asx-shares-could-rise-up-to-54/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Experts say these undervalued ASX shares could rise up to 54%",
+   "summary": "These stocks could be market-beaters.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/experts-say-these-undervalued-asx-shares-could-rise-up-to-54/",
+   "published": "2026-12-11T18:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations",
+   "summary": "The cybersecurity sector has major tailwinds behind it and its stocks are topping the S&P 500.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
+   "published": "2026-12-11T18:22:05Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "type": "stock",
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "change": 2.91,
+   "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+   "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "published": "2026-12-11T17:59:51Z",
+   "tags": [
+    "NFLX"
+   ],
+   "quote": "NFLX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+   "summary": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+   "published": "2026-12-11T17:46:22Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.61,
+   "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+   "published": "2026-12-11T17:43:44Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
    "type": "markets",
@@ -27,7 +158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -174,7 +305,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.84,
+   "change": 1.72,
    "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
    "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
    "source": "CNBC",
@@ -190,7 +321,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 7.39,
+   "change": 8.42,
    "headline": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
    "summary": "Some AI stocks and consumer discretionary names are looking attractive, investor Stephanie Link tells CNBC",
    "source": "CNBC",
@@ -303,7 +434,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.84,
+   "change": 1.72,
    "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
    "source": "CNBC",
@@ -335,7 +466,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ABNB",
    "name": "Airbnb",
-   "change": 3.27,
+   "change": 2.14,
    "headline": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
    "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
    "source": "CNBC",
@@ -384,7 +515,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -450,7 +581,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.35,
+   "change": -2.38,
    "headline": "Washington state judge rules Coinbase staking is not a security",
    "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
    "source": "Cointelegraph",
@@ -483,7 +614,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -693,7 +824,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -0.28,
+   "change": -0.4,
    "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
    "summary": "It certainly looks like Costco has gotten back to its winning ways.",
    "source": "CNBC",
@@ -709,7 +840,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -0.28,
+   "change": -0.4,
    "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
    "source": "CNBC",
@@ -725,7 +856,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -792,7 +923,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -1034,7 +1165,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.61,
    "headline": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
    "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
    "source": "Cointelegraph",
@@ -1115,7 +1246,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.26,
+   "change": -1.7,
    "headline": "Ethereum considers consensus overhaul in race against quantum threats",
    "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
    "source": "Cointelegraph",
@@ -1174,136 +1305,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/by-december-2027-6000-invested-in-zip-shares-could-turn-into/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": -5.34,
-   "headline": "By December 2027, $6,000 invested in Zip shares could turn into…",
-   "summary": "Here's what the experts tip for Zip shares over the next 12 months.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/by-december-2027-6000-invested-in-zip-shares-could-turn-into/",
-   "published": "2026-12-10T20:00:00Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/5000-buys-1754-shares-in-a-reliable-asx-dividend-stock-with-a-yield-of-more-than-10/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "$5,000 buys 1,754 shares in a reliable ASX dividend stock with a yield of more than 10%",
-   "summary": "This business has a lot to offer income-focused shareholders.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/5000-buys-1754-shares-in-a-reliable-asx-dividend-stock-with-a-yield-of-more-than-10/",
-   "published": "2026-12-10T19:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.73,
-   "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-   "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots",
-   "published": "2026-12-10T19:01:26Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
-   "summary": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
-   "published": "2026-12-10T19:01:16Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/codan-shares-leap-more-than-100-in-2026-is-there-any-upside-left/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Codan shares leap more than 100% in 2026. Is there any upside left?",
-   "summary": "Find out what the experts tip next.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/codan-shares-leap-more-than-100-in-2026-is-there-any-upside-left/",
-   "published": "2026-12-10T19:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "summary": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "published": "2026-12-10T18:48:36Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-   "summary": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-   "published": "2026-12-10T18:22:39Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "type": "stock",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "change": 1.35,
-   "headline": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
-   "summary": "Near-term financing concerns have eased but signals on future funding are likely to drive the stock more than fundamentals",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-   "published": "2026-12-10T18:15:30Z",
-   "tags": [
-    "ORCL"
-   ],
-   "quote": "ORCL"
   }
  ]
 };
