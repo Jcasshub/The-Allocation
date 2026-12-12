@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T18:04:43Z",
+ "updated": "2026-12-12T19:16:30Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/13/3-reasons-why-telstra-shares-are-a-good-blue-chip-buy-today/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.38,
+   "headline": "3 reasons why Telstra shares are a good blue-chip buy today",
+   "summary": "I’m calling Telstra one of the best blue-chips to buy in December.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/3-reasons-why-telstra-shares-are-a-good-blue-chip-buy-today/",
+   "published": "2026-12-12T18:30:00Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "published": "2026-12-12T16:00:01Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
    "type": "markets",
@@ -190,7 +222,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 1.96,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -578,7 +610,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 1.96,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -611,7 +643,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 1.96,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -968,7 +1000,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 1.96,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1067,7 +1099,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.04,
+   "change": 1.96,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1271,38 +1303,6 @@ window.TA_FEED = {
     "DMP"
    ],
    "quote": "DMP.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-   "type": "stock",
-   "ticker": "COST",
-   "name": "Costco",
-   "change": -1.64,
-   "headline": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-   "summary": "It certainly looks like Costco has gotten back to its winning ways.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-   "published": "2026-12-11T01:16:12Z",
-   "tags": [
-    "COST"
-   ],
-   "quote": "COST"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-   "type": "stock",
-   "ticker": "COST",
-   "name": "Costco",
-   "change": -1.64,
-   "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-   "published": "2026-12-11T00:56:16Z",
-   "tags": [
-    "COST"
-   ],
-   "quote": "COST"
   }
  ]
 };
