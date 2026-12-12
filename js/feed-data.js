@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T13:20:27Z",
+ "updated": "2026-12-12T15:06:26Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+   "type": "stock",
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "change": -0.5,
+   "headline": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+   "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+   "published": "2026-12-12T14:07:16Z",
+   "tags": [
+    "BRK.B"
+   ],
+   "quote": "BRK-B"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The sell-off in these stocks may have gone too far after market’s steep pullback",
+   "summary": "The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+   "published": "2026-12-12T13:35:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
    "type": "markets",
@@ -141,7 +173,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -529,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -562,7 +594,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -919,7 +951,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1018,7 +1050,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1260,7 +1292,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.98,
+   "change": 5.22,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -1269,39 +1301,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/are-regis-resources-shares-dirt-cheap-around-7/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Are Regis Resources shares dirt cheap around $7?",
-   "summary": "I've crunched the numbers to see how cheap this gold miner would look even if analysts were to downgrade their earnings forecasts.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/are-regis-resources-shares-dirt-cheap-around-7/",
-   "published": "2026-12-11T00:22:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "published": "2026-12-11T00:22:24Z",
-   "tags": [
-    "Rates",
-    "Markets"
    ],
    "quote": null
   }
