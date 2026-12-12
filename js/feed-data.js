@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-11T23:11:59Z",
+ "updated": "2026-12-12T01:36:59Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/12/could-the-telstra-share-price-reach-7-by-2030/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.38,
+   "headline": "Could the Telstra share price reach $7 by 2030?",
+   "summary": "I've been looking at how much faster the company's earnings would need to grow to reach this milestone.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/12/could-the-telstra-share-price-reach-7-by-2030/",
+   "published": "2026-12-11T23:30:00Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/12/3-reasons-id-buy-woodside-shares-before-the-end-of-2026/",
    "type": "stock",
@@ -302,7 +318,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -335,7 +351,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -692,7 +708,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -791,7 +807,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1033,7 +1049,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -1100,7 +1116,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.61,
+   "change": 0.6,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -1286,22 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-10T22:21:22Z",
    "tags": [
     "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/this-asx-200-share-could-be-about-to-turn-a-corner-id-buy-it-now/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This ASX 200 share could be about to turn a corner. I'd buy it now",
-   "summary": "Let's see why this blue chip could be destined for a better period.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/this-asx-200-share-could-be-about-to-turn-a-corner-id-buy-it-now/",
-   "published": "2026-12-10T22:11:19Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
