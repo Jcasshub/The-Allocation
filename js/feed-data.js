@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T07:35:51Z",
+ "updated": "2026-12-12T09:26:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 2.18,
+   "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+   "published": "2026-12-12T09:13:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": -2.8,
+   "headline": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
+   "summary": "CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+   "published": "2026-12-12T07:52:58Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774",
    "type": "stock",
@@ -366,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -399,7 +432,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -756,7 +789,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -855,7 +888,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1097,7 +1130,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -1164,7 +1197,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.9,
+   "change": 2.18,
    "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
    "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
    "source": "Cointelegraph",
@@ -1271,39 +1304,6 @@ window.TA_FEED = {
     "WDS"
    ],
    "quote": "WDS.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/how-to-build-wealth-with-asx-etfs-without-falling-into-this-investing-trap/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "How to build wealth with ASX ETFs without falling into this investing trap",
-   "summary": "Too many ETFs can spoil the returns.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/how-to-build-wealth-with-asx-etfs-without-falling-into-this-investing-trap/",
-   "published": "2026-12-10T23:03:55Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "published": "2026-12-10T22:57:36Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
