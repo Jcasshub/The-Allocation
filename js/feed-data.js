@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T19:16:30Z",
+ "updated": "2026-12-12T21:06:20Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
+   "published": "2026-12-12T20:42:19Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/13/asx-200-falls-amid-depressing-myefo-update-and-wall-street-sell-off/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "ASX 200 falls amid depressing MYEFO update and Wall Street sell-off",
+   "summary": "The ASX 200 fell 3.13% and 10 of the 11 market sectors finished in the red last week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/asx-200-falls-amid-depressing-myefo-update-and-wall-street-sell-off/",
+   "published": "2026-12-12T20:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/13/why-i-think-the-pro-medicus-share-price-is-still-a-great-long-term-buy/",
+   "type": "stock",
+   "ticker": "PME",
+   "name": "Pro Medicus",
+   "change": -2.19,
+   "headline": "Why I think the Pro Medicus share price is still a great long-term buy",
+   "summary": "I think this business has an exceptional long-term future.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/why-i-think-the-pro-medicus-share-price-is-still-a-great-long-term-buy/",
+   "published": "2026-12-12T19:30:00Z",
+   "tags": [
+    "PME"
+   ],
+   "quote": "PME.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/13/3-reasons-why-telstra-shares-are-a-good-blue-chip-buy-today/",
    "type": "stock",
@@ -21,6 +70,23 @@ window.TA_FEED = {
     "TLS"
    ],
    "quote": "TLS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "published": "2026-12-12T18:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
@@ -222,7 +288,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.96,
+   "change": 2.64,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -610,7 +676,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.96,
+   "change": 2.64,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -643,7 +709,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.96,
+   "change": 2.64,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1000,7 +1066,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.96,
+   "change": 2.64,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1099,7 +1165,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.96,
+   "change": 2.64,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1239,70 +1305,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/agls-dividend-could-fall-in-the-coming-years-heres-why-id-still-buy-the-shares-for-passive-income/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "AGL's dividend could fall in the coming years. Here's why I'd still buy the shares for passive income",
-   "summary": "Analysts expect some changes to the company's dividends, but there is still a reason why I would be happy to buy its shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/agls-dividend-could-fall-in-the-coming-years-heres-why-id-still-buy-the-shares-for-passive-income/",
-   "published": "2026-12-11T03:20:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
-   "published": "2026-12-11T02:43:27Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/brokers-name-3-asx-shares-to-buy-including-rio-tinto/",
-   "type": "stock",
-   "ticker": "RIO",
-   "name": "Rio Tinto",
-   "change": -3.37,
-   "headline": "Brokers name 3 ASX shares to buy (including Rio Tinto)",
-   "summary": "Let's see why analysts are recommending these shares to clients.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/brokers-name-3-asx-shares-to-buy-including-rio-tinto/",
-   "published": "2026-12-11T02:42:54Z",
-   "tags": [
-    "RIO"
-   ],
-   "quote": "RIO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/buy-hold-sell-dominos-pizza-nine-entertainment-woodside-shares/",
-   "type": "stock",
-   "ticker": "DMP",
-   "name": "Domino's Pizza Enterprises",
-   "change": -1.18,
-   "headline": "Buy, hold, sell: Domino's Pizza, Nine Entertainment, Woodside shares",
-   "summary": "Let's check out some new ratings on ASX shares today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/buy-hold-sell-dominos-pizza-nine-entertainment-woodside-shares/",
-   "published": "2026-12-11T01:58:09Z",
-   "tags": [
-    "DMP"
-   ],
-   "quote": "DMP.AX"
   }
  ]
 };
