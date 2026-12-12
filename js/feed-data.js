@@ -2,16 +2,146 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T11:08:33Z",
+ "updated": "2026-12-12T13:20:27Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+   "published": "2026-12-12T13:01:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 1.0,
+   "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+   "published": "2026-12-12T13:00:01Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+   "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+   "published": "2026-12-12T13:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "type": "stock",
+   "ticker": "GM",
+   "name": "General Motors",
+   "change": 2.94,
+   "headline": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+   "summary": "The House approved a bill Wednesday restricting Chinese connected vehicles. China urged the U.S. to stop using national security concerns to curb trade.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "published": "2026-12-12T12:46:42Z",
+   "tags": [
+    "GM"
+   ],
+   "quote": "GM"
+  },
+  {
+   "id": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -3.04,
+   "headline": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+   "published": "2026-12-12T12:02:00Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "published": "2026-12-12T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "published": "2026-12-12T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "published": "2026-12-12T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -399,7 +529,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -432,7 +562,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -789,7 +919,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -888,7 +1018,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1130,7 +1260,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.93,
+   "change": 1.98,
    "headline": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
    "source": "Cointelegraph",
@@ -1174,136 +1304,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-   "summary": "Stocks were rocked on Thursday as anxiety over the AI trade and data showing stubborn inflation dragged the Dow Industrials down by nearly 1,600 points.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "published": "2026-12-11T00:16:09Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.93,
-   "headline": "Ledger users warned of potential Bitcoin Taproot security flaw",
-   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
-   "published": "2026-12-11T00:11:47Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/is-it-too-late-to-buy-nextdc-shares-2/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": -1.41,
-   "headline": "Is it too late to buy NextDC shares?",
-   "summary": "My view of the business hasn't changed, but the price I'm being asked to pay for it certainly has.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/is-it-too-late-to-buy-nextdc-shares-2/",
-   "published": "2026-12-11T00:03:09Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Cramer's lightning round: Buy Nextpower",
-   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
-   "published": "2026-12-10T23:50:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-   "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-   "published": "2026-12-10T23:43:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
-   "published": "2026-12-10T23:16:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
-   "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-   "published": "2026-12-10T23:15:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456",
-   "type": "stock",
-   "ticker": "WDS",
-   "name": "Woodside Energy",
-   "change": -1.34,
-   "headline": "Breaking: Federal Court rejects challenges to Woodside gas project",
-   "summary": "Australian oil and gas giant Woodside's plans to extend the life of the country's biggest gas project until 2070 clear a major legal hurdle following a Federal Court ruling.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456",
-   "published": "2026-12-10T23:04:28Z",
-   "tags": [
-    "WDS"
-   ],
-   "quote": "WDS.AX"
   }
  ]
 };
