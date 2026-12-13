@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-12T22:21:06Z",
+ "updated": "2026-12-13T00:07:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
+   "type": "stock",
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "change": -0.15,
+   "headline": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+   "summary": "Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
+   "published": "2026-12-12T23:34:52Z",
+   "tags": [
+    "PEP"
+   ],
+   "quote": "PEP"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/13/top-brokers-name-3-asx-shares-to-buy-next-week-13-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Top brokers name 3 ASX shares to buy next week",
+   "summary": "Brokers gave buy ratings to these ASX shares last week. Why are they bullish?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/top-brokers-name-3-asx-shares-to-buy-next-week-13-december-2026/",
+   "published": "2026-12-12T23:00:13Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/13/i-think-these-are-3-of-the-best-asx-etfs-for-beginners/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "I think these are 3 of the best ASX ETFs for beginners",
+   "summary": "These funds could be top picks for investors that are just starting their journey.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/i-think-these-are-3-of-the-best-asx-etfs-for-beginners/",
+   "published": "2026-12-12T22:30:21Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/13/could-macquarie-shares-smash-past-290-in-2027/",
+   "type": "stock",
+   "ticker": "MQG",
+   "name": "Macquarie Group",
+   "change": -3.45,
+   "headline": "Could Macquarie shares smash past $290 in 2027?",
+   "summary": "Find out if the experts rate this ASX bank stock a buy, sell, or hold next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/13/could-macquarie-shares-smash-past-290-in-2027/",
+   "published": "2026-12-12T22:30:00Z",
+   "tags": [
+    "MQG"
+   ],
+   "quote": "MQG.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
    "type": "markets",
@@ -320,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.05,
+   "change": 0.76,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -708,7 +772,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.05,
+   "change": 0.76,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -741,7 +805,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.05,
+   "change": 0.76,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1098,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.05,
+   "change": 0.76,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1197,7 +1261,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.05,
+   "change": 0.76,
    "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
    "source": "Cointelegraph",
@@ -1237,71 +1301,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
    "published": "2026-12-11T06:02:14Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-   "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-   "published": "2026-12-11T06:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/guzman-y-gomez-shares-and-4-other-companies-elevated-into-asx-200/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Guzman y Gomez shares and 4 other companies elevated into ASX 200",
-   "summary": "What does this mean for investors?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/guzman-y-gomez-shares-and-4-other-companies-elevated-into-asx-200/",
-   "published": "2026-12-11T04:53:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/11/is-this-big-news-your-sign-to-buy-mineral-resources-shares/",
-   "type": "stock",
-   "ticker": "MIN",
-   "name": "Mineral Resources",
-   "change": -3.96,
-   "headline": "Is this big news your sign to buy Mineral Resources shares?",
-   "summary": "I like what management is doing with the proceeds from this deal.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/11/is-this-big-news-your-sign-to-buy-mineral-resources-shares/",
-   "published": "2026-12-11T04:46:45Z",
-   "tags": [
-    "MIN"
-   ],
-   "quote": "MIN.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "published": "2026-12-11T04:27:10Z",
-   "tags": [
-    "Energy",
     "Markets"
    ],
    "quote": null
