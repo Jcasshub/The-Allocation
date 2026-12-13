@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T19:13:05Z",
+ "updated": "2026-12-13T20:59:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/14/5-things-to-watch-on-the-asx-200-on-monday-14-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Monday",
+   "summary": "A better session is expected for Aussie investors today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/5-things-to-watch-on-the-asx-200-on-monday-14-december-2026/",
+   "published": "2026-12-13T20:50:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "As inflation hits, country towns urge tourists to keep visiting",
+   "summary": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
+   "published": "2026-12-13T19:39:04Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/14/dump-em-expert-explains-his-sell-calls-on-qantas-and-westpac-shares/",
    "type": "stock",
@@ -118,6 +151,22 @@ window.TA_FEED = {
     "MSFT"
    ],
    "quote": "MSFT"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-13T14:25:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
@@ -286,7 +335,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.66,
+   "change": 0.85,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -708,7 +757,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 0.35,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -913,6 +962,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "published": "2026-12-11T20:37:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.fool.com.au/2026/12/12/why-i-rate-xero-and-these-asx-tech-shares-as-strong-buys/",
    "type": "stock",
    "ticker": "XRO",
@@ -1096,7 +1161,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 0.35,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -1129,7 +1194,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 0.35,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1238,70 +1303,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The S&P 500 just had its worst day of 2026 by one measure. What it means for investors",
-   "summary": "Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
-   "published": "2026-12-11T14:57:39Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-   "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-   "published": "2026-12-11T14:56:56Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 1.56,
-   "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-   "published": "2026-12-11T14:46:51Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
-   "type": "stock",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "change": 8.72,
-   "headline": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
-   "summary": "Some AI stocks and consumer discretionary names are looking attractive, investor Stephanie Link tells CNBC",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
-   "published": "2026-12-11T14:09:32Z",
-   "tags": [
-    "AVGO"
-   ],
-   "quote": "AVGO"
   }
  ]
 };
