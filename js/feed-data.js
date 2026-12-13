@@ -2,10 +2,76 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T06:04:30Z",
+ "updated": "2026-12-13T07:59:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+   "summary": "Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+   "published": "2026-12-13T07:50:02Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+   "type": "crypto",
+   "ticker": "SOL",
+   "name": "Solana",
+   "change": 0.61,
+   "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+   "published": "2026-12-13T07:07:00Z",
+   "tags": [
+    "SOL",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "published": "2026-12-13T06:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Auto industry slump gives booming defense sector a hiring boost",
+   "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "published": "2026-12-13T06:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
    "type": "stock",
@@ -384,7 +450,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.95,
+   "change": 2.46,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -772,7 +838,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.95,
+   "change": 2.46,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -805,7 +871,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.95,
+   "change": 2.46,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1162,7 +1228,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.95,
+   "change": 2.46,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1239,71 +1305,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": "COIN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-   "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-   "published": "2026-12-11T09:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.95,
-   "headline": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
-   "published": "2026-12-11T07:58:36Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
-   "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
-   "published": "2026-12-11T07:02:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Quantumania: How quantum computers work and why they could threaten digital security",
-   "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-   "published": "2026-12-11T06:02:14Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
