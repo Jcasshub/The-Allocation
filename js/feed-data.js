@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T20:59:25Z",
+ "updated": "2026-12-13T22:10:14Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 0.33,
+   "headline": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
+   "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
+   "published": "2026-12-13T21:57:25Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/the-10-most-shorted-asx-shares-including-nextdc-and-droneshield/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": -1.41,
+   "headline": "The 10 most shorted ASX shares (including NextDC and DroneShield)",
+   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/the-10-most-shorted-asx-shares-including-nextdc-and-droneshield/",
+   "published": "2026-12-13T21:56:43Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/should-i-buy-csl-pro-medicus-technologyone-shares-and-wisetech-shares/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": -0.6,
+   "headline": "Should I buy CSL, Pro Medicus, TechnologyOne, and WiseTech shares?",
+   "summary": "Here's my take on these popular shares this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/should-i-buy-csl-pro-medicus-technologyone-shares-and-wisetech-shares/",
+   "published": "2026-12-13T21:25:10Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/14/5-things-to-watch-on-the-asx-200-on-monday-14-december-2026/",
    "type": "markets",
@@ -35,6 +83,22 @@ window.TA_FEED = {
    "published": "2026-12-13T19:39:04Z",
    "tags": [
     "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Columnist quits over rejected piece on Tasmania's $1.5b stadium",
+   "summary": "A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202",
+   "published": "2026-12-13T19:32:54Z",
+   "tags": [
     "Markets"
    ],
    "quote": null
@@ -335,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.85,
+   "change": -0.04,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -757,7 +821,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.35,
+   "change": -0.37,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -1161,7 +1225,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.35,
+   "change": -0.37,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -1194,7 +1258,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.35,
+   "change": -0.37,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1234,71 +1298,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
    "published": "2026-12-11T16:39:10Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "published": "2026-12-11T16:23:44Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Software stocks are breaking from the pack. This AI winner could lead the way",
-   "summary": "Software stocks are showing renewed strength, with Palantir poised for a potential breakout.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
-   "published": "2026-12-11T16:22:05Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "published": "2026-12-11T16:07:17Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "published": "2026-12-11T15:32:34Z",
    "tags": [
     "Markets"
    ],
