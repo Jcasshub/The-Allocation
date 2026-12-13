@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T17:12:41Z",
+ "updated": "2026-12-13T19:13:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/14/dump-em-expert-explains-his-sell-calls-on-qantas-and-westpac-shares/",
+   "type": "stock",
+   "ticker": "QAN",
+   "name": "Qantas",
+   "change": -0.93,
+   "headline": "Dump 'em: Expert explains his sell calls on Qantas and Westpac shares",
+   "summary": "Mark Elzayed from Vestra Capital has placed sell ratings on these stocks for this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/dump-em-expert-explains-his-sell-calls-on-qantas-and-westpac-shares/",
+   "published": "2026-12-13T19:00:00Z",
+   "tags": [
+    "QAN"
+   ],
+   "quote": "QAN.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+   "summary": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+   "published": "2026-12-13T17:42:59Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "published": "2026-12-13T17:35:20Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
    "type": "markets",
@@ -120,6 +169,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": 0.24,
+   "headline": "Goldman Sachs says buy these stocks ahead of 2027",
+   "summary": "Goldman Sachs named its favorite ideas heading into 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+   "published": "2026-12-13T13:32:24Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
    "type": "stock",
    "ticker": "MS",
@@ -221,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.56,
+   "change": 0.66,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -643,7 +708,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.36,
+   "change": 0.43,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -1031,7 +1096,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.36,
+   "change": 0.43,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -1064,7 +1129,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.36,
+   "change": 0.43,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1237,71 +1302,6 @@ window.TA_FEED = {
     "AVGO"
    ],
    "quote": "AVGO"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
-   "summary": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "published": "2026-12-11T14:01:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-11T13:38:21Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/time-just-crowned-claudes-ceo-how-can-asx-investors-play-anthropics-ecosystem-in-2027/",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "TIME just crowned Claude's CEO. How can ASX investors play Anthropic's ecosystem in 2027?",
-   "summary": "TIME's selection of this prestigious award recipient underscores AI’s undeniable grip on the global economy.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/time-just-crowned-claudes-ceo-how-can-asx-investors-play-anthropics-ecosystem-in-2027/",
-   "published": "2026-12-11T13:30:00Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "published": "2026-12-11T13:29:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
