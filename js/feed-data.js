@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T11:23:43Z",
+ "updated": "2026-12-13T13:24:26Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
+   "published": "2026-12-13T12:15:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
    "type": "crypto",
@@ -60,7 +76,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.57,
+   "change": -0.93,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -482,7 +498,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": -0.07,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -870,7 +886,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": -0.07,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -903,7 +919,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": -0.07,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1260,7 +1276,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": -0.07,
    "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
    "source": "Cointelegraph",
@@ -1285,23 +1301,6 @@ window.TA_FEED = {
    "published": "2026-12-11T11:08:00Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-   "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-   "published": "2026-12-11T10:32:28Z",
-   "tags": [
-    "Energy",
-    "Markets"
    ],
    "quote": null
   }
