@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T13:24:26Z",
+ "updated": "2026-12-13T15:10:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "published": "2026-12-13T13:40:54Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "published": "2026-12-13T13:37:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
+   "summary": "Celestica had $700.8 million of sold receivables outstanding at the end of Q3, creating a sizable cash-flow tailwind that investors should understand.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+   "published": "2026-12-13T13:33:42Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+   "type": "stock",
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "change": -0.13,
+   "headline": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+   "summary": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+   "published": "2026-12-13T13:30:56Z",
+   "tags": [
+    "MS"
+   ],
+   "quote": "MS"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "published": "2026-12-13T13:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
    "type": "crypto",
@@ -76,7 +157,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.93,
+   "change": -0.77,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -498,7 +579,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.07,
+   "change": -0.21,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -886,7 +967,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.07,
+   "change": -0.21,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -919,7 +1000,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.07,
+   "change": -0.21,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1217,88 +1298,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
    "published": "2026-12-11T12:41:31Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-   "type": "stock",
-   "ticker": "ABNB",
-   "name": "Airbnb",
-   "change": 3.01,
-   "headline": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-   "summary": "JPMorgan upgraded Airbnb to overweight and raised its price target to $225, citing short-term rental growth and product innovation.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-   "published": "2026-12-11T12:31:41Z",
-   "tags": [
-    "ABNB"
-   ],
-   "quote": "ABNB"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-   "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-   "published": "2026-12-11T12:03:29Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "published": "2026-12-11T12:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.07,
-   "headline": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
-   "published": "2026-12-11T11:52:08Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
-   "published": "2026-12-11T11:08:00Z",
    "tags": [
     "Crypto"
    ],
