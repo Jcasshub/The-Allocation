@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T15:10:22Z",
+ "updated": "2026-12-13T17:12:41Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
+   "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+   "published": "2026-12-13T16:05:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "published": "2026-12-13T15:46:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "4 big things we're watching in the stock market this week",
+   "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "published": "2026-12-13T15:40:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": -0.38,
+   "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+   "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "published": "2026-12-13T14:50:37Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
    "type": "markets",
@@ -157,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.77,
+   "change": -0.56,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -579,7 +643,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.21,
+   "change": -0.36,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -967,7 +1031,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.21,
+   "change": -0.36,
    "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
    "source": "Cointelegraph",
@@ -1000,7 +1064,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.21,
+   "change": -0.36,
    "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
    "source": "Cointelegraph",
@@ -1236,70 +1300,6 @@ window.TA_FEED = {
    "published": "2026-12-11T13:29:35Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-   "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
-   "published": "2026-12-11T13:15:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
-   "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-11T12:51:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 1.56,
-   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "published": "2026-12-11T12:42:27Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-   "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
-   "published": "2026-12-11T12:41:31Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
