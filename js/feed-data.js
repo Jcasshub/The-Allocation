@@ -2,16 +2,179 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-13T22:10:14Z",
+ "updated": "2026-12-14T00:02:16Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/14/3-strong-asx-dividend-shares-id-buy-for-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "3 strong ASX dividend shares I'd buy for 2027",
+   "summary": "Let's see what makes these dividend shares stand out.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/3-strong-asx-dividend-shares-id-buy-for-2027/",
+   "published": "2026-12-13T23:35:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australia Post data advertised for sale on dark web for $US15,000",
+   "summary": "The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
+   "published": "2026-12-13T23:22:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/3-reasons-id-buy-cba-shares-for-2027/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": -0.2,
+   "headline": "3 reasons I'd buy CBA shares for 2027",
+   "summary": "There is one area outside home lending that I think could become a bigger contributor to the bank's earnings.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/3-reasons-id-buy-cba-shares-for-2027/",
+   "published": "2026-12-13T23:22:03Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock futures rise following a losing week for traders: Live updates",
+   "summary": "The 30-stock Dow dropped 3.5% last week, for its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "published": "2026-12-13T23:19:15Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Serbia tightens security as death toll from blasts rises to 14",
+   "summary": "The cause of ​the disaster at a state-owned munitions and chemical manufacturing company's facility was unclear, and authorities did not rule out sabotage.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+   "published": "2026-12-13T23:17:56Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.09,
+   "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+   "published": "2026-12-13T23:16:27Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "published": "2026-12-13T23:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "published": "2026-12-13T23:00:01Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "published": "2026-12-13T22:47:31Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/buy-hold-sell-paladin-energy-capricorn-metals-telstra-shares/",
+   "type": "stock",
+   "ticker": "PDN",
+   "name": "Paladin Energy",
+   "change": 5.66,
+   "headline": "Buy, hold, sell: Paladin Energy, Capricorn Metals, Telstra shares",
+   "summary": "Let's start the new week with some insights and ratings from the experts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/buy-hold-sell-paladin-energy-capricorn-metals-telstra-shares/",
+   "published": "2026-12-13T22:15:45Z",
+   "tags": [
+    "PDN"
+   ],
+   "quote": "PDN.AX"
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.33,
+   "change": -3.02,
    "headline": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
    "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
    "source": "ABC News",
@@ -27,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -1.41,
+   "change": 3.44,
    "headline": "The 10 most shorted ASX shares (including NextDC and DroneShield)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -108,7 +271,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.93,
+   "change": 4.6,
    "headline": "Dump 'em: Expert explains his sell calls on Qantas and Westpac shares",
    "summary": "Mark Elzayed from Vestra Capital has placed sell ratings on these stocks for this week.",
    "source": "Motley Fool Australia",
@@ -399,7 +562,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.04,
+   "change": 0.57,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -496,7 +659,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -3.45,
+   "change": -0.29,
    "headline": "Could Macquarie shares smash past $290 in 2027?",
    "summary": "Find out if the experts rate this ASX bank stock a buy, sell, or hold next year.",
    "source": "Motley Fool Australia",
@@ -577,7 +740,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -2.19,
+   "change": 0.56,
    "headline": "Why I think the Pro Medicus share price is still a great long-term buy",
    "summary": "I think this business has an exceptional long-term future.",
    "source": "Motley Fool Australia",
@@ -593,7 +756,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.38,
+   "change": -0.1,
    "headline": "3 reasons why Telstra shares are a good blue-chip buy today",
    "summary": "I’m calling Telstra one of the best blue-chips to buy in December.",
    "source": "Motley Fool Australia",
@@ -821,7 +984,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.37,
+   "change": -0.09,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -838,7 +1001,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -2.8,
+   "change": -0.2,
    "headline": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
    "summary": "CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.",
    "source": "ABC News",
@@ -854,7 +1017,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.33,
+   "change": -3.02,
    "headline": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
    "summary": "Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.",
    "source": "ABC News",
@@ -902,7 +1065,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.38,
+   "change": -0.1,
    "headline": "Could the Telstra share price reach $7 by 2030?",
    "summary": "I've been looking at how much faster the company's earnings would need to grow to reach this milestone.",
    "source": "Motley Fool Australia",
@@ -918,7 +1081,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -1.34,
+   "change": -4.02,
    "headline": "3 reasons I'd buy Woodside shares before the end of 2026",
    "summary": "The energy giant has a near-term milestone ahead.",
    "source": "Motley Fool Australia",
@@ -1046,7 +1209,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -1.78,
+   "change": 3.21,
    "headline": "Why I rate Xero and these ASX tech shares as strong buys",
    "summary": "I've been looking at how much larger these three technology businesses could become by the end of the decade.",
    "source": "Motley Fool Australia",
@@ -1133,171 +1296,6 @@ window.TA_FEED = {
    "source": "ABC News",
    "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
    "published": "2026-12-11T19:11:21Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "published": "2026-12-11T18:52:51Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/experts-say-these-undervalued-asx-shares-could-rise-up-to-54/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Experts say these undervalued ASX shares could rise up to 54%",
-   "summary": "These stocks could be market-beaters.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/experts-say-these-undervalued-asx-shares-could-rise-up-to-54/",
-   "published": "2026-12-11T18:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations",
-   "summary": "The cybersecurity sector has major tailwinds behind it and its stocks are topping the S&P 500.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/cybersecurity-stocks-post-quantum-valuation-risk.html",
-   "published": "2026-12-11T18:22:05Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "type": "stock",
-   "ticker": "NFLX",
-   "name": "Netflix",
-   "change": 3.17,
-   "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-   "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "published": "2026-12-11T17:59:51Z",
-   "tags": [
-    "NFLX"
-   ],
-   "quote": "NFLX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-   "summary": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-   "published": "2026-12-11T17:46:22Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.37,
-   "headline": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-   "published": "2026-12-11T17:43:44Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-   "summary": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-   "published": "2026-12-11T17:05:55Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.37,
-   "headline": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
-   "published": "2026-12-11T17:05:44Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "What the 10-year Treasury yield is telling us about interest rates in 2027",
-   "summary": "The 10-year Treasury yield could offer important clues about where interest rates and inflation are headed in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
-   "published": "2026-12-11T17:00:02Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
-   "published": "2026-12-11T16:39:10Z",
    "tags": [
     "Markets"
    ],
