@@ -2,10 +2,203 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T18:22:18Z",
+ "updated": "2026-12-14T20:25:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": -2.52,
+   "headline": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+   "published": "2026-12-14T20:08:57Z",
+   "tags": [
+    "MSFT",
+    "Crypto"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
+   "summary": "The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
+   "published": "2026-12-14T19:51:28Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+   "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+   "published": "2026-12-14T19:47:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": -2.08,
+   "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "published": "2026-12-14T19:46:06Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+   "type": "stock",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "change": 2.02,
+   "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
+   "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+   "published": "2026-12-14T19:34:37Z",
+   "tags": [
+    "ORCL"
+   ],
+   "quote": "ORCL"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": -2.08,
+   "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+   "summary": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+   "published": "2026-12-14T19:32:04Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+   "type": "stock",
+   "ticker": "BA",
+   "name": "Boeing",
+   "change": -4.77,
+   "headline": "Boeing to cut more than 800 workers in Washington state",
+   "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+   "published": "2026-12-14T19:25:52Z",
+   "tags": [
+    "BA"
+   ],
+   "quote": "BA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": -1.27,
+   "headline": "Goldman on how to play defense in this tough market — without paying up for it",
+   "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
+   "published": "2026-12-14T19:03:40Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/buy-hold-sell-sandfire-resources-lendlease-csl-shares/",
+   "type": "stock",
+   "ticker": "LLC",
+   "name": "Lendlease",
+   "change": 1.24,
+   "headline": "Buy, hold, sell: Sandfire Resources, Lendlease, CSL shares",
+   "summary": "Philip Deloughery from MPC Markets provides his tips for trading this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/buy-hold-sell-sandfire-resources-lendlease-csl-shares/",
+   "published": "2026-12-14T19:00:00Z",
+   "tags": [
+    "LLC"
+   ],
+   "quote": "LLC.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/centuria-industrial-reit-is-an-asx-dividend-stock-down-30-id-buy-right-now/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Centuria Industrial REIT is an ASX dividend stock down 30% I'd buy right now",
+   "summary": "I’m close to buying this compelling REIT.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/centuria-industrial-reit-is-an-asx-dividend-stock-down-30-id-buy-right-now/",
+   "published": "2026-12-14T18:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hundreds of investors lose $25 million as resort developer flies overseas",
+   "summary": "Families were sold a dream of resort-style living. Now they're living a nightmare, with nothing to show for their investment after the developer flew to Pakistan.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712",
+   "published": "2026-12-14T18:20:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+   "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
+   "published": "2026-12-14T18:18:19Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
    "type": "markets",
@@ -27,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 0.21,
+   "change": -0.37,
    "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
    "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
    "source": "CNBC",
@@ -59,7 +252,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -92,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 2.79,
+   "change": 2.02,
    "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
    "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
    "source": "CNBC",
@@ -220,7 +413,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": -2.82,
+   "change": -2.35,
    "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
    "source": "CNBC",
@@ -252,7 +445,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.61,
+   "change": -1.56,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -269,7 +462,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -1.69,
+   "change": -2.08,
    "headline": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
    "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
    "source": "CNBC",
@@ -285,7 +478,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -302,7 +495,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -1.22,
+   "change": -1.27,
    "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
    "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
    "source": "CNBC",
@@ -334,7 +527,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.05,
+   "change": -0.99,
    "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -463,7 +656,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -512,7 +705,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -529,7 +722,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -3.51,
+   "change": -3.63,
    "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
    "source": "CNBC",
@@ -545,7 +738,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.81,
+   "change": -1.73,
    "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
    "source": "CNBC",
@@ -625,7 +818,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -1.86,
+   "change": -2.52,
    "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
    "source": "CNBC",
@@ -657,7 +850,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -1.86,
+   "change": -2.52,
    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
    "source": "CNBC",
@@ -673,7 +866,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -3.65,
+   "change": -4.77,
    "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
    "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
    "source": "CNBC",
@@ -721,7 +914,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -802,7 +995,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -899,7 +1092,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.08,
+   "change": -2.94,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -1101,200 +1294,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
    "published": "2026-12-13T17:42:59Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-   "summary": "There may be pain ahead, but there are too many reasons to stay the course.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "published": "2026-12-13T17:35:20Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
-   "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
-   "published": "2026-12-13T16:05:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "published": "2026-12-13T15:46:31Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "4 big things we're watching in the stock market this week",
-   "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-   "published": "2026-12-13T15:40:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": -1.86,
-   "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-   "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-   "published": "2026-12-13T14:50:37Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-13T14:25:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "published": "2026-12-13T13:40:54Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-   "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-   "published": "2026-12-13T13:37:55Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
-   "summary": "Celestica had $700.8 million of sold receivables outstanding at the end of Q3, creating a sizable cash-flow tailwind that investors should understand.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-   "published": "2026-12-13T13:33:42Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": -1.22,
-   "headline": "Goldman Sachs says buy these stocks ahead of 2027",
-   "summary": "Goldman Sachs named its favorite ideas heading into 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
-   "published": "2026-12-13T13:32:24Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-   "type": "stock",
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "change": -1.07,
-   "headline": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-   "summary": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-   "published": "2026-12-13T13:30:56Z",
-   "tags": [
-    "MS"
-   ],
-   "quote": "MS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-   "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-   "published": "2026-12-13T13:00:01Z",
    "tags": [
     "Markets"
    ],
