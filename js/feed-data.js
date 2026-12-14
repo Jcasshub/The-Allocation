@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T14:58:29Z",
+ "updated": "2026-12-14T16:42:13Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer says these are two stocks to buy for your kids",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+   "published": "2026-12-14T16:32:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "summary": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "published": "2026-12-14T16:09:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Surging demand for office space gives new life to the Chrysler Building",
+   "summary": "The Chrysler Building is getting a $100 million glow-up under its new owner, with hopes that soaring demand for office space restores the building's glory.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+   "published": "2026-12-14T15:54:20Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T15:30:36Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Oura CEO Tom Hale on $625M Counsel Health deal, IPO plans",
+   "summary": "Oura CEO Tom Hale joins 'Squawk Box' to discuss details of the company's acquisition of Counsel Health, the company's health strategy, IPO plans, and more.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/14/oura-ceo-tom-hale-on-625m-counsel-health-deal-ipo-plans.html",
+   "published": "2026-12-14T15:26:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html",
    "type": "markets",
@@ -43,7 +123,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": -0.18,
+   "change": -2.17,
    "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
    "source": "CNBC",
@@ -75,7 +155,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.61,
+   "change": -1.43,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -92,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.3,
+   "change": -0.94,
    "headline": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
    "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
    "source": "CNBC",
@@ -108,7 +188,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -125,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.25,
+   "change": -0.79,
    "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
    "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
    "source": "CNBC",
@@ -157,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.05,
+   "change": -0.77,
    "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -286,7 +366,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -335,7 +415,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -352,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -0.49,
+   "change": -2.02,
    "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
    "source": "CNBC",
@@ -368,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.39,
+   "change": -0.59,
    "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
    "source": "CNBC",
@@ -448,7 +528,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.21,
+   "change": -0.88,
    "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
    "source": "CNBC",
@@ -480,7 +560,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.21,
+   "change": -0.88,
    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
    "source": "CNBC",
@@ -496,7 +576,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -5.34,
+   "change": -4.27,
    "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
    "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
    "source": "CNBC",
@@ -544,7 +624,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -625,7 +705,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -722,7 +802,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.56,
+   "change": -1.35,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -999,7 +1079,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.21,
+   "change": -0.88,
    "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
    "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
    "source": "CNBC",
@@ -1080,7 +1160,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.25,
+   "change": -0.79,
    "headline": "Goldman Sachs says buy these stocks ahead of 2027",
    "summary": "Goldman Sachs named its favorite ideas heading into 2027.",
    "source": "CNBC",
@@ -1096,7 +1176,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": 0.46,
+   "change": -0.39,
    "headline": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
    "summary": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
    "source": "CNBC",
@@ -1193,7 +1273,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.05,
+   "change": -0.11,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -1220,86 +1300,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Auto industry slump gives booming defense sector a hiring boost",
-   "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-   "published": "2026-12-13T06:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
-   "type": "stock",
-   "ticker": "PEP",
-   "name": "PepsiCo",
-   "change": 2.88,
-   "headline": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
-   "summary": "Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
-   "published": "2026-12-12T23:34:52Z",
-   "tags": [
-    "PEP"
-   ],
-   "quote": "PEP"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/top-brokers-name-3-asx-shares-to-buy-next-week-13-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Top brokers name 3 ASX shares to buy next week",
-   "summary": "Brokers gave buy ratings to these ASX shares last week. Why are they bullish?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/top-brokers-name-3-asx-shares-to-buy-next-week-13-december-2026/",
-   "published": "2026-12-12T23:00:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/i-think-these-are-3-of-the-best-asx-etfs-for-beginners/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "I think these are 3 of the best ASX ETFs for beginners",
-   "summary": "These funds could be top picks for investors that are just starting their journey.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/i-think-these-are-3-of-the-best-asx-etfs-for-beginners/",
-   "published": "2026-12-12T22:30:21Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/could-macquarie-shares-smash-past-290-in-2027/",
-   "type": "stock",
-   "ticker": "MQG",
-   "name": "Macquarie Group",
-   "change": -0.59,
-   "headline": "Could Macquarie shares smash past $290 in 2027?",
-   "summary": "Find out if the experts rate this ASX bank stock a buy, sell, or hold next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/could-macquarie-shares-smash-past-290-in-2027/",
-   "published": "2026-12-12T22:30:00Z",
-   "tags": [
-    "MQG"
-   ],
-   "quote": "MQG.AX"
   }
  ]
 };
