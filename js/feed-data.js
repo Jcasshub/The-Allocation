@@ -2,16 +2,145 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T01:42:11Z",
+ "updated": "2026-12-14T03:41:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": -0.38,
+   "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "published": "2026-12-14T03:39:23Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -4.67,
+   "headline": "Businesses could lose $50k a week due to Woolworths cyber attack",
+   "summary": "Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636",
+   "published": "2026-12-14T03:30:40Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": -0.38,
+   "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "published": "2026-12-14T03:17:35Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "type": "stock",
+   "ticker": "BA",
+   "name": "Boeing",
+   "change": 1.16,
+   "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "published": "2026-12-14T03:13:05Z",
+   "tags": [
+    "BA"
+   ],
+   "quote": "BA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/is-this-vanguard-etf-the-ultimate-buy-and-forget-investment/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Is this Vanguard ETF the ultimate buy-and-forget investment?",
+   "summary": "Sometimes the less an investor needs to do with their portfolio, the better.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/is-this-vanguard-etf-the-ultimate-buy-and-forget-investment/",
+   "published": "2026-12-14T02:53:40Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/woolworths-shares-10-cyber-slide-how-much-worse-could-it-get/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -4.67,
+   "headline": "Woolworths shares' 10% cyber slide: How much worse could it get?",
+   "summary": "The real question for Woolworths investors is how many Christmas shoppers may not return.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/woolworths-shares-10-cyber-slide-how-much-worse-could-it-get/",
+   "published": "2026-12-14T02:29:54Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.36,
+   "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+   "published": "2026-12-14T02:25:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/is-hub24-a-no-brainer-buy-and-hold-forever-share/",
+   "type": "stock",
+   "ticker": "HUB",
+   "name": "HUB24",
+   "change": 2.42,
+   "headline": "Is HUB24 a no-brainer buy-and-hold forever share?",
+   "summary": "Despite how much this business has grown already, I think it could still be relatively early in its growth journey.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/is-hub24-a-no-brainer-buy-and-hold-forever-share/",
+   "published": "2026-12-14T01:55:03Z",
+   "tags": [
+    "HUB"
+   ],
+   "quote": "HUB.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/14/life360-and-the-2-other-asx-shares-down-40-that-i-think-are-cheap-buys/",
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.9,
+   "change": 0.45,
    "headline": "Life360 and the 2 other ASX shares down 40% that I think are cheap buys",
    "summary": "I think the market is underestimating how profitable these three businesses could become over the next few years.",
    "source": "Motley Fool Australia",
@@ -59,7 +188,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.67,
+   "change": -1.36,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -108,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.54,
+   "change": -0.22,
    "headline": "3 reasons I'd buy CBA shares for 2027",
    "summary": "There is one area outside home lending that I think could become a bigger contributor to the bank's earnings.",
    "source": "Motley Fool Australia",
@@ -156,7 +285,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.67,
+   "change": -1.36,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -223,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PDN",
    "name": "Paladin Energy",
-   "change": 6.39,
+   "change": 5.08,
    "headline": "Buy, hold, sell: Paladin Energy, Capricorn Metals, Telstra shares",
    "summary": "Let's start the new week with some insights and ratings from the experts.",
    "source": "Motley Fool Australia",
@@ -239,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.59,
+   "change": -4.67,
    "headline": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
    "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
    "source": "ABC News",
@@ -255,7 +384,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 5.2,
+   "change": 3.77,
    "headline": "The 10 most shorted ASX shares (including NextDC and DroneShield)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -271,7 +400,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -0.22,
+   "change": 0.12,
    "headline": "Should I buy CSL, Pro Medicus, TechnologyOne, and WiseTech shares?",
    "summary": "Here's my take on these popular shares this week.",
    "source": "Motley Fool Australia",
@@ -336,7 +465,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 3.81,
+   "change": 3.66,
    "headline": "Dump 'em: Expert explains his sell calls on Qantas and Westpac shares",
    "summary": "Mark Elzayed from Vestra Capital has placed sell ratings on these stocks for this week.",
    "source": "Motley Fool Australia",
@@ -627,7 +756,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.16,
+   "change": -0.18,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -724,7 +853,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -0.94,
+   "change": -0.48,
    "headline": "Could Macquarie shares smash past $290 in 2027?",
    "summary": "Find out if the experts rate this ASX bank stock a buy, sell, or hold next year.",
    "source": "Motley Fool Australia",
@@ -805,7 +934,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 1.85,
+   "change": 1.01,
    "headline": "Why I think the Pro Medicus share price is still a great long-term buy",
    "summary": "I think this business has an exceptional long-term future.",
    "source": "Motley Fool Australia",
@@ -821,7 +950,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": -0.76,
+   "change": -0.48,
    "headline": "3 reasons why Telstra shares are a good blue-chip buy today",
    "summary": "I’m calling Telstra one of the best blue-chips to buy in December.",
    "source": "Motley Fool Australia",
@@ -1049,7 +1178,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.67,
+   "change": -1.36,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -1066,7 +1195,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.54,
+   "change": -0.22,
    "headline": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
    "summary": "CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.",
    "source": "ABC News",
@@ -1082,7 +1211,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.59,
+   "change": -4.67,
    "headline": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
    "summary": "Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.",
    "source": "ABC News",
@@ -1130,7 +1259,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": -0.76,
+   "change": -0.48,
    "headline": "Could the Telstra share price reach $7 by 2030?",
    "summary": "I've been looking at how much faster the company's earnings would need to grow to reach this milestone.",
    "source": "Motley Fool Australia",
@@ -1146,7 +1275,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -4.56,
+   "change": -4.03,
    "headline": "3 reasons I'd buy Woodside shares before the end of 2026",
    "summary": "The energy giant has a near-term milestone ahead.",
    "source": "Motley Fool Australia",
@@ -1172,135 +1301,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US lawmaker moves to block CFTC’s prediction market framework",
-   "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
-   "published": "2026-12-11T21:52:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "type": "stock",
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "change": 0.36,
-   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "summary": "The agency first cleared Foundayo for weight management in April.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "published": "2026-12-11T21:43:24Z",
-   "tags": [
-    "LLY"
-   ],
-   "quote": "LLY"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/how-to-build-a-bulletproof-monthly-passive-income-portfolio-with-just-25000/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How to build a bulletproof monthly passive income portfolio with just $25,000",
-   "summary": "Looking to build a passive income? Here is one way you could do it.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/how-to-build-a-bulletproof-monthly-passive-income-portfolio-with-just-25000/",
-   "published": "2026-12-11T21:39:24Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-   "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
-   "published": "2026-12-11T21:32:38Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/10-asx-shares-to-buy-before-christmas/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "10 ASX shares to buy before Christmas",
-   "summary": "I think these shares could be well-positioned for the future.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/10-asx-shares-to-buy-before-christmas/",
-   "published": "2026-12-11T21:22:34Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "published": "2026-12-11T20:37:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/why-i-rate-xero-and-these-asx-tech-shares-as-strong-buys/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": 2.1,
-   "headline": "Why I rate Xero and these ASX tech shares as strong buys",
-   "summary": "I've been looking at how much larger these three technology businesses could become by the end of the decade.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/why-i-rate-xero-and-these-asx-tech-shares-as-strong-buys/",
-   "published": "2026-12-11T20:30:00Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-   "summary": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-   "published": "2026-12-11T20:26:08Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
