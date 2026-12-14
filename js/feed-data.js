@@ -2,16 +2,162 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T12:46:25Z",
+ "updated": "2026-12-14T14:58:29Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Tech stocks triggered a signal that could mean more selling into year-end, BTIG says",
+   "summary": "It’ll likely get worse for tech before it gets better.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html",
+   "published": "2026-12-14T14:52:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "published": "2026-12-14T14:40:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": -0.18,
+   "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+   "published": "2026-12-14T14:35:08Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "summary": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "published": "2026-12-14T14:15:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": -0.61,
+   "headline": "Should you add gold to your portfolio in 2027?",
+   "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "published": "2026-12-14T14:01:20Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": 0.3,
+   "headline": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
+   "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+   "published": "2026-12-14T13:49:49Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.56,
+   "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+   "published": "2026-12-14T13:22:54Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": 0.25,
+   "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+   "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "published": "2026-12-14T13:14:07Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
+   "id": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "UK launches inquiry into stablecoins, digital pound and tokenization",
+   "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
+   "published": "2026-12-14T13:00:03Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -1.64,
+   "change": -1.05,
    "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -140,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.91,
+   "change": -2.56,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -189,7 +335,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.91,
+   "change": -2.56,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -206,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 5.85,
+   "change": -0.49,
    "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
    "source": "CNBC",
@@ -222,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.56,
+   "change": 0.39,
    "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
    "source": "CNBC",
@@ -302,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.38,
+   "change": -0.21,
    "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
    "source": "CNBC",
@@ -334,7 +480,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.38,
+   "change": -0.21,
    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
    "source": "CNBC",
@@ -350,7 +496,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": 1.16,
+   "change": -5.34,
    "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
    "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
    "source": "CNBC",
@@ -398,7 +544,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.91,
+   "change": -2.56,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -479,7 +625,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.91,
+   "change": -2.56,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -576,7 +722,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.91,
+   "change": -2.56,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -853,7 +999,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.38,
+   "change": -0.21,
    "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
    "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
    "source": "CNBC",
@@ -934,7 +1080,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.24,
+   "change": 0.25,
    "headline": "Goldman Sachs says buy these stocks ahead of 2027",
    "summary": "Goldman Sachs named its favorite ideas heading into 2027.",
    "source": "CNBC",
@@ -950,7 +1096,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": -0.13,
+   "change": 0.46,
    "headline": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
    "summary": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
    "source": "CNBC",
@@ -1047,7 +1193,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.49,
+   "change": 0.05,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -1096,7 +1242,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PEP",
    "name": "PepsiCo",
-   "change": -0.15,
+   "change": 2.88,
    "headline": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
    "summary": "Laguarta, who also serves as chairman, has faced mounting pressure to deliver a turnaround.",
    "source": "CNBC",
@@ -1154,153 +1300,6 @@ window.TA_FEED = {
     "MQG"
    ],
    "quote": "MQG.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Trump signs funding bill to avoid government shutdown",
-   "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-   "published": "2026-12-12T22:01:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Native logging contracts signed until 2040 despite federal environmental reforms",
-   "summary": "Tasmania's state-owned logging company has signed half of its contracts until 2040, arguing that incoming federal environmental law reforms are unlikely to have broad impacts on native forest log supply.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350",
-   "published": "2026-12-12T21:17:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get unemployment benefits.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
-   "published": "2026-12-12T20:42:19Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/asx-200-falls-amid-depressing-myefo-update-and-wall-street-sell-off/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "ASX 200 falls amid depressing MYEFO update and Wall Street sell-off",
-   "summary": "The ASX 200 fell 3.13% and 10 of the 11 market sectors finished in the red last week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/asx-200-falls-amid-depressing-myefo-update-and-wall-street-sell-off/",
-   "published": "2026-12-12T20:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/why-i-think-the-pro-medicus-share-price-is-still-a-great-long-term-buy/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": 0.88,
-   "headline": "Why I think the Pro Medicus share price is still a great long-term buy",
-   "summary": "I think this business has an exceptional long-term future.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/why-i-think-the-pro-medicus-share-price-is-still-a-great-long-term-buy/",
-   "published": "2026-12-12T19:30:00Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/13/3-reasons-why-telstra-shares-are-a-good-blue-chip-buy-today/",
-   "type": "stock",
-   "ticker": "TLS",
-   "name": "Telstra",
-   "change": -0.19,
-   "headline": "3 reasons why Telstra shares are a good blue-chip buy today",
-   "summary": "I’m calling Telstra one of the best blue-chips to buy in December.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/13/3-reasons-why-telstra-shares-are-a-good-blue-chip-buy-today/",
-   "published": "2026-12-12T18:30:00Z",
-   "tags": [
-    "TLS"
-   ],
-   "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "published": "2026-12-12T18:00:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "published": "2026-12-12T16:00:01Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "published": "2026-12-12T15:33:14Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
