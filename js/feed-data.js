@@ -2,16 +2,97 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T08:21:50Z",
+ "updated": "2026-12-14T10:56:20Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "published": "2026-12-14T10:53:06Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+   "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
+   "published": "2026-12-14T10:50:07Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+   "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "published": "2026-12-14T10:45:51Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+   "summary": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "published": "2026-12-14T10:33:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+   "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
+   "published": "2026-12-14T10:25:49Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -1.73,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -60,7 +141,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -1.73,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -269,7 +350,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -1.73,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -350,7 +431,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -1.73,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -447,7 +528,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -1.73,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -918,7 +999,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.61,
+   "change": -0.44,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -1218,87 +1299,6 @@ window.TA_FEED = {
    "published": "2026-12-12T13:01:01Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.0,
-   "headline": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-   "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-   "published": "2026-12-12T13:00:01Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-   "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-   "published": "2026-12-12T13:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-   "type": "stock",
-   "ticker": "GM",
-   "name": "General Motors",
-   "change": 2.94,
-   "headline": "China summons GM, other U.S. automakers over connected-vehicle security bill",
-   "summary": "The House approved a bill Wednesday restricting Chinese connected vehicles. China urged the U.S. to stop using national security concerns to curb trade.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-   "published": "2026-12-12T12:46:42Z",
-   "tags": [
-    "GM"
-   ],
-   "quote": "GM"
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": -3.04,
-   "headline": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-   "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
-   "published": "2026-12-12T12:02:00Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-   "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "published": "2026-12-12T12:00:01Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
