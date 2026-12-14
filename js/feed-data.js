@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T10:56:20Z",
+ "updated": "2026-12-14T12:46:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "type": "stock",
+   "ticker": "COST",
+   "name": "Costco",
+   "change": -1.64,
+   "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "published": "2026-12-14T12:38:55Z",
+   "tags": [
+    "COST"
+   ],
+   "quote": "COST"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "type": "stock",
+   "ticker": "RIO",
+   "name": "Rio Tinto",
+   "change": 0.52,
+   "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+   "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "published": "2026-12-14T11:57:02Z",
+   "tags": [
+    "RIO"
+   ],
+   "quote": "RIO.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+   "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
+   "published": "2026-12-14T11:49:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
    "type": "markets",
@@ -92,7 +140,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.91,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -141,7 +189,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.91,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -350,7 +398,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.91,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -431,7 +479,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.91,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -528,7 +576,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.73,
+   "change": -1.91,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -999,7 +1047,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.44,
+   "change": -0.49,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -1248,55 +1296,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
    "published": "2026-12-12T15:33:14Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-   "type": "stock",
-   "ticker": "BRK.B",
-   "name": "Berkshire Hathaway",
-   "change": -0.5,
-   "headline": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-   "published": "2026-12-12T14:07:16Z",
-   "tags": [
-    "BRK.B"
-   ],
-   "quote": "BRK-B"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-   "summary": "The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-   "published": "2026-12-12T13:35:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-   "published": "2026-12-12T13:01:01Z",
    "tags": [
     "Rates",
     "Markets"
