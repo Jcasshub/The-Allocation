@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T03:41:19Z",
+ "updated": "2026-12-14T05:53:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 1.56,
+   "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+   "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "published": "2026-12-14T05:46:19Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/wes-maas-wants-to-buy-back-his-own-company-is-he-offering-enough/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Wes Maas wants to buy back his own company. Is he offering enough?",
+   "summary": "MAAS Group's data centre investments have dominated investor interest.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/wes-maas-wants-to-buy-back-his-own-company-is-he-offering-enough/",
+   "published": "2026-12-14T04:59:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/14/xero-or-technologyone-which-asx-tech-would-i-rather-own-until-2036/",
+   "type": "stock",
+   "ticker": "XRO",
+   "name": "Xero",
+   "change": 2.49,
+   "headline": "Xero or TechnologyOne: Which ASX tech would I rather own until 2036?",
+   "summary": "One offers greater earnings visibility, while the other could have more room to grow.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/14/xero-or-technologyone-which-asx-tech-would-i-rather-own-until-2036/",
+   "published": "2026-12-14T04:10:17Z",
+   "tags": [
+    "XRO"
+   ],
+   "quote": "XRO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/us-stocks-nasdaq-warning.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "‘Ominous’ stock market signal has BTIG warning of more downside",
+   "summary": "‘Ominous’ stock market signal has BTIG warning of more downside to come",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/us-stocks-nasdaq-warning.html",
+   "published": "2026-12-14T03:45:47Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -4.72,
+   "headline": "Fresh produce returned to Tasmanian farm in wake of Woolworths hack",
+   "summary": "Tasmanian produce grown for the interstate market has been unable to leave the island as the fallout from the Woolworths cyber attack continues.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874",
+   "published": "2026-12-14T03:41:21Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
    "type": "stock",
@@ -27,7 +107,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.67,
+   "change": -4.72,
    "headline": "Businesses could lose $50k a week due to Woolworths cyber attack",
    "summary": "Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.",
    "source": "ABC News",
@@ -91,7 +171,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.67,
+   "change": -4.72,
    "headline": "Woolworths shares' 10% cyber slide: How much worse could it get?",
    "summary": "The real question for Woolworths investors is how many Christmas shoppers may not return.",
    "source": "Motley Fool Australia",
@@ -107,7 +187,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.36,
+   "change": -2.34,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -124,7 +204,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "HUB",
    "name": "HUB24",
-   "change": 2.42,
+   "change": 2.03,
    "headline": "Is HUB24 a no-brainer buy-and-hold forever share?",
    "summary": "Despite how much this business has grown already, I think it could still be relatively early in its growth journey.",
    "source": "Motley Fool Australia",
@@ -140,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.45,
+   "change": -0.42,
    "headline": "Life360 and the 2 other ASX shares down 40% that I think are cheap buys",
    "summary": "I think the market is underestimating how profitable these three businesses could become over the next few years.",
    "source": "Motley Fool Australia",
@@ -188,7 +268,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.36,
+   "change": -2.34,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -237,7 +317,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.22,
+   "change": 0.25,
    "headline": "3 reasons I'd buy CBA shares for 2027",
    "summary": "There is one area outside home lending that I think could become a bigger contributor to the bank's earnings.",
    "source": "Motley Fool Australia",
@@ -285,7 +365,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.36,
+   "change": -2.34,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -368,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.67,
+   "change": -4.72,
    "headline": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
    "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
    "source": "ABC News",
@@ -384,7 +464,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 3.77,
+   "change": 4.11,
    "headline": "The 10 most shorted ASX shares (including NextDC and DroneShield)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -400,7 +480,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.12,
+   "change": 0.17,
    "headline": "Should I buy CSL, Pro Medicus, TechnologyOne, and WiseTech shares?",
    "summary": "Here's my take on these popular shares this week.",
    "source": "Motley Fool Australia",
@@ -465,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 3.66,
+   "change": 3.13,
    "headline": "Dump 'em: Expert explains his sell calls on Qantas and Westpac shares",
    "summary": "Mark Elzayed from Vestra Capital has placed sell ratings on these stocks for this week.",
    "source": "Motley Fool Australia",
@@ -756,7 +836,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.18,
+   "change": -0.66,
    "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
    "source": "Cointelegraph",
@@ -853,7 +933,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -0.48,
+   "change": -0.59,
    "headline": "Could Macquarie shares smash past $290 in 2027?",
    "summary": "Find out if the experts rate this ASX bank stock a buy, sell, or hold next year.",
    "source": "Motley Fool Australia",
@@ -934,7 +1014,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 1.01,
+   "change": 0.88,
    "headline": "Why I think the Pro Medicus share price is still a great long-term buy",
    "summary": "I think this business has an exceptional long-term future.",
    "source": "Motley Fool Australia",
@@ -950,7 +1030,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": -0.48,
+   "change": -0.19,
    "headline": "3 reasons why Telstra shares are a good blue-chip buy today",
    "summary": "I’m calling Telstra one of the best blue-chips to buy in December.",
    "source": "Motley Fool Australia",
@@ -1178,7 +1258,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.36,
+   "change": -2.34,
    "headline": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
    "source": "Cointelegraph",
@@ -1195,7 +1275,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.22,
+   "change": 0.25,
    "headline": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
    "summary": "CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.",
    "source": "ABC News",
@@ -1211,7 +1291,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.67,
+   "change": -4.72,
    "headline": "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
    "summary": "Customers looking for some types of groceries are faced with empty shelves, with stores across Victoria, Queensland, South Australia and the Northern Territory particularly affected.",
    "source": "ABC News",
@@ -1221,86 +1301,6 @@ window.TA_FEED = {
     "WOW"
    ],
    "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-   "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
-   "published": "2026-12-12T06:44:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What Australia can learn from data protection laws overseas",
-   "summary": "From \"the right to be forgotten\" to strong penalties for companies whose data is breached, there are lessons in how other countries protect their citizens' online data.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646",
-   "published": "2026-12-12T03:51:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/could-the-telstra-share-price-reach-7-by-2030/",
-   "type": "stock",
-   "ticker": "TLS",
-   "name": "Telstra",
-   "change": -0.48,
-   "headline": "Could the Telstra share price reach $7 by 2030?",
-   "summary": "I've been looking at how much faster the company's earnings would need to grow to reach this milestone.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/could-the-telstra-share-price-reach-7-by-2030/",
-   "published": "2026-12-11T23:30:00Z",
-   "tags": [
-    "TLS"
-   ],
-   "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/12/3-reasons-id-buy-woodside-shares-before-the-end-of-2026/",
-   "type": "stock",
-   "ticker": "WDS",
-   "name": "Woodside Energy",
-   "change": -4.03,
-   "headline": "3 reasons I'd buy Woodside shares before the end of 2026",
-   "summary": "The energy giant has a near-term milestone ahead.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/12/3-reasons-id-buy-woodside-shares-before-the-end-of-2026/",
-   "published": "2026-12-11T22:30:00Z",
-   "tags": [
-    "WDS"
-   ],
-   "quote": "WDS.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 1.56,
-   "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "published": "2026-12-11T22:29:18Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
