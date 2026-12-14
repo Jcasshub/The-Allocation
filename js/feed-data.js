@@ -2,16 +2,176 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T20:25:37Z",
+ "updated": "2026-12-14T22:07:44Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Chipotle to remove nonstick cooking surface after online backlash",
+   "summary": "The company began introducing dual-sided plancha grills in select restaurants in 2023 and gradually expanded the technology to about 2,000 locations this month.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
+   "published": "2026-12-14T22:00:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US regulator kicks off stablecoin licensing under new federal rules",
+   "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+   "published": "2026-12-14T21:51:41Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/why-did-nab-just-break-ranks-with-a-bold-new-interest-rate-call/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": -0.05,
+   "headline": "Why did NAB just break ranks with a bold new interest rate call?",
+   "summary": "It takes a lot for a big four bank to break from the pack. So what did NAB just uncover that completely changed its mind on 2027 rate cuts?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/why-did-nab-just-break-ranks-with-a-bold-new-interest-rate-call/",
+   "published": "2026-12-14T21:48:10Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US disrupts Akira ransomware network following $3M USDT seizure",
+   "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+   "published": "2026-12-14T21:27:06Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/why-my-money-would-go-into-resmed-and-these-asx-shares-in-2027/",
+   "type": "stock",
+   "ticker": "RMD",
+   "name": "ResMed",
+   "change": 2.94,
+   "headline": "Why my money would go into ResMed and these ASX shares in 2027",
+   "summary": "I see good reasons to buy these shares for next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/why-my-money-would-go-into-resmed-and-these-asx-shares-in-2027/",
+   "published": "2026-12-14T21:25:50Z",
+   "tags": [
+    "RMD"
+   ],
+   "quote": "RMD.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "CNBC Points Pro: Which Bilt housing rewards option is best for me?",
+   "summary": "If you're approved for a Bilt card before January 2027, you'll have two options for earning housing rewards. Here's how to pick the right one.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/",
+   "published": "2026-12-14T21:00:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/5-things-to-watch-on-the-asx-200-on-tuesday-15-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Tuesday",
+   "summary": "Here's what to expect on the local market today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/5-things-to-watch-on-the-asx-200-on-tuesday-15-december-2026/",
+   "published": "2026-12-14T20:47:39Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Use the market’s fourth-quarter slide to make these smart tax moves",
+   "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+   "published": "2026-12-14T20:36:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/4-reasons-why-i-think-the-vaneck-msci-international-quality-etf-qual-is-a-top-buy/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "4 reasons why I think the VanEck MSCI International Quality ETF (QUAL) is a top buy",
+   "summary": "The QUAL ETF is an exciting option to buy for the long term.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/4-reasons-why-i-think-the-vaneck-msci-international-quality-etf-qual-is-a-top-buy/",
+   "published": "2026-12-14T20:30:00Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "type": "stock",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": -0.84,
+   "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "published": "2026-12-14T20:12:53Z",
+   "tags": [
+    "GOOGL"
+   ],
+   "quote": "GOOGL"
+  },
   {
    "id": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -2.52,
+   "change": -2.66,
    "headline": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
    "source": "Cointelegraph",
@@ -60,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -2.08,
+   "change": -1.77,
    "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
    "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
    "source": "CNBC",
@@ -76,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 2.02,
+   "change": 1.46,
    "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
    "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
    "source": "CNBC",
@@ -92,7 +252,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -2.08,
+   "change": -1.77,
    "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
    "summary": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
    "source": "CNBC",
@@ -108,7 +268,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -4.77,
+   "change": -5.44,
    "headline": "Boeing to cut more than 800 workers in Washington state",
    "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
    "source": "CNBC",
@@ -124,7 +284,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -1.27,
+   "change": -1.79,
    "headline": "Goldman on how to play defense in this tough market — without paying up for it",
    "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
    "source": "CNBC",
@@ -220,7 +380,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.37,
+   "change": -0.84,
    "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
    "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
    "source": "CNBC",
@@ -252,7 +412,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -285,7 +445,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 2.02,
+   "change": 1.46,
    "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
    "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
    "source": "CNBC",
@@ -413,7 +573,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": -2.35,
+   "change": -2.91,
    "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
    "source": "CNBC",
@@ -445,7 +605,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.56,
+   "change": -1.49,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -462,7 +622,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -2.08,
+   "change": -1.77,
    "headline": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
    "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
    "source": "CNBC",
@@ -478,7 +638,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -495,7 +655,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -1.27,
+   "change": -1.79,
    "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
    "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
    "source": "CNBC",
@@ -527,7 +687,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COST",
    "name": "Costco",
-   "change": -0.99,
+   "change": -1.18,
    "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC",
@@ -656,7 +816,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -705,7 +865,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -722,7 +882,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -3.63,
+   "change": -4.03,
    "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
    "source": "CNBC",
@@ -738,7 +898,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.73,
+   "change": -3.07,
    "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
    "source": "CNBC",
@@ -818,7 +978,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -2.52,
+   "change": -2.66,
    "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
    "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
    "source": "CNBC",
@@ -850,7 +1010,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -2.52,
+   "change": -2.66,
    "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
    "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
    "source": "CNBC",
@@ -866,7 +1026,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -4.77,
+   "change": -5.44,
    "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
    "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
    "source": "CNBC",
@@ -914,7 +1074,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -995,7 +1155,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
    "source": "Cointelegraph",
@@ -1092,7 +1252,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.94,
+   "change": -2.95,
    "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
    "source": "Cointelegraph",
@@ -1133,168 +1293,6 @@ window.TA_FEED = {
    "published": "2026-12-13T23:00:01Z",
    "tags": [
     "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "published": "2026-12-13T22:47:31Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/buy-hold-sell-paladin-energy-capricorn-metals-telstra-shares/",
-   "type": "stock",
-   "ticker": "PDN",
-   "name": "Paladin Energy",
-   "change": 5.08,
-   "headline": "Buy, hold, sell: Paladin Energy, Capricorn Metals, Telstra shares",
-   "summary": "Let's start the new week with some insights and ratings from the experts.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/buy-hold-sell-paladin-energy-capricorn-metals-telstra-shares/",
-   "published": "2026-12-13T22:15:45Z",
-   "tags": [
-    "PDN"
-   ],
-   "quote": "PDN.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -4.72,
-   "headline": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
-   "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
-   "published": "2026-12-13T21:57:25Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/the-10-most-shorted-asx-shares-including-nextdc-and-droneshield/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 4.11,
-   "headline": "The 10 most shorted ASX shares (including NextDC and DroneShield)",
-   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/the-10-most-shorted-asx-shares-including-nextdc-and-droneshield/",
-   "published": "2026-12-13T21:56:43Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/should-i-buy-csl-pro-medicus-technologyone-shares-and-wisetech-shares/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": 0.17,
-   "headline": "Should I buy CSL, Pro Medicus, TechnologyOne, and WiseTech shares?",
-   "summary": "Here's my take on these popular shares this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/should-i-buy-csl-pro-medicus-technologyone-shares-and-wisetech-shares/",
-   "published": "2026-12-13T21:25:10Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/5-things-to-watch-on-the-asx-200-on-monday-14-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Monday",
-   "summary": "A better session is expected for Aussie investors today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/5-things-to-watch-on-the-asx-200-on-monday-14-december-2026/",
-   "published": "2026-12-13T20:50:10Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "As inflation hits, country towns urge tourists to keep visiting",
-   "summary": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
-   "published": "2026-12-13T19:39:04Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Columnist quits over rejected piece on Tasmania's $1.5b stadium",
-   "summary": "A Hobart barrister ends his weekly column in The Mercury after 24 years, saying the newspaper has rejected his piece criticising the financial burden imposed by the Macquarie Point stadium project.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/greg-barns-quits-as-mercury-columnist-over-stadium-piece/107494202",
-   "published": "2026-12-13T19:32:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/dump-em-expert-explains-his-sell-calls-on-qantas-and-westpac-shares/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": 3.13,
-   "headline": "Dump 'em: Expert explains his sell calls on Qantas and Westpac shares",
-   "summary": "Mark Elzayed from Vestra Capital has placed sell ratings on these stocks for this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/dump-em-expert-explains-his-sell-calls-on-qantas-and-westpac-shares/",
-   "published": "2026-12-13T19:00:00Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
-   "summary": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
-   "published": "2026-12-13T17:42:59Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
