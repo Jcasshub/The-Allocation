@@ -2,10 +2,109 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T18:21:48Z",
+ "updated": "2026-12-15T20:21:15Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
+   "summary": "These investment-grade municipal bonds are backed by stable revenue and offer solid yields, according to Nuveen.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
+   "published": "2026-12-15T20:17:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": -0.82,
+   "headline": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+   "summary": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+   "published": "2026-12-15T20:10:10Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "How falling oil prices can take pressure off the Fed and help stocks",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "published": "2026-12-15T19:55:58Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "published": "2026-12-15T19:25:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -1.98,
+   "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
+   "published": "2026-12-15T19:10:43Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "SA businesses hunt savings with 'cheaper serviettes' and offshoring",
+   "summary": "Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a \"mountain of red tape\" to deal with.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974",
+   "published": "2026-12-15T19:08:54Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
    "type": "markets",
@@ -20,6 +119,22 @@ window.TA_FEED = {
    "tags": [
     "Rates",
     "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+   "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+   "published": "2026-12-15T18:19:39Z",
+   "tags": [
+    "Crypto"
    ],
    "quote": null
   },
@@ -44,7 +159,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.03,
+   "change": -2.43,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -77,7 +192,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.89,
+   "change": -0.98,
    "headline": "Google Cloud shuts down blockchain node services amid institutional push",
    "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
    "source": "Cointelegraph",
@@ -94,7 +209,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": -0.89,
+   "change": -0.47,
    "headline": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
    "summary": "Microsoft is looking cheap, so it may make a good addition to investors' portfolios, according to JPMorgan.",
    "source": "CNBC",
@@ -126,7 +241,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GM",
    "name": "General Motors",
-   "change": -1.61,
+   "change": -2.25,
    "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
    "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
    "source": "CNBC",
@@ -158,7 +273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -1.9,
+   "change": -1.59,
    "headline": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
    "summary": "IBM offers a mix of defensive appeal and growth potential as its software business gains momentum and quantum computing presents a long-term opportunity.",
    "source": "CNBC",
@@ -239,7 +354,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 10.78,
+   "change": 9.96,
    "headline": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
    "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
    "source": "CNBC",
@@ -255,7 +370,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": -0.93,
+   "change": -0.85,
    "headline": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
    "summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
    "source": "CNBC",
@@ -416,7 +531,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PFE",
    "name": "Pfizer",
-   "change": -4.31,
+   "change": -4.99,
    "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "source": "CNBC",
@@ -432,7 +547,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.99,
+   "change": -0.82,
    "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
    "source": "CNBC",
@@ -448,7 +563,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 1.3,
+   "change": 1.26,
    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
    "source": "CNBC",
@@ -528,7 +643,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": -2.17,
+   "change": -2.69,
    "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
    "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
    "source": "CNBC",
@@ -560,7 +675,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.03,
+   "change": -2.43,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -594,7 +709,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.97,
+   "change": -1.98,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -611,7 +726,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 3.21,
+   "change": 2.8,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -644,7 +759,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.3,
+   "change": -2.56,
    "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
    "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
    "source": "CNBC",
@@ -692,7 +807,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -2.3,
+   "change": -2.56,
    "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
    "source": "CNBC",
@@ -871,7 +986,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.89,
+   "change": -0.98,
    "headline": "SA government to ask Google to delete negative reviews of tree removalist",
    "summary": "Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.",
    "source": "ABC News",
@@ -951,7 +1066,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 3.21,
+   "change": 2.8,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -1186,118 +1301,6 @@ window.TA_FEED = {
     "WOW"
    ],
    "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/leading-broker-says-wisetech-shares-could-climb-to-70/",
-   "type": "stock",
-   "ticker": "WTC",
-   "name": "WiseTech Global",
-   "change": 0.52,
-   "headline": "Leading broker says WiseTech shares could climb to $70",
-   "summary": "There could be plenty of upside on offer for investors buying this tech stock.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/leading-broker-says-wisetech-shares-could-climb-to-70/",
-   "published": "2026-12-14T22:09:10Z",
-   "tags": [
-    "WTC"
-   ],
-   "quote": "WTC.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Chipotle to remove nonstick cooking surface after online backlash",
-   "summary": "The company began introducing dual-sided plancha grills in select restaurants in 2023 and gradually expanded the technology to about 2,000 locations this month.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
-   "published": "2026-12-14T22:00:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US regulator kicks off stablecoin licensing under new federal rules",
-   "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
-   "published": "2026-12-14T21:51:41Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/why-did-nab-just-break-ranks-with-a-bold-new-interest-rate-call/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": -2.83,
-   "headline": "Why did NAB just break ranks with a bold new interest rate call?",
-   "summary": "It takes a lot for a big four bank to break from the pack. So what did NAB just uncover that completely changed its mind on 2027 rate cuts?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/why-did-nab-just-break-ranks-with-a-bold-new-interest-rate-call/",
-   "published": "2026-12-14T21:48:10Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US disrupts Akira ransomware network following $3M USDT seizure",
-   "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
-   "published": "2026-12-14T21:27:06Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/why-my-money-would-go-into-resmed-and-these-asx-shares-in-2027/",
-   "type": "stock",
-   "ticker": "RMD",
-   "name": "ResMed",
-   "change": 1.61,
-   "headline": "Why my money would go into ResMed and these ASX shares in 2027",
-   "summary": "I see good reasons to buy these shares for next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/why-my-money-would-go-into-resmed-and-these-asx-shares-in-2027/",
-   "published": "2026-12-14T21:25:50Z",
-   "tags": [
-    "RMD"
-   ],
-   "quote": "RMD.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "CNBC Points Pro: Which Bilt housing rewards option is best for me?",
-   "summary": "If you're approved for a Bilt card before January 2027, you'll have two options for earning housing rewards. Here's how to pick the right one.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/",
-   "published": "2026-12-14T21:00:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
