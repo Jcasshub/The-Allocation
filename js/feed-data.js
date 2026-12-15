@@ -2,16 +2,50 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T06:41:00Z",
+ "updated": "2026-12-15T09:02:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.94,
+   "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+   "published": "2026-12-15T07:49:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields steady as traders brace for wholesale inflation data",
+   "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "published": "2026-12-15T07:26:04Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -7.76,
+   "change": -6.72,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -28,7 +62,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.26,
+   "change": 1.7,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -368,7 +402,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.26,
+   "change": 1.7,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -1010,7 +1044,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -7.46,
+   "change": -4.94,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -1203,7 +1237,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.76,
+   "change": 0.89,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -1236,7 +1270,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -7.46,
+   "change": -4.94,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -1263,39 +1297,6 @@ window.TA_FEED = {
     "GS"
    ],
    "quote": "GS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "published": "2026-12-14T13:08:20Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "UK launches inquiry into stablecoins, digital pound and tokenization",
-   "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
-   "published": "2026-12-14T13:00:03Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
