@@ -2,10 +2,202 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-14T22:07:44Z",
+ "updated": "2026-12-15T00:13:35Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/15/amp-shares-jump-77-since-march-buy-hold-or-sell-for-2027/",
+   "type": "stock",
+   "ticker": "AMP",
+   "name": "AMP",
+   "change": 0.0,
+   "headline": "AMP shares jump 77% since March: Buy, hold or sell for 2027?",
+   "summary": "Here's what the experts forecast now, and my take.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/amp-shares-jump-77-since-march-buy-hold-or-sell-for-2027/",
+   "published": "2026-12-14T23:59:35Z",
+   "tags": [
+    "AMP"
+   ],
+   "quote": "AMP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/the-bhp-share-price-has-fallen-18-and-i-think-its-time-to-buy/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": -2.08,
+   "headline": "The BHP share price has fallen 18% and I think it's time to buy",
+   "summary": "I like the idea of owning this mining giant before some of its biggest growth projects start generating earnings.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/the-bhp-share-price-has-fallen-18-and-i-think-its-time-to-buy/",
+   "published": "2026-12-14T23:43:54Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Trezor says more data leaked from Skladon, affecting 114K customers",
+   "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+   "published": "2026-12-14T23:39:02Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "published": "2026-12-14T23:29:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/theres-a-good-reason-shares-in-cybersecurity-company-senetas-are-up-73-in-two-weeks/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "There's a good reason shares in cybersecurity company Senetas are up 73% in two weeks",
+   "summary": "Recent hacking attacks have highlighted the need for secure technology.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/theres-a-good-reason-shares-in-cybersecurity-company-senetas-are-up-73-in-two-weeks/",
+   "published": "2026-12-14T23:23:17Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/is-avita-medical-the-best-performing-healthcare-stock-of-the-year/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Is AVITA Medical the best-performing healthcare stock of the year?",
+   "summary": "The numbers are heading in the right direction for this company.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/is-avita-medical-the-best-performing-healthcare-stock-of-the-year/",
+   "published": "2026-12-14T23:18:51Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-14T22:52:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/bank-outages-are-rising-what-happens-to-asx-bank-stocks-if-theres-a-bank-run/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Bank outages are rising: What happens to ASX bank stocks if there's a bank run?",
+   "summary": "Why recent cyberattacks have ASX investors quietly preparing for an unthinkable tail risk.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/bank-outages-are-rising-what-happens-to-asx-bank-stocks-if-theres-a-bank-run/",
+   "published": "2026-12-14T22:36:16Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/2-asx-stocks-recommended-to-buy-experts/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX stocks recommended to buy: Experts",
+   "summary": "A lot of analysts like these ASX stocks.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/2-asx-stocks-recommended-to-buy-experts/",
+   "published": "2026-12-14T22:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+   "published": "2026-12-14T22:29:25Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 0.13,
+   "headline": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+   "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080",
+   "published": "2026-12-14T22:15:14Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/leading-broker-says-wisetech-shares-could-climb-to-70/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": -1.35,
+   "headline": "Leading broker says WiseTech shares could climb to $70",
+   "summary": "There could be plenty of upside on offer for investors buying this tech stock.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/leading-broker-says-wisetech-shares-could-climb-to-70/",
+   "published": "2026-12-14T22:09:10Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html",
    "type": "markets",
@@ -43,7 +235,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.05,
+   "change": -0.82,
    "headline": "Why did NAB just break ranks with a bold new interest rate call?",
    "summary": "It takes a lot for a big four bank to break from the pack. So what did NAB just uncover that completely changed its mind on 2027 rate cuts?",
    "source": "Motley Fool Australia",
@@ -75,7 +267,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": 2.94,
+   "change": 1.31,
    "headline": "Why my money would go into ResMed and these ASX shares in 2027",
    "summary": "I see good reasons to buy these shares for next year.",
    "source": "Motley Fool Australia",
@@ -300,7 +492,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "LLC",
    "name": "Lendlease",
-   "change": 1.24,
+   "change": -1.4,
    "headline": "Buy, hold, sell: Sandfire Resources, Lendlease, CSL shares",
    "summary": "Philip Deloughery from MPC Markets provides his tips for trading this week.",
    "source": "Motley Fool Australia",
@@ -412,7 +604,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.95,
+   "change": -4.14,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -605,7 +797,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.49,
+   "change": -0.2,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -638,7 +830,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.95,
+   "change": -4.14,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -665,6 +857,23 @@ window.TA_FEED = {
     "GS"
    ],
    "quote": "GS"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "published": "2026-12-14T13:08:20Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
   },
   {
    "id": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
@@ -703,7 +912,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": 0.52,
+   "change": -1.33,
    "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
    "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
    "source": "CNBC",
@@ -816,7 +1025,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.95,
+   "change": -4.14,
    "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "source": "Cointelegraph",
@@ -833,7 +1042,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.72,
+   "change": 0.13,
    "headline": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
    "summary": "The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.",
    "source": "ABC News",
@@ -849,7 +1058,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.72,
+   "change": 0.13,
    "headline": "Woolworths shares tumble as financial fallout of cyber attack mounts",
    "summary": "Retail giant Woolworths tumbles on the share market as the company starts to count the financial cost of a highly disruptive cyber attack.",
    "source": "ABC News",
@@ -865,7 +1074,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.95,
+   "change": -4.14,
    "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
    "source": "Cointelegraph",
@@ -930,7 +1139,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": 2.49,
+   "change": -0.44,
    "headline": "Xero or TechnologyOne: Which ASX tech would I rather own until 2036?",
    "summary": "One offers greater earnings visibility, while the other could have more room to grow.",
    "source": "Motley Fool Australia",
@@ -962,7 +1171,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.72,
+   "change": 0.13,
    "headline": "Fresh produce returned to Tasmanian farm in wake of Woolworths hack",
    "summary": "Tasmanian produce grown for the interstate market has been unable to leave the island as the fallout from the Woolworths cyber attack continues.",
    "source": "ABC News",
@@ -994,7 +1203,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.72,
+   "change": 0.13,
    "headline": "Businesses could lose $50k a week due to Woolworths cyber attack",
    "summary": "Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.",
    "source": "ABC News",
@@ -1058,7 +1267,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -4.72,
+   "change": 0.13,
    "headline": "Woolworths shares' 10% cyber slide: How much worse could it get?",
    "summary": "The real question for Woolworths investors is how many Christmas shoppers may not return.",
    "source": "Motley Fool Australia",
@@ -1074,7 +1283,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.95,
+   "change": -4.14,
    "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
    "source": "Cointelegraph",
@@ -1083,217 +1292,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/is-hub24-a-no-brainer-buy-and-hold-forever-share/",
-   "type": "stock",
-   "ticker": "HUB",
-   "name": "HUB24",
-   "change": 2.03,
-   "headline": "Is HUB24 a no-brainer buy-and-hold forever share?",
-   "summary": "Despite how much this business has grown already, I think it could still be relatively early in its growth journey.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/is-hub24-a-no-brainer-buy-and-hold-forever-share/",
-   "published": "2026-12-14T01:55:03Z",
-   "tags": [
-    "HUB"
-   ],
-   "quote": "HUB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/life360-and-the-2-other-asx-shares-down-40-that-i-think-are-cheap-buys/",
-   "type": "stock",
-   "ticker": "360",
-   "name": "Life360",
-   "change": -0.42,
-   "headline": "Life360 and the 2 other ASX shares down 40% that I think are cheap buys",
-   "summary": "I think the market is underestimating how profitable these three businesses could become over the next few years.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/life360-and-the-2-other-asx-shares-down-40-that-i-think-are-cheap-buys/",
-   "published": "2026-12-14T01:33:25Z",
-   "tags": [
-    "360"
-   ],
-   "quote": "360.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/2-asx-undervalued-shares-tipped-to-grow-up-to-113-in-the-next-12-months/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX undervalued shares tipped to grow up to 113% in the next 12 months",
-   "summary": "Expert investors think these stocks could rise significantly.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/2-asx-undervalued-shares-tipped-to-grow-up-to-113-in-the-next-12-months/",
-   "published": "2026-12-14T00:35:10Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/how-much-superannuation-do-i-need-to-generate-108000-per-year-in-passive-income/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How much superannuation do I need to generate $108,000 per year in passive income?",
-   "summary": "How much do you need in your superannuation to live the retirement lifestyle you want?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/how-much-superannuation-do-i-need-to-generate-108000-per-year-in-passive-income/",
-   "published": "2026-12-14T00:03:24Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.95,
-   "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
-   "published": "2026-12-14T00:02:43Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/3-strong-asx-dividend-shares-id-buy-for-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "3 strong ASX dividend shares I'd buy for 2027",
-   "summary": "Let's see what makes these dividend shares stand out.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/3-strong-asx-dividend-shares-id-buy-for-2027/",
-   "published": "2026-12-13T23:35:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Australia Post data advertised for sale on dark web for $US15,000",
-   "summary": "The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
-   "published": "2026-12-13T23:22:24Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/14/3-reasons-id-buy-cba-shares-for-2027/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 0.25,
-   "headline": "3 reasons I'd buy CBA shares for 2027",
-   "summary": "There is one area outside home lending that I think could become a bigger contributor to the bank's earnings.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/14/3-reasons-id-buy-cba-shares-for-2027/",
-   "published": "2026-12-13T23:22:03Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures rise following a losing week for traders: Live updates",
-   "summary": "The 30-stock Dow dropped 3.5% last week, for its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "published": "2026-12-13T23:19:15Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Serbia tightens security as death toll from blasts rises to 14",
-   "summary": "The cause of ​the disaster at a state-owned munitions and chemical manufacturing company's facility was unclear, and authorities did not rule out sabotage.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-   "published": "2026-12-13T23:17:56Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.95,
-   "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-   "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-   "published": "2026-12-13T23:16:27Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "published": "2026-12-13T23:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "published": "2026-12-13T23:00:01Z",
-   "tags": [
-    "Energy",
-    "Markets"
    ],
    "quote": null
   }
