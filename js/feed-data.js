@@ -2,16 +2,163 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T16:40:37Z",
+ "updated": "2026-12-15T18:21:48Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "published": "2026-12-15T18:20:12Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "published": "2026-12-15T18:04:42Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.03,
+   "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
+   "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin",
+   "published": "2026-12-15T18:03:32Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+   "summary": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+   "published": "2026-12-15T18:02:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
+   "type": "stock",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": -0.89,
+   "headline": "Google Cloud shuts down blockchain node services amid institutional push",
+   "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
+   "published": "2026-12-15T17:38:26Z",
+   "tags": [
+    "GOOGL",
+    "Crypto"
+   ],
+   "quote": "GOOGL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": -0.89,
+   "headline": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
+   "summary": "Microsoft is looking cheap, so it may make a good addition to investors' portfolios, according to JPMorgan.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
+   "published": "2026-12-15T17:15:44Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
+   "summary": "CNBC's annual market strategist survey shows that the S&P 500 is in for a double-digit climb next year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
+   "published": "2026-12-15T17:00:33Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "type": "stock",
+   "ticker": "GM",
+   "name": "General Motors",
+   "change": -1.61,
+   "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "published": "2026-12-15T16:54:45Z",
+   "tags": [
+    "GM"
+   ],
+   "quote": "GM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+   "summary": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+   "published": "2026-12-15T16:53:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -2.25,
+   "change": -1.9,
    "headline": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
    "summary": "IBM offers a mix of defensive appeal and growth potential as its software business gains momentum and quantum computing presents a long-term opportunity.",
    "source": "CNBC",
@@ -92,7 +239,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 9.52,
+   "change": 10.78,
    "headline": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
    "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
    "source": "CNBC",
@@ -108,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": -1.11,
+   "change": -0.93,
    "headline": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
    "summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
    "source": "CNBC",
@@ -269,7 +416,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PFE",
    "name": "Pfizer",
-   "change": -4.83,
+   "change": -4.31,
    "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "source": "CNBC",
@@ -285,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.66,
+   "change": -0.99,
    "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
    "source": "CNBC",
@@ -301,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 1.71,
+   "change": 1.3,
    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
    "source": "CNBC",
@@ -381,7 +528,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": -2.0,
+   "change": -2.17,
    "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
    "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
    "source": "CNBC",
@@ -413,7 +560,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.26,
+   "change": -2.03,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -447,7 +594,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.76,
+   "change": -1.97,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -464,7 +611,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 2.54,
+   "change": 3.21,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -497,7 +644,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.87,
+   "change": -2.3,
    "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
    "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
    "source": "CNBC",
@@ -545,7 +692,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -1.87,
+   "change": -2.3,
    "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
    "source": "CNBC",
@@ -724,7 +871,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.13,
+   "change": -0.89,
    "headline": "SA government to ask Google to delete negative reviews of tree removalist",
    "summary": "Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.",
    "source": "ABC News",
@@ -804,7 +951,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 2.54,
+   "change": 3.21,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -1151,151 +1298,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/5-things-to-watch-on-the-asx-200-on-tuesday-15-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Tuesday",
-   "summary": "Here's what to expect on the local market today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/5-things-to-watch-on-the-asx-200-on-tuesday-15-december-2026/",
-   "published": "2026-12-14T20:47:39Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Use the market’s fourth-quarter slide to make these smart tax moves",
-   "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
-   "published": "2026-12-14T20:36:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/4-reasons-why-i-think-the-vaneck-msci-international-quality-etf-qual-is-a-top-buy/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "4 reasons why I think the VanEck MSCI International Quality ETF (QUAL) is a top buy",
-   "summary": "The QUAL ETF is an exciting option to buy for the long term.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/4-reasons-why-i-think-the-vaneck-msci-international-quality-etf-qual-is-a-top-buy/",
-   "published": "2026-12-14T20:30:00Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -0.13,
-   "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
-   "published": "2026-12-14T20:12:53Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": -0.44,
-   "headline": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-   "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
-   "published": "2026-12-14T20:08:57Z",
-   "tags": [
-    "MSFT",
-    "Crypto"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
-   "summary": "The tech-heavy Nasdaq-100 index is nearing a technical price chart pattern called a 'death cross.'",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
-   "published": "2026-12-14T19:51:28Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "published": "2026-12-14T19:47:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -0.66,
-   "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "published": "2026-12-14T19:46:06Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "type": "stock",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "change": 9.52,
-   "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "published": "2026-12-14T19:34:37Z",
-   "tags": [
-    "ORCL"
-   ],
-   "quote": "ORCL"
   }
  ]
 };
