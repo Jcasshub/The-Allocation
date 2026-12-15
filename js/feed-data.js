@@ -2,10 +2,188 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T12:34:33Z",
+ "updated": "2026-12-15T14:53:36Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "The economy isn't doing Main Street many favors",
+   "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "published": "2026-12-15T14:45:59Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "published": "2026-12-15T14:43:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "change": 7.77,
+   "headline": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
+   "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-15T14:41:53Z",
+   "tags": [
+    "ORCL"
+   ],
+   "quote": "ORCL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+   "type": "stock",
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "change": 0.13,
+   "headline": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+   "summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+   "published": "2026-12-15T14:37:09Z",
+   "tags": [
+    "MS"
+   ],
+   "quote": "MS"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "summary": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+   "published": "2026-12-15T14:34:41Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "We're buying more of a newer position as the market enters oversold territory",
+   "summary": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+   "published": "2026-12-15T14:27:57Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T14:20:51Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+   "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
+   "published": "2026-12-15T13:30:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+   "summary": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
+   "published": "2026-12-15T13:17:47Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australia's housing market takes $500 billion hit as prices tumble",
+   "summary": "The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+   "published": "2026-12-15T13:00:41Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Ledger traces private key vulnerability to operating system bug",
+   "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
+   "published": "2026-12-15T12:49:58Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
    "type": "markets",
@@ -43,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PFE",
    "name": "Pfizer",
-   "change": 0.5,
+   "change": -3.47,
    "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "source": "CNBC",
@@ -59,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -1.77,
+   "change": -0.34,
    "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
    "source": "CNBC",
@@ -75,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 3.84,
+   "change": 3.85,
    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
    "source": "CNBC",
@@ -155,7 +333,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": -0.86,
+   "change": -0.68,
    "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
    "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
    "source": "CNBC",
@@ -187,7 +365,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.05,
+   "change": -3.0,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -221,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.37,
+   "change": -4.03,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -238,7 +416,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.74,
+   "change": 1.38,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -271,7 +449,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.07,
+   "change": -0.75,
    "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
    "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
    "source": "CNBC",
@@ -319,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.07,
+   "change": -0.75,
    "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
    "source": "CNBC",
@@ -498,7 +676,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.84,
+   "change": 0.48,
    "headline": "SA government to ask Google to delete negative reviews of tree removalist",
    "summary": "Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.",
    "source": "ABC News",
@@ -578,7 +756,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.74,
+   "change": 1.38,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -979,7 +1157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -0.84,
+   "change": 0.48,
    "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -995,7 +1173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -2.66,
+   "change": 1.1,
    "headline": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
    "source": "Cointelegraph",
@@ -1044,7 +1222,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -1.77,
+   "change": -0.34,
    "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
    "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
    "source": "CNBC",
@@ -1060,7 +1238,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 1.46,
+   "change": 7.77,
    "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
    "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
    "source": "CNBC",
@@ -1076,7 +1254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -1.77,
+   "change": -0.34,
    "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
    "summary": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
    "source": "CNBC",
@@ -1092,7 +1270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": -5.44,
+   "change": 0.89,
    "headline": "Boeing to cut more than 800 workers in Washington state",
    "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
    "source": "CNBC",
@@ -1108,7 +1286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -1.79,
+   "change": 0.24,
    "headline": "Goldman on how to play defense in this tough market — without paying up for it",
    "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
    "source": "CNBC",
@@ -1118,183 +1296,6 @@ window.TA_FEED = {
     "GS"
    ],
    "quote": "GS"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/buy-hold-sell-sandfire-resources-lendlease-csl-shares/",
-   "type": "stock",
-   "ticker": "LLC",
-   "name": "Lendlease",
-   "change": 2.13,
-   "headline": "Buy, hold, sell: Sandfire Resources, Lendlease, CSL shares",
-   "summary": "Philip Deloughery from MPC Markets provides his tips for trading this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/buy-hold-sell-sandfire-resources-lendlease-csl-shares/",
-   "published": "2026-12-14T19:00:00Z",
-   "tags": [
-    "LLC"
-   ],
-   "quote": "LLC.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/centuria-industrial-reit-is-an-asx-dividend-stock-down-30-id-buy-right-now/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Centuria Industrial REIT is an ASX dividend stock down 30% I'd buy right now",
-   "summary": "I’m close to buying this compelling REIT.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/centuria-industrial-reit-is-an-asx-dividend-stock-down-30-id-buy-right-now/",
-   "published": "2026-12-14T18:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Hundreds of investors lose $25 million as resort developer flies overseas",
-   "summary": "Families were sold a dream of resort-style living. Now they're living a nightmare, with nothing to show for their investment after the developer flew to Pakistan.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-15/lake-narracan-resort-ijaz-ahmad-ijaz-investigation/107382712",
-   "published": "2026-12-14T18:20:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-   "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
-   "published": "2026-12-14T18:18:19Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-   "summary": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-   "published": "2026-12-14T18:18:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -0.84,
-   "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "published": "2026-12-14T17:48:53Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
-   "summary": "Bristol ⁠Myers ​Squibb said on Monday its experimental blood thinner, milvexian, failed in a late-stage trial to prevent repeat strokes better than a placebo.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
-   "published": "2026-12-14T17:44:06Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.05,
-   "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
-   "published": "2026-12-14T17:27:42Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Top tech analyst Mahaney gives his favorite picks for 2027",
-   "summary": "Evercore ISI’s Mark Mahaney favors Amazon, Netflix and Duolingo for 2027. Here’s what he sees driving each stock.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
-   "published": "2026-12-14T17:15:56Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "type": "stock",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "change": 1.46,
-   "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-   "summary": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "published": "2026-12-14T17:00:01Z",
-   "tags": [
-    "ORCL"
-   ],
-   "quote": "ORCL"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer says these are two stocks to buy for your kids",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-   "published": "2026-12-14T16:32:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
