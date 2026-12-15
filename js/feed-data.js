@@ -2,16 +2,48 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T09:02:52Z",
+ "updated": "2026-12-15T10:48:59Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "type": "stock",
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "change": -0.86,
+   "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "published": "2026-12-15T10:00:01Z",
+   "tags": [
+    "XOM"
+   ],
+   "quote": "XOM"
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+   "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+   "published": "2026-12-15T09:48:27Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.94,
+   "change": -3.43,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -45,7 +77,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -6.72,
+   "change": -4.92,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -62,7 +94,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.7,
+   "change": 1.85,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -402,7 +434,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.7,
+   "change": 1.85,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -441,6 +473,22 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/15/broker-tips-4-asx-data-centre-companies-to-buy-including-maas-group/",
    "published": "2026-12-15T00:19:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "published": "2026-12-15T00:06:26Z",
    "tags": [
     "Markets"
    ],
@@ -1044,7 +1092,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.94,
+   "change": -3.43,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -1248,55 +1296,6 @@ window.TA_FEED = {
     "Metals"
    ],
    "quote": "GC=F"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -1.77,
-   "headline": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
-   "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
-   "published": "2026-12-14T13:49:49Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -4.94,
-   "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
-   "published": "2026-12-14T13:22:54Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": -1.79,
-   "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-   "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "published": "2026-12-14T13:14:07Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
   }
  ]
 };
