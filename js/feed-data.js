@@ -2,10 +2,108 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T04:40:03Z",
+ "updated": "2026-12-15T06:41:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -7.76,
+   "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+   "published": "2026-12-15T05:38:11Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
+   "type": "metal",
+   "ticker": "XAG",
+   "name": "Silver",
+   "change": 1.26,
+   "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
+   "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
+   "published": "2026-12-15T05:34:14Z",
+   "tags": [
+    "Silver",
+    "Metals"
+   ],
+   "quote": "SI=F"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/droneshield-share-price-rockets-whats-behind-todays-surge/",
+   "type": "stock",
+   "ticker": "DRO",
+   "name": "DroneShield",
+   "change": 5.45,
+   "headline": "DroneShield share price rockets: What's behind today's surge?",
+   "summary": "Having the US Air Force as a customer can't help but boost credibility.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/droneshield-share-price-rockets-whats-behind-todays-surge/",
+   "published": "2026-12-15T05:30:20Z",
+   "tags": [
+    "DRO"
+   ],
+   "quote": "DRO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.07,
+   "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+   "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "published": "2026-12-15T05:26:24Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/the-amount-of-superannuation-income-you-need-for-a-comfortable-retirement-has-risen-again/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The amount of superannuation income you need for a comfortable retirement has risen again",
+   "summary": "It's no surprise that costs are rising, but some are having more of an impact.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/the-amount-of-superannuation-income-you-need-for-a-comfortable-retirement-has-risen-again/",
+   "published": "2026-12-15T05:21:15Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "published": "2026-12-15T05:03:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
    "type": "stock",
@@ -27,7 +125,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -1.66,
+   "change": -1.8,
    "headline": "Anthropic deal sends Macquarie Technology Group shares up more than 20%",
    "summary": "A 15-year deal has impressed investors.",
    "source": "Motley Fool Australia",
@@ -92,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 2.18,
+   "change": 1.88,
    "headline": "Coles shares: I looked at the bull and bear case and came to my own conclusion",
    "summary": "The supermarket giant's shares have climbed higher in 2026.",
    "source": "Motley Fool Australia",
@@ -108,7 +206,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -1.66,
+   "change": -1.8,
    "headline": "Could Macquarie shares outperform the ASX 200 over the next decade?",
    "summary": "You don't necessarily need to own shares that beat the market every year to achieve exceptional long-term returns.",
    "source": "Motley Fool Australia",
@@ -157,7 +255,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": -0.2,
+   "change": -0.35,
    "headline": "Is today a good day to buy the VAS ETF?",
    "summary": "History suggests that waiting for a better day to invest could come at a cost.",
    "source": "Motley Fool Australia",
@@ -174,7 +272,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -1.28,
+   "change": -1.69,
    "headline": "CBA, BHP, WiseTech shares: Buy, hold, or sell?",
    "summary": "Two of these ASX shares are tipped to climb higher over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -254,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 1.73,
+   "change": 1.31,
    "headline": "Could Wesfarmers shares eventually pay you a 10% dividend yield on your original investment?",
    "summary": "I've been looking at what a couple of decades of dividend growth could do for my passive income.",
    "source": "Motley Fool Australia",
@@ -270,7 +368,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 0.96,
+   "change": 1.26,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -319,7 +417,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 0.73,
+   "change": 0.0,
    "headline": "AMP shares jump 77% since March: Buy, hold or sell for 2027?",
    "summary": "Here's what the experts forecast now, and my take.",
    "source": "Motley Fool Australia",
@@ -335,7 +433,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -1.19,
+   "change": -1.1,
    "headline": "The BHP share price has fallen 18% and I think it's time to buy",
    "summary": "I like the idea of owning this mining giant before some of its biggest growth projects start generating earnings.",
    "source": "Motley Fool Australia",
@@ -479,7 +577,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.69,
+   "change": 0.7,
    "headline": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
    "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
    "source": "ABC News",
@@ -495,7 +593,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.0,
+   "change": 0.52,
    "headline": "Leading broker says WiseTech shares could climb to $70",
    "summary": "There could be plenty of upside on offer for investors buying this tech stock.",
    "source": "Motley Fool Australia",
@@ -543,7 +641,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -2.14,
+   "change": -2.83,
    "headline": "Why did NAB just break ranks with a bold new interest rate call?",
    "summary": "It takes a lot for a big four bank to break from the pack. So what did NAB just uncover that completely changed its mind on 2027 rate cuts?",
    "source": "Motley Fool Australia",
@@ -800,7 +898,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "LLC",
    "name": "Lendlease",
-   "change": 1.65,
+   "change": 2.13,
    "headline": "Buy, hold, sell: Sandfire Resources, Lendlease, CSL shares",
    "summary": "Philip Deloughery from MPC Markets provides his tips for trading this week.",
    "source": "Motley Fool Australia",
@@ -912,7 +1010,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.21,
+   "change": -7.46,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -1105,7 +1203,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.75,
+   "change": 0.76,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -1138,7 +1236,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.21,
+   "change": -7.46,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -1196,103 +1294,6 @@ window.TA_FEED = {
    "published": "2026-12-14T13:00:03Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-   "type": "stock",
-   "ticker": "COST",
-   "name": "Costco",
-   "change": -1.18,
-   "headline": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-   "published": "2026-12-14T12:38:55Z",
-   "tags": [
-    "COST"
-   ],
-   "quote": "COST"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "type": "stock",
-   "ticker": "RIO",
-   "name": "Rio Tinto",
-   "change": -1.22,
-   "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-   "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "published": "2026-12-14T11:57:02Z",
-   "tags": [
-    "RIO"
-   ],
-   "quote": "RIO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-   "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
-   "published": "2026-12-14T11:49:54Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "published": "2026-12-14T10:53:06Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-   "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
-   "published": "2026-12-14T10:50:07Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "published": "2026-12-14T10:45:51Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
