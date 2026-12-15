@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T14:53:36Z",
+ "updated": "2026-12-15T16:40:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
+   "type": "stock",
+   "ticker": "IBM",
+   "name": "IBM",
+   "change": -2.25,
+   "headline": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
+   "summary": "IBM offers a mix of defensive appeal and growth potential as its software business gains momentum and quantum computing presents a long-term opportunity.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
+   "published": "2026-12-15T15:58:30Z",
+   "tags": [
+    "IBM"
+   ],
+   "quote": "IBM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+   "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+   "published": "2026-12-15T15:52:18Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
+   "summary": "The year is not even over, and already some Wall Street strategists are pulling back their 2027 outlooks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
+   "published": "2026-12-15T14:58:47Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
    "type": "markets",
@@ -44,7 +92,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 7.77,
+   "change": 9.52,
    "headline": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
    "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
    "source": "CNBC",
@@ -60,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": 0.13,
+   "change": -1.11,
    "headline": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
    "summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
    "source": "CNBC",
@@ -221,7 +269,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PFE",
    "name": "Pfizer",
-   "change": -3.47,
+   "change": -4.83,
    "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
    "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "source": "CNBC",
@@ -237,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.34,
+   "change": -0.66,
    "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
    "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
    "source": "CNBC",
@@ -253,7 +301,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": 3.85,
+   "change": 1.71,
    "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
    "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
    "source": "CNBC",
@@ -333,7 +381,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": -0.68,
+   "change": -2.0,
    "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
    "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
    "source": "CNBC",
@@ -365,7 +413,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.0,
+   "change": -4.26,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -399,7 +447,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.03,
+   "change": -4.76,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -416,7 +464,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.38,
+   "change": 2.54,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -449,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.75,
+   "change": -1.87,
    "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
    "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
    "source": "CNBC",
@@ -497,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.75,
+   "change": -1.87,
    "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
    "source": "CNBC",
@@ -676,7 +724,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 0.48,
+   "change": -0.13,
    "headline": "SA government to ask Google to delete negative reviews of tree removalist",
    "summary": "Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.",
    "source": "ABC News",
@@ -756,7 +804,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.38,
+   "change": 2.54,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -1157,7 +1205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 0.48,
+   "change": -0.13,
    "headline": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1173,7 +1221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.1,
+   "change": -0.44,
    "headline": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
    "source": "Cointelegraph",
@@ -1222,7 +1270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.34,
+   "change": -0.66,
    "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
    "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
    "source": "CNBC",
@@ -1238,7 +1286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": 7.77,
+   "change": 9.52,
    "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
    "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
    "source": "CNBC",
@@ -1248,54 +1296,6 @@ window.TA_FEED = {
     "ORCL"
    ],
    "quote": "ORCL"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -0.34,
-   "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
-   "summary": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
-   "published": "2026-12-14T19:32:04Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-   "type": "stock",
-   "ticker": "BA",
-   "name": "Boeing",
-   "change": 0.89,
-   "headline": "Boeing to cut more than 800 workers in Washington state",
-   "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-   "published": "2026-12-14T19:25:52Z",
-   "tags": [
-    "BA"
-   ],
-   "quote": "BA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": 0.24,
-   "headline": "Goldman on how to play defense in this tough market — without paying up for it",
-   "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
-   "published": "2026-12-14T19:03:40Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
   }
  ]
 };
