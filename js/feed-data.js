@@ -2,10 +2,139 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T02:48:12Z",
+ "updated": "2026-12-15T04:40:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.07,
+   "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "published": "2026-12-15T04:29:26Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/anthropic-deal-sends-macquarie-technology-group-shares-up-more-than-20/",
+   "type": "stock",
+   "ticker": "MQG",
+   "name": "Macquarie Group",
+   "change": -1.66,
+   "headline": "Anthropic deal sends Macquarie Technology Group shares up more than 20%",
+   "summary": "A 15-year deal has impressed investors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/anthropic-deal-sends-macquarie-technology-group-shares-up-more-than-20/",
+   "published": "2026-12-15T04:28:12Z",
+   "tags": [
+    "MQG"
+   ],
+   "quote": "MQG.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/pls-group-and-2-other-asx-shares-tipped-by-brokers-to-climb-by-up-to-102/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "PLS Group and 2 other ASX shares tipped by brokers to climb by up to 102%",
+   "summary": "Experts forecast much more upside ahead for these ASX mining shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/pls-group-and-2-other-asx-shares-tipped-by-brokers-to-climb-by-up-to-102/",
+   "published": "2026-12-15T04:10:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
+   "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "published": "2026-12-15T03:40:11Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/is-the-woodside-share-price-still-dirt-cheap-despite-rising-34-this-year/",
+   "type": "stock",
+   "ticker": "WDS",
+   "name": "Woodside Energy",
+   "change": -1.09,
+   "headline": "Is the Woodside share price still dirt cheap despite rising 34% this year?",
+   "summary": "I've looked back at how investors have valued this energy giant in previous years.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/is-the-woodside-share-price-still-dirt-cheap-despite-rising-34-this-year/",
+   "published": "2026-12-15T03:35:22Z",
+   "tags": [
+    "WDS"
+   ],
+   "quote": "WDS.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/coles-shares-i-looked-at-the-bull-and-bear-case-and-came-to-my-own-conclusion/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": 2.18,
+   "headline": "Coles shares: I looked at the bull and bear case and came to my own conclusion",
+   "summary": "The supermarket giant's shares have climbed higher in 2026.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/coles-shares-i-looked-at-the-bull-and-bear-case-and-came-to-my-own-conclusion/",
+   "published": "2026-12-15T03:24:54Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/could-macquarie-shares-outperform-the-asx-200-over-the-next-decade/",
+   "type": "stock",
+   "ticker": "MQG",
+   "name": "Macquarie Group",
+   "change": -1.66,
+   "headline": "Could Macquarie shares outperform the ASX 200 over the next decade?",
+   "summary": "You don't necessarily need to own shares that beat the market every year to achieve exceptional long-term returns.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/could-macquarie-shares-outperform-the-asx-200-over-the-next-decade/",
+   "published": "2026-12-15T03:12:42Z",
+   "tags": [
+    "MQG"
+   ],
+   "quote": "MQG.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/15/judo-capital-shares-are-at-a-12-month-low-heres-why-id-buy-them/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Judo Capital shares are at a 12-month low. Here's why I'd buy them",
+   "summary": "The shares have drifted lower in the absence of any news.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/15/judo-capital-shares-are-at-a-12-month-low-heres-why-id-buy-them/",
+   "published": "2026-12-15T02:59:05Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "type": "markets",
@@ -28,7 +157,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": -0.35,
+   "change": -0.2,
    "headline": "Is today a good day to buy the VAS ETF?",
    "summary": "History suggests that waiting for a better day to invest could come at a cost.",
    "source": "Motley Fool Australia",
@@ -45,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -1.65,
+   "change": -1.28,
    "headline": "CBA, BHP, WiseTech shares: Buy, hold, or sell?",
    "summary": "Two of these ASX shares are tipped to climb higher over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -125,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 1.24,
+   "change": 1.73,
    "headline": "Could Wesfarmers shares eventually pay you a 10% dividend yield on your original investment?",
    "summary": "I've been looking at what a couple of decades of dividend growth could do for my passive income.",
    "source": "Motley Fool Australia",
@@ -141,7 +270,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 0.7,
+   "change": 0.96,
    "headline": "Why are Silver Mines shares crashing 78% today?",
    "summary": "This silver stock is having a day to forget. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -190,7 +319,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 0.24,
+   "change": 0.73,
    "headline": "AMP shares jump 77% since March: Buy, hold or sell for 2027?",
    "summary": "Here's what the experts forecast now, and my take.",
    "source": "Motley Fool Australia",
@@ -206,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -1.6,
+   "change": -1.19,
    "headline": "The BHP share price has fallen 18% and I think it's time to buy",
    "summary": "I like the idea of owning this mining giant before some of its biggest growth projects start generating earnings.",
    "source": "Motley Fool Australia",
@@ -350,7 +479,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.08,
+   "change": 1.69,
    "headline": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
    "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
    "source": "ABC News",
@@ -366,7 +495,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.57,
+   "change": 1.0,
    "headline": "Leading broker says WiseTech shares could climb to $70",
    "summary": "There could be plenty of upside on offer for investors buying this tech stock.",
    "source": "Motley Fool Australia",
@@ -414,7 +543,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -2.32,
+   "change": -2.14,
    "headline": "Why did NAB just break ranks with a bold new interest rate call?",
    "summary": "It takes a lot for a big four bank to break from the pack. So what did NAB just uncover that completely changed its mind on 2027 rate cuts?",
    "source": "Motley Fool Australia",
@@ -446,7 +575,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": 1.2,
+   "change": 1.61,
    "headline": "Why my money would go into ResMed and these ASX shares in 2027",
    "summary": "I see good reasons to buy these shares for next year.",
    "source": "Motley Fool Australia",
@@ -671,7 +800,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "LLC",
    "name": "Lendlease",
-   "change": 1.22,
+   "change": 1.65,
    "headline": "Buy, hold, sell: Sandfire Resources, Lendlease, CSL shares",
    "summary": "Philip Deloughery from MPC Markets provides his tips for trading this week.",
    "source": "Motley Fool Australia",
@@ -783,7 +912,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.78,
+   "change": -5.21,
    "headline": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
    "source": "Cointelegraph",
@@ -976,7 +1105,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.56,
+   "change": 0.75,
    "headline": "Should you add gold to your portfolio in 2027?",
    "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
    "source": "CNBC",
@@ -1009,7 +1138,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.78,
+   "change": -5.21,
    "headline": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
    "source": "Cointelegraph",
@@ -1091,7 +1220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -0.97,
+   "change": -1.22,
    "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
    "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
    "source": "CNBC",
@@ -1166,136 +1295,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-   "summary": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "published": "2026-12-14T10:33:04Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-   "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-   "published": "2026-12-14T10:25:49Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -4.78,
-   "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
-   "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
-   "published": "2026-12-14T08:13:59Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 1.08,
-   "headline": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
-   "summary": "The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
-   "published": "2026-12-14T08:08:48Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 1.08,
-   "headline": "Woolworths shares tumble as financial fallout of cyber attack mounts",
-   "summary": "Retail giant Woolworths tumbles on the share market as the company starts to count the financial cost of a highly disruptive cyber attack.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
-   "published": "2026-12-14T07:46:12Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -4.78,
-   "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
-   "published": "2026-12-14T07:36:02Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "type": "stock",
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "change": -4.03,
-   "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "published": "2026-12-14T06:41:02Z",
-   "tags": [
-    "META"
-   ],
-   "quote": "META"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.07,
-   "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-   "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "published": "2026-12-14T05:46:19Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
