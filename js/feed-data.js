@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T21:41:18Z",
+ "updated": "2026-12-16T22:37:54Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/17/how-long-would-it-take-for-bhp-shares-to-pay-back-your-entire-investment-in-dividends/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": -0.29,
+   "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
+   "summary": "Let's see how long it would take to make your investment back.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/how-long-would-it-take-for-bhp-shares-to-pay-back-your-entire-investment-in-dividends/",
+   "published": "2026-12-16T22:35:15Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/woolworths-to-remain-offline-until-2027-are-coles-shares-about-to-rally/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -1.01,
+   "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
+   "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/woolworths-to-remain-offline-until-2027-are-coles-shares-about-to-rally/",
+   "published": "2026-12-16T22:25:09Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+   "type": "stock",
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "change": -2.23,
+   "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+   "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+   "published": "2026-12-16T22:08:35Z",
+   "tags": [
+    "SBUX"
+   ],
+   "quote": "SBUX"
+  },
+  {
+   "id": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.74,
+   "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
+   "published": "2026-12-16T21:44:46Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "type": "stock",
+   "ticker": "UBER",
+   "name": "Uber",
+   "change": 1.2,
+   "headline": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "published": "2026-12-16T21:37:47Z",
+   "tags": [
+    "UBER"
+   ],
+   "quote": "UBER"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
    "type": "markets",
@@ -283,7 +364,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.78,
+   "change": -1.74,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -462,7 +543,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.78,
+   "change": -1.74,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -672,7 +753,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.82,
+   "change": -2.71,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -705,7 +786,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.78,
+   "change": -1.74,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -917,7 +998,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.78,
+   "change": -1.74,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -950,7 +1031,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.78,
+   "change": -1.74,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -1097,7 +1178,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.59,
+   "change": -1.65,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -1162,7 +1243,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.82,
+   "change": -2.71,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -1221,86 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "published": "2026-12-16T01:14:13Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/i-think-jb-hi-fi-and-this-other-asx-share-can-beat-the-asx-200-in-2027/",
-   "type": "stock",
-   "ticker": "JBH",
-   "name": "JB Hi-Fi",
-   "change": -2.61,
-   "headline": "I think JB Hi-Fi and this other ASX share can beat the ASX 200 in 2027",
-   "summary": "I think it’s time to go shopping for these retail stocks.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/i-think-jb-hi-fi-and-this-other-asx-share-can-beat-the-asx-200-in-2027/",
-   "published": "2026-12-16T01:00:39Z",
-   "tags": [
-    "JBH"
-   ],
-   "quote": "JBH.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -1.01,
-   "headline": "Shelves empty at some Woolworths but full at local independent grocers",
-   "summary": "Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388",
-   "published": "2026-12-16T00:29:49Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-   "summary": "The Dow Industrials dropped nearly 800 points on Tuesday, tumbling into negative territory on the year. Tune into CNBC Wednesday for Sen. Elizabeth Warren.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "published": "2026-12-16T00:14:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/nvidia-shares-plunge-to-119-have-they-become-too-cheap-to-ignore/",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "Nvidia shares plunge to $119. Have they become too cheap to ignore?",
-   "summary": "Nvidia now trades on seven times forward earnings, a multiple typically reserved for declining legacy businesses.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/nvidia-shares-plunge-to-119-have-they-become-too-cheap-to-ignore/",
-   "published": "2026-12-16T00:08:47Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
