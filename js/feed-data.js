@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T07:58:36Z",
+ "updated": "2026-12-16T08:57:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.59,
+   "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+   "published": "2026-12-16T08:43:09Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+   "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+   "published": "2026-12-16T08:07:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
    "type": "markets",
@@ -125,7 +158,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.08,
+   "change": -1.41,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -190,7 +223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.1,
+   "change": 1.02,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -559,7 +592,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.9,
+   "change": -0.59,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -785,7 +818,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.1,
+   "change": 1.02,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -868,7 +901,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.9,
+   "change": -0.59,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1266,38 +1299,6 @@ window.TA_FEED = {
     "AAPL"
    ],
    "quote": "AAPL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "type": "stock",
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": 1.0,
-   "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "published": "2026-12-15T11:56:54Z",
-   "tags": [
-    "TSLA"
-   ],
-   "quote": "TSLA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Euroclear, French central bank launch tokenized debt in $322B market",
-   "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
-   "published": "2026-12-15T11:39:06Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
