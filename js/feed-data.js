@@ -2,10 +2,77 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T09:54:42Z",
+ "updated": "2026-12-16T10:52:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+   "summary": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+   "published": "2026-12-16T10:30:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
+   "published": "2026-12-16T10:26:07Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "published": "2026-12-16T10:12:03Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -3.68,
+   "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
+   "published": "2026-12-16T10:05:34Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
    "type": "stock",
@@ -27,7 +94,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.12,
+   "change": -3.68,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -174,7 +241,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.55,
+   "change": -1.69,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -239,7 +306,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.17,
+   "change": -1.37,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -608,7 +675,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.12,
+   "change": -3.68,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -834,7 +901,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.17,
+   "change": -1.37,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -917,7 +984,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.12,
+   "change": -3.68,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1235,70 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Ledger traces private key vulnerability to operating system bug",
-   "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug",
-   "published": "2026-12-15T12:49:58Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-   "summary": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "published": "2026-12-15T12:26:17Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "summary": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-   "published": "2026-12-15T12:24:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "type": "stock",
-   "ticker": "PFE",
-   "name": "Pfizer",
-   "change": -4.9,
-   "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "published": "2026-12-15T12:13:43Z",
-   "tags": [
-    "PFE"
-   ],
-   "quote": "PFE"
   }
  ]
 };
