@@ -2,10 +2,92 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T12:54:32Z",
+ "updated": "2026-12-16T13:57:44Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.56,
+   "headline": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
+   "summary": "Here are Wednesday's biggest calls on Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
+   "published": "2026-12-16T13:45:03Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -2.12,
+   "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+   "published": "2026-12-16T13:15:00Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Automobile stocks are struggling. This one is a buy, HSBC says",
+   "summary": "HSBC upgraded General Motors to buy from hold and lifted its target to $105, citing refreshed pickups, continued buybacks and limited exposure to weak markets.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
+   "published": "2026-12-16T13:09:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.47,
+   "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+   "published": "2026-12-16T13:05:34Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": -1.5,
+   "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "published": "2026-12-16T13:00:01Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
    "type": "stock",
@@ -190,7 +272,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.76,
+   "change": -4.47,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -223,7 +305,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.76,
+   "change": -4.47,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -370,7 +452,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.55,
+   "change": -2.15,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -435,7 +517,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.08,
+   "change": -2.12,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -804,7 +886,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.76,
+   "change": -4.47,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -1030,7 +1112,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.08,
+   "change": -2.12,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -1113,7 +1195,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.76,
+   "change": -4.47,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1217,87 +1299,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
    "published": "2026-12-15T16:53:22Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": -1.89,
-   "headline": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
-   "summary": "IBM offers a mix of defensive appeal and growth potential as its software business gains momentum and quantum computing presents a long-term opportunity.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/ibms-transformation-is-creating-a-compelling-opportunity-for-investors-stephanie-link-is-buying.html",
-   "published": "2026-12-15T15:58:30Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-   "published": "2026-12-15T15:52:18Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
-   "summary": "The year is not even over, and already some Wall Street strategists are pulling back their 2027 outlooks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
-   "published": "2026-12-15T14:58:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "The economy isn't doing Main Street many favors",
-   "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "published": "2026-12-15T14:45:59Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "published": "2026-12-15T14:43:24Z",
    "tags": [
     "Markets"
    ],
