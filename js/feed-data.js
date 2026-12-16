@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T06:56:08Z",
+ "updated": "2026-12-16T07:58:36Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "published": "2026-12-16T07:34:44Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360",
    "type": "markets",
@@ -108,7 +125,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -0.97,
+   "change": -1.08,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -173,7 +190,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.39,
+   "change": 2.1,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -542,7 +559,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.9,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -683,6 +700,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -1.01,
+   "headline": "Woolworths offline until at least 2027, AMP forecasts 'mild recession' and four rate cuts — as it happened",
+   "summary": "Woolworths says it will be offline until 2027 at the earliest, the ASX has fallen sharply as investors flee banks and AMP is forecasting a recession and four RBA rate cuts.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+   "published": "2026-12-15T20:19:46Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
    "type": "markets",
    "ticker": "MKTS",
@@ -752,7 +785,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.39,
+   "change": 2.1,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -835,7 +868,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.9,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1263,38 +1296,6 @@ window.TA_FEED = {
    "published": "2026-12-15T11:39:06Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-   "summary": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
-   "published": "2026-12-15T11:30:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "published": "2026-12-15T11:00:01Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
