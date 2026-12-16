@@ -2,16 +2,64 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T22:37:54Z",
+ "updated": "2026-12-16T23:36:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "type": "stock",
+   "ticker": "TSM",
+   "name": "TSMC",
+   "change": 5.04,
+   "headline": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "published": "2026-12-16T23:18:14Z",
+   "tags": [
+    "TSM"
+   ],
+   "quote": "TSM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+   "published": "2026-12-16T23:14:02Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/life360-and-judo-bank-shares-tipped-by-brokers-to-climb-84-to-86-higher/",
+   "type": "stock",
+   "ticker": "360",
+   "name": "Life360",
+   "change": -0.41,
+   "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
+   "summary": "I see strong potential ahead for both these ASX shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/life360-and-judo-bank-shares-tipped-by-brokers-to-climb-84-to-86-higher/",
+   "published": "2026-12-16T22:56:16Z",
+   "tags": [
+    "360"
+   ],
+   "quote": "360.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/17/how-long-would-it-take-for-bhp-shares-to-pay-back-your-entire-investment-in-dividends/",
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -0.29,
+   "change": 0.83,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -27,7 +75,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -1.01,
+   "change": -2.42,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -59,7 +107,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -188,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -1.01,
+   "change": -2.42,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -364,7 +412,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -543,7 +591,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -753,7 +801,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.71,
+   "change": -1.98,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -786,7 +834,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -998,7 +1046,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -1015,7 +1063,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -1.01,
+   "change": -2.42,
    "headline": "Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online",
    "summary": "Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.",
    "source": "ABC News",
@@ -1031,7 +1079,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.74,
+   "change": -0.78,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -1130,7 +1178,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": -5.28,
+   "change": 0.64,
    "headline": "Westpac shares fall 5% to fresh 52-week low today: Is it time to buy in the dip?",
    "summary": "Here's the latest out of the ASX banking giant.",
    "source": "Motley Fool Australia",
@@ -1178,7 +1226,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.65,
+   "change": 1.41,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -1195,7 +1243,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -4.5,
+   "change": 0.95,
    "headline": "How much could $100,000 invested in CBA shares generate in dividends over 20 years?",
    "summary": "Investors could recover a sizeable portion of their original investment through dividends alone.",
    "source": "Motley Fool Australia",
@@ -1243,7 +1291,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.71,
+   "change": -1.98,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -1252,54 +1300,6 @@ window.TA_FEED = {
    "tags": [
     "ETH",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/top-brokers-name-3-asx-shares-to-buy-including-wisetech/",
-   "type": "stock",
-   "ticker": "WTC",
-   "name": "WiseTech Global",
-   "change": 1.45,
-   "headline": "Top brokers name 3 ASX shares to buy (including WiseTech)",
-   "summary": "Here's what brokers are recommending as buys this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/top-brokers-name-3-asx-shares-to-buy-including-wisetech/",
-   "published": "2026-12-16T01:55:09Z",
-   "tags": [
-    "WTC"
-   ],
-   "quote": "WTC.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/mineral-resources-and-2-other-asx-shares-tipped-by-brokers-to-climb-35-to-99-over-the-next-12-months/",
-   "type": "stock",
-   "ticker": "MIN",
-   "name": "Mineral Resources",
-   "change": 3.81,
-   "headline": "Mineral Resources and 2 other ASX shares tipped by brokers to climb 35% to 99% over the next 12 months",
-   "summary": "Find out why experts are so bullish about these ASX shares for 2027.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/mineral-resources-and-2-other-asx-shares-tipped-by-brokers-to-climb-35-to-99-over-the-next-12-months/",
-   "published": "2026-12-16T01:53:53Z",
-   "tags": [
-    "MIN"
-   ],
-   "quote": "MIN.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/clinuvel-shares-are-crashing-32-today-should-i-buy-the-dip/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Clinuvel shares are crashing 32% today. Should I buy the dip?",
-   "summary": "Today's disappointing news is only one of the challenges facing this business.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/clinuvel-shares-are-crashing-32-today-should-i-buy-the-dip/",
-   "published": "2026-12-16T01:31:42Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
