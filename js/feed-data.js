@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T02:00:05Z",
+ "updated": "2026-12-16T02:45:40Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/16/rba-dumps-half-its-gold-should-asx-gold-investors-worry/",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": -0.96,
+   "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
+   "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/rba-dumps-half-its-gold-should-asx-gold-investors-worry/",
+   "published": "2026-12-16T02:45:23Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/how-much-could-100000-invested-in-cba-shares-generate-in-dividends-over-20-years/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": -4.27,
+   "headline": "How much could $100,000 invested in CBA shares generate in dividends over 20 years?",
+   "summary": "Investors could recover a sizeable portion of their original investment through dividends alone.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/how-much-could-100000-invested-in-cba-shares-generate-in-dividends-over-20-years/",
+   "published": "2026-12-16T02:36:40Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/why-l1-long-short-fund-is-my-second-biggest-asx-shareholding/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why L1 Long Short Fund is my second-biggest ASX shareholding",
+   "summary": "This is why I’m bullish on this impressive stock.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/why-l1-long-short-fund-is-my-second-biggest-asx-shareholding/",
+   "published": "2026-12-16T02:14:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
    "type": "markets",
@@ -27,7 +76,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.05,
+   "change": 0.67,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -44,7 +93,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.97,
+   "change": 2.14,
    "headline": "Top brokers name 3 ASX shares to buy (including WiseTech)",
    "summary": "Here's what brokers are recommending as buys this week.",
    "source": "Motley Fool Australia",
@@ -60,7 +109,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MIN",
    "name": "Mineral Resources",
-   "change": -0.2,
+   "change": 0.65,
    "headline": "Mineral Resources and 2 other ASX shares tipped by brokers to climb 35% to 99% over the next 12 months",
    "summary": "Find out why experts are so bullish about these ASX shares for 2027.",
    "source": "Motley Fool Australia",
@@ -108,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JBH",
    "name": "JB Hi-Fi",
-   "change": -2.37,
+   "change": -3.03,
    "headline": "I think JB Hi-Fi and this other ASX share can beat the ASX 200 in 2027",
    "summary": "I think it’s time to go shopping for these retail stocks.",
    "source": "Motley Fool Australia",
@@ -124,7 +173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -1.57,
+   "change": -1.26,
    "headline": "Shelves empty at some Woolworths but full at local independent grocers",
    "summary": "Independent grocer advocates are renewing calls for Australia's supermarket duopoly to be dismantled",
    "source": "ABC News",
@@ -188,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -1.57,
+   "change": -1.26,
    "headline": "Down 11% in a month: Should I buy or avoid Woolworths shares?",
    "summary": "My biggest concern is what happens after the supermarket giant gets its systems back online.",
    "source": "Motley Fool Australia",
@@ -204,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": -3.62,
+   "change": -3.96,
    "headline": "Are Zip shares a better buy than Westpac?",
    "summary": "One offers fully franked dividends, while the other has considerably stronger growth prospects.",
    "source": "Motley Fool Australia",
@@ -284,7 +333,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 0.08,
+   "change": 0.36,
    "headline": "Could the NextDC share price climb to $15?",
    "summary": "This data centre operator has been on a wild ride. Could it go higher?",
    "source": "Motley Fool Australia",
@@ -332,7 +381,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": -1.37,
+   "change": -1.29,
    "headline": "If I invest $10,000 in BHP shares, how much passive income will I receive in 2027?",
    "summary": "BHP is an important part of the ASX. Will it be a rewarding option for dividends?",
    "source": "Motley Fool Australia",
@@ -396,7 +445,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.17,
+   "change": -1.42,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -606,7 +655,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.05,
+   "change": 0.67,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -689,7 +738,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.17,
+   "change": -1.42,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1205,7 +1254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.17,
+   "change": -1.42,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -1239,7 +1288,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.05,
+   "change": 0.67,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -1250,55 +1299,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
-   "type": "metal",
-   "ticker": "XAG",
-   "name": "Silver",
-   "change": -2.02,
-   "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
-   "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-15/bowdens-ipc-decision-slammed-by-minerals-council/107500732",
-   "published": "2026-12-15T05:34:14Z",
-   "tags": [
-    "Silver",
-    "Metals"
-   ],
-   "quote": "SI=F"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/droneshield-share-price-rockets-whats-behind-todays-surge/",
-   "type": "stock",
-   "ticker": "DRO",
-   "name": "DroneShield",
-   "change": -2.95,
-   "headline": "DroneShield share price rockets: What's behind today's surge?",
-   "summary": "Having the US Air Force as a customer can't help but boost credibility.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/droneshield-share-price-rockets-whats-behind-todays-surge/",
-   "published": "2026-12-15T05:30:20Z",
-   "tags": [
-    "DRO"
-   ],
-   "quote": "DRO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -3.56,
-   "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
-   "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, two people familiar with the matter said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-   "published": "2026-12-15T05:26:24Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
