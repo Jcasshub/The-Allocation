@@ -2,10 +2,202 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-15T22:18:36Z",
+ "updated": "2026-12-16T00:16:30Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/16/nvidia-shares-plunge-to-119-have-they-become-too-cheap-to-ignore/",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.56,
+   "headline": "Nvidia shares plunge to $119. Have they become too cheap to ignore?",
+   "summary": "Nvidia now trades on seven times forward earnings, a multiple typically reserved for declining legacy businesses.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/nvidia-shares-plunge-to-119-have-they-become-too-cheap-to-ignore/",
+   "published": "2026-12-16T00:08:47Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "published": "2026-12-16T00:06:07Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/down-11-in-a-month-should-i-buy-or-avoid-woolworths-shares/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -1.61,
+   "headline": "Down 11% in a month: Should I buy or avoid Woolworths shares?",
+   "summary": "My biggest concern is what happens after the supermarket giant gets its systems back online.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/down-11-in-a-month-should-i-buy-or-avoid-woolworths-shares/",
+   "published": "2026-12-15T23:45:10Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/are-zip-shares-a-better-buy-than-westpac/",
+   "type": "stock",
+   "ticker": "ZIP",
+   "name": "Zip Co",
+   "change": -3.57,
+   "headline": "Are Zip shares a better buy than Westpac?",
+   "summary": "One offers fully franked dividends, while the other has considerably stronger growth prospects.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/are-zip-shares-a-better-buy-than-westpac/",
+   "published": "2026-12-15T23:31:47Z",
+   "tags": [
+    "ZIP"
+   ],
+   "quote": "ZIP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/5000-to-invest-apa-and-these-2-other-asx-dividend-shares-have-15-years-of-payout-growth/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "$5,000 to invest? APA and these 2 other ASX dividend shares have 15 years of payout growth",
+   "summary": "If you’re after long-term passive income, these ASX shares should be at the top of your list.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/5000-to-invest-apa-and-these-2-other-asx-dividend-shares-have-15-years-of-payout-growth/",
+   "published": "2026-12-15T23:29:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "published": "2026-12-15T23:05:19Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "New York becomes second U.S. city to ban personalized pricing",
+   "summary": "New York City banned companies from using personal information to set different prices for different shoppers on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
+   "published": "2026-12-15T22:58:33Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/could-the-nextdc-share-price-climb-to-15/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 0.16,
+   "headline": "Could the NextDC share price climb to $15?",
+   "summary": "This data centre operator has been on a wild ride. Could it go higher?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/could-the-nextdc-share-price-climb-to-15/",
+   "published": "2026-12-15T22:54:44Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/is-collins-foods-a-rare-buying-opportunity-and-one-of-australias-top-shares/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Is Collins Foods a rare buying opportunity and one of Australia's top shares?",
+   "summary": "I think this stock can deliver tasty returns.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/is-collins-foods-a-rare-buying-opportunity-and-one-of-australias-top-shares/",
+   "published": "2026-12-15T22:54:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-15T22:31:49Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/if-i-invest-10000-in-bhp-shares-how-much-passive-income-will-i-receive-in-2027-3/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": -1.17,
+   "headline": "If I invest $10,000 in BHP shares, how much passive income will I receive in 2027?",
+   "summary": "BHP is an important part of the ASX. Will it be a rewarding option for dividends?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/if-i-invest-10000-in-bhp-shares-how-much-passive-income-will-i-receive-in-2027-3/",
+   "published": "2026-12-15T22:30:00Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/16/is-jpmorgans-revised-sp-500-forecast-bad-news-for-your-asx-portfolio/",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": -1.25,
+   "headline": "Is JPMorgan's revised S&P 500 forecast bad news for your ASX portfolio?",
+   "summary": "As the saying goes, when Wall Street sneezes, the ASX catches a cold.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/16/is-jpmorgans-revised-sp-500-forecast-bad-news-for-your-asx-portfolio/",
+   "published": "2026-12-15T22:22:45Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
    "type": "stock",
@@ -43,7 +235,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -3.1,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -140,7 +332,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.96,
+   "change": -1.42,
    "headline": "Why I'd buy Telstra, Rio Tinto, and these ASX dividend shares for 2027",
    "summary": "These shares could be worth considering if you are looking for an income boost.",
    "source": "Motley Fool Australia",
@@ -253,7 +445,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.5,
+   "change": -0.34,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -336,7 +528,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -3.1,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -852,7 +1044,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.47,
+   "change": -3.1,
    "headline": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "source": "Cointelegraph",
@@ -886,7 +1078,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.5,
+   "change": -0.34,
    "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "source": "Cointelegraph",
@@ -903,7 +1095,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 1.99,
+   "change": -1.59,
    "headline": "NSW Minerals Council says 'rogue' silver mine decision will deter investment",
    "summary": "The industry group slams the \"shock\" decision to reject plans for the Bowdens Silver Mine in Central West NSW as the company behind the project considers a possible legal challenge.",
    "source": "ABC News",
@@ -920,7 +1112,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DRO",
    "name": "DroneShield",
-   "change": 5.45,
+   "change": -2.95,
    "headline": "DroneShield share price rockets: What's behind today's surge?",
    "summary": "Having the US Air Force as a customer can't help but boost credibility.",
    "source": "Motley Fool Australia",
@@ -1000,7 +1192,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -1.8,
+   "change": -1.31,
    "headline": "Anthropic deal sends Macquarie Technology Group shares up more than 20%",
    "summary": "A 15-year deal has impressed investors.",
    "source": "Motley Fool Australia",
@@ -1049,7 +1241,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": -1.09,
+   "change": -1.19,
    "headline": "Is the Woodside share price still dirt cheap despite rising 34% this year?",
    "summary": "I've looked back at how investors have valued this energy giant in previous years.",
    "source": "Motley Fool Australia",
@@ -1065,7 +1257,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 1.88,
+   "change": 1.46,
    "headline": "Coles shares: I looked at the bull and bear case and came to my own conclusion",
    "summary": "The supermarket giant's shares have climbed higher in 2026.",
    "source": "Motley Fool Australia",
@@ -1081,7 +1273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": -1.8,
+   "change": -1.31,
    "headline": "Could Macquarie shares outperform the ASX 200 over the next decade?",
    "summary": "You don't necessarily need to own shares that beat the market every year to achieve exceptional long-term returns.",
    "source": "Motley Fool Australia",
@@ -1103,201 +1295,6 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/15/judo-capital-shares-are-at-a-12-month-low-heres-why-id-buy-them/",
    "published": "2026-12-15T02:59:05Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "published": "2026-12-15T02:37:41Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/is-today-a-good-day-to-buy-the-vas-etf/",
-   "type": "etf",
-   "ticker": "VAS",
-   "name": "Vanguard Australian Shares ETF",
-   "change": -0.35,
-   "headline": "Is today a good day to buy the VAS ETF?",
-   "summary": "History suggests that waiting for a better day to invest could come at a cost.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/is-today-a-good-day-to-buy-the-vas-etf/",
-   "published": "2026-12-15T02:30:50Z",
-   "tags": [
-    "VAS",
-    "ETFs"
-   ],
-   "quote": "VAS.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/cba-bhp-wisetech-shares-buy-hold-or-sell/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": -1.69,
-   "headline": "CBA, BHP, WiseTech shares: Buy, hold, or sell?",
-   "summary": "Two of these ASX shares are tipped to climb higher over the next 12 months.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/cba-bhp-wisetech-shares-buy-hold-or-sell/",
-   "published": "2026-12-15T02:16:43Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-15/sa-protesters-target-tree-felling-business-motogp-review/107500036",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -1.51,
-   "headline": "SA government to ask Google to delete negative reviews of tree removalist",
-   "summary": "Some parklands protesters have targeted a local tree-felling business involved with the MotoGP project by leaving one-star Google reviews.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-15/sa-protesters-target-tree-felling-business-motogp-review/107500036",
-   "published": "2026-12-15T01:44:49Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US states sue to block CFTC’s new prediction market rule",
-   "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
-   "published": "2026-12-15T01:43:07Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/inghams-shares-just-crashed-14-would-i-buy-them-at-a-strong-discount/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Inghams shares just crashed 14%. Would I buy them at a strong discount?",
-   "summary": "Here's my view on Australia's largest poultry producer.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/inghams-shares-just-crashed-14-would-i-buy-them-at-a-strong-discount/",
-   "published": "2026-12-15T01:32:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/why-are-santana-minerals-shares-up-57-in-december/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why are Santana Minerals shares up 57% in December?",
-   "summary": "A key mine approval has investors interested.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/why-are-santana-minerals-shares-up-57-in-december/",
-   "published": "2026-12-15T01:06:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/could-wesfarmers-shares-eventually-pay-you-a-10-dividend-yield-on-your-original-investment/",
-   "type": "stock",
-   "ticker": "WES",
-   "name": "Wesfarmers",
-   "change": 1.31,
-   "headline": "Could Wesfarmers shares eventually pay you a 10% dividend yield on your original investment?",
-   "summary": "I've been looking at what a couple of decades of dividend growth could do for my passive income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/could-wesfarmers-shares-eventually-pay-you-a-10-dividend-yield-on-your-original-investment/",
-   "published": "2026-12-15T00:51:35Z",
-   "tags": [
-    "WES"
-   ],
-   "quote": "WES.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/why-are-silver-mines-shares-crashing-78-today/",
-   "type": "metal",
-   "ticker": "XAG",
-   "name": "Silver",
-   "change": 1.99,
-   "headline": "Why are Silver Mines shares crashing 78% today?",
-   "summary": "This silver stock is having a day to forget. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/why-are-silver-mines-shares-crashing-78-today/",
-   "published": "2026-12-15T00:44:48Z",
-   "tags": [
-    "Silver",
-    "Metals"
-   ],
-   "quote": "SI=F"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-   "summary": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "published": "2026-12-15T00:30:14Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/15/broker-tips-4-asx-data-centre-companies-to-buy-including-maas-group/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Broker tips 4 ASX data centre companies to buy, including MAAS Group",
-   "summary": "Despite recent bad news, there's a lot of blue sky ahead.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/15/broker-tips-4-asx-data-centre-companies-to-buy-including-maas-group/",
-   "published": "2026-12-15T00:19:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-   "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-   "published": "2026-12-15T00:06:26Z",
    "tags": [
     "Markets"
    ],
