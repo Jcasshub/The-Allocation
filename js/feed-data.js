@@ -2,10 +2,138 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T20:43:58Z",
+ "updated": "2026-12-16T21:41:18Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "published": "2026-12-16T21:29:28Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground",
+   "published": "2026-12-16T21:19:53Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+   "published": "2026-12-16T21:18:51Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
+   "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "published": "2026-12-16T21:06:02Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+   "type": "stock",
+   "ticker": "DIS",
+   "name": "Disney",
+   "change": -1.93,
+   "headline": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+   "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+   "published": "2026-12-16T21:00:15Z",
+   "tags": [
+    "DIS"
+   ],
+   "quote": "DIS"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/2-top-long-term-asx-shares-to-buy-and-hold-for-the-next-decade/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 top long-term ASX shares to buy and hold for the next decade",
+   "summary": "I think these investments have an exciting future…",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/2-top-long-term-asx-shares-to-buy-and-hold-for-the-next-decade/",
+   "published": "2026-12-16T21:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -1.01,
+   "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
+   "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+   "published": "2026-12-16T20:50:38Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/5-things-to-watch-on-the-asx-200-on-thursday-17-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Thursday",
+   "summary": "It looks set to be a better day for Aussie investors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/5-things-to-watch-on-the-asx-200-on-thursday-17-december-2026/",
+   "published": "2026-12-16T20:44:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
    "type": "markets",
@@ -27,7 +155,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CRM",
    "name": "Salesforce",
-   "change": -2.31,
+   "change": -2.69,
    "headline": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -155,7 +283,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.67,
+   "change": -2.78,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -172,7 +300,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 0.46,
+   "change": 0.55,
    "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
    "source": "CNBC",
@@ -220,7 +348,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 1.32,
+   "change": 1.31,
    "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
    "summary": "The company came under fire when it announced it would turn off AI tools by default on school accounts.",
    "source": "CNBC",
@@ -286,7 +414,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
    "source": "CNBC",
@@ -302,7 +430,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 1.32,
+   "change": 1.31,
    "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
    "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
    "source": "CNBC",
@@ -334,7 +462,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.67,
+   "change": -2.78,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -351,7 +479,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GM",
    "name": "General Motors",
-   "change": 2.27,
+   "change": 2.05,
    "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
    "summary": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
    "source": "CNBC",
@@ -432,7 +560,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.61,
+   "change": -0.34,
    "headline": "Apple announces $8.5 billion deal with Micron for memory",
    "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
    "source": "CNBC",
@@ -512,7 +640,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
    "summary": "Here are Wednesday's biggest calls on Wall Street.",
    "source": "CNBC",
@@ -524,11 +652,27 @@ window.TA_FEED = {
    "quote": "NVDA"
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-16T13:44:09Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.04,
+   "change": -3.82,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -561,7 +705,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.67,
+   "change": -2.78,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -578,7 +722,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.61,
+   "change": -0.34,
    "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
    "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
    "source": "CNBC",
@@ -594,7 +738,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 3.34,
+   "change": 3.07,
    "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
    "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
    "source": "CNBC",
@@ -610,7 +754,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "Stocks making the biggest moves premarket: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -773,7 +917,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.67,
+   "change": -2.78,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -806,7 +950,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.67,
+   "change": -2.78,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -889,7 +1033,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
    "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
    "source": "CNBC",
@@ -953,7 +1097,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.78,
+   "change": -1.59,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -1018,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.04,
+   "change": -3.82,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -1083,7 +1227,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
    "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
    "source": "CNBC",
@@ -1147,7 +1291,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.53,
+   "change": 3.4,
    "headline": "Nvidia shares plunge to $119. Have they become too cheap to ignore?",
    "summary": "Nvidia now trades on seven times forward earnings, a multiple typically reserved for declining legacy businesses.",
    "source": "Motley Fool Australia",
@@ -1157,150 +1301,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "published": "2026-12-16T00:06:07Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/down-11-in-a-month-should-i-buy-or-avoid-woolworths-shares/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -1.01,
-   "headline": "Down 11% in a month: Should I buy or avoid Woolworths shares?",
-   "summary": "My biggest concern is what happens after the supermarket giant gets its systems back online.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/down-11-in-a-month-should-i-buy-or-avoid-woolworths-shares/",
-   "published": "2026-12-15T23:45:10Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/are-zip-shares-a-better-buy-than-westpac/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": -3.62,
-   "headline": "Are Zip shares a better buy than Westpac?",
-   "summary": "One offers fully franked dividends, while the other has considerably stronger growth prospects.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/are-zip-shares-a-better-buy-than-westpac/",
-   "published": "2026-12-15T23:31:47Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-   "type": "stock",
-   "ticker": "SBUX",
-   "name": "Starbucks",
-   "change": -1.98,
-   "headline": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-   "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-   "published": "2026-12-15T23:30:07Z",
-   "tags": [
-    "SBUX"
-   ],
-   "quote": "SBUX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/5000-to-invest-apa-and-these-2-other-asx-dividend-shares-have-15-years-of-payout-growth/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "$5,000 to invest? APA and these 2 other ASX dividend shares have 15 years of payout growth",
-   "summary": "If you’re after long-term passive income, these ASX shares should be at the top of your list.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/5000-to-invest-apa-and-these-2-other-asx-dividend-shares-have-15-years-of-payout-growth/",
-   "published": "2026-12-15T23:29:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What the Uncle Nearest case teaches founders about telling investors the truth",
-   "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-   "published": "2026-12-15T23:05:19Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "New York becomes second U.S. city to ban personalized pricing",
-   "summary": "New York City banned companies from using personal information to set different prices for different shoppers on Monday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
-   "published": "2026-12-15T22:58:33Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/could-the-nextdc-share-price-climb-to-15/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 0.4,
-   "headline": "Could the NextDC share price climb to $15?",
-   "summary": "This data centre operator has been on a wild ride. Could it go higher?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/could-the-nextdc-share-price-climb-to-15/",
-   "published": "2026-12-15T22:54:44Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/is-collins-foods-a-rare-buying-opportunity-and-one-of-australias-top-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Is Collins Foods a rare buying opportunity and one of Australia's top shares?",
-   "summary": "I think this stock can deliver tasty returns.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/is-collins-foods-a-rare-buying-opportunity-and-one-of-australias-top-shares/",
-   "published": "2026-12-15T22:54:34Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
