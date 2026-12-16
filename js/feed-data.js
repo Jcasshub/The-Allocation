@@ -2,10 +2,123 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T11:47:45Z",
+ "updated": "2026-12-16T12:54:32Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "type": "stock",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": -0.21,
+   "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "published": "2026-12-16T12:48:14Z",
+   "tags": [
+    "META"
+   ],
+   "quote": "META"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -3.56,
+   "headline": "Stocks making the biggest moves premarket: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-16T12:45:51Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
+   "summary": "Barclays lifted Caterpillar to overweight and cut its target to $625, citing a stronger case for its mining and construction equipment businesses.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+   "published": "2026-12-16T12:39:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "summary": "AstraZeneca is betting up to $11 billion on Rhythm’s drugs for rare forms of obesity, a far smaller market than the one driving today’s boom in GLP-1 drugs.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "published": "2026-12-16T12:35:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "The mortgage market is 'frozen,' says MBA economist",
+   "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "published": "2026-12-16T12:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "published": "2026-12-16T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
+   "summary": "The Procter & Gamble company is poised to continue leveraging AI in 2027 to improve its revenue, which should benefit its stock, per Piper Sandler.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
+   "published": "2026-12-16T11:49:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
    "type": "markets",
@@ -77,7 +190,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.23,
+   "change": -3.76,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -110,7 +223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.23,
+   "change": -3.76,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -257,7 +370,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": -1.56,
+   "change": -1.55,
    "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
    "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
    "source": "Motley Fool Australia",
@@ -322,7 +435,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.84,
+   "change": -2.08,
    "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
    "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
    "source": "Cointelegraph",
@@ -691,7 +804,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.23,
+   "change": -3.76,
    "headline": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "source": "Cointelegraph",
@@ -917,7 +1030,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.84,
+   "change": -2.08,
    "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
    "source": "Cointelegraph",
@@ -1000,7 +1113,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.23,
+   "change": -3.76,
    "headline": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
    "source": "Cointelegraph",
@@ -1187,119 +1300,6 @@ window.TA_FEED = {
    "published": "2026-12-15T14:43:24Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "change": 9.86,
-   "headline": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-   "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-15T14:41:53Z",
-   "tags": [
-    "ORCL"
-   ],
-   "quote": "ORCL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-   "type": "stock",
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "change": -1.36,
-   "headline": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
-   "summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-   "published": "2026-12-15T14:37:09Z",
-   "tags": [
-    "MS"
-   ],
-   "quote": "MS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-   "summary": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "published": "2026-12-15T14:34:41Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're buying more of a newer position as the market enters oversold territory",
-   "summary": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
-   "published": "2026-12-15T14:27:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "published": "2026-12-15T14:20:51Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-   "summary": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
-   "published": "2026-12-15T13:30:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-   "summary": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading",
-   "published": "2026-12-15T13:17:47Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
