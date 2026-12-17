@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T08:53:57Z",
+ "updated": "2026-12-17T09:50:27Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
+   "published": "2026-12-17T09:26:02Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "type": "markets",
@@ -45,7 +61,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.74,
+   "change": 2.71,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -677,7 +693,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.6,
+   "change": 1.75,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -822,7 +838,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.74,
+   "change": 2.71,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1127,7 +1143,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.74,
+   "change": 2.71,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1284,22 +1300,6 @@ window.TA_FEED = {
     "GOOGL"
    ],
    "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-   "published": "2026-12-16T16:27:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
