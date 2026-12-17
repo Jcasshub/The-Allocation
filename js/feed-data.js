@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T09:50:27Z",
+ "updated": "2026-12-17T10:45:18Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "published": "2026-12-17T10:12:39Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 3.4,
+   "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+   "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+   "published": "2026-12-17T10:00:01Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
   {
    "id": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
    "type": "crypto",
@@ -61,7 +93,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.71,
+   "change": 4.15,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -693,7 +725,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.75,
+   "change": 1.59,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -838,7 +870,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.71,
+   "change": 4.15,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1143,7 +1175,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.71,
+   "change": 4.15,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1268,38 +1300,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "published": "2026-12-16T16:57:30Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": 1.31,
-   "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "published": "2026-12-16T16:39:42Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
   }
  ]
 };
