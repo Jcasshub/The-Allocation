@@ -2,10 +2,139 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T21:40:49Z",
+ "updated": "2026-12-17T22:38:17Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "type": "stock",
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "change": 1.48,
+   "headline": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "published": "2026-12-17T22:36:17Z",
+   "tags": [
+    "NFLX"
+   ],
+   "quote": "NFLX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/im-50-if-i-was-starting-my-asx-share-portfolio-again-heres-what-id-buy/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "I'm 50. If I were starting my ASX share portfolio again, here's what I'd buy",
+   "summary": "Early on, I was hindered by short-term thinking.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/im-50-if-i-was-starting-my-asx-share-portfolio-again-heres-what-id-buy/",
+   "published": "2026-12-17T22:22:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/5000-buys-2577-shares-in-an-impressively-reliable-asx-dividend-stock/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "$5,000 buys 2,577 shares in an impressively reliable ASX dividend stock",
+   "summary": "This ASX dividend stock is a strong contender for being a top option for passive income.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/5000-buys-2577-shares-in-an-impressively-reliable-asx-dividend-stock/",
+   "published": "2026-12-17T22:21:40Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/how-to-position-your-portfolio-to-be-hack-resistant-with-asx-etfs/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "How to position your portfolio to be hack-resistant with ASX ETFs",
+   "summary": "Taking a position in major US technology companies might be worth looking into.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/how-to-position-your-portfolio-to-be-hack-resistant-with-asx-etfs/",
+   "published": "2026-12-17T22:04:59Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
+   "summary": "Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
+   "published": "2026-12-17T22:04:18Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+   "published": "2026-12-17T22:02:28Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/an-11-yielding-asx-retirement-stock-to-consider-which-pays-its-investors-every-month/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "An 11% yielding ASX retirement stock to consider, which pays its investors every month",
+   "summary": "Do you have this ASX stock in your portfolio?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/an-11-yielding-asx-retirement-stock-to-consider-which-pays-its-investors-every-month/",
+   "published": "2026-12-17T21:55:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": 7.28,
+   "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+   "published": "2026-12-17T21:44:08Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
    "type": "stock",
@@ -157,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 10.15,
+   "change": 8.63,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -267,11 +396,28 @@ window.TA_FEED = {
    "quote": "COL.AX"
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "The 'demoralising' reality of Australia's competitive jobs market",
+   "summary": "What is it like to be unemployed right now? More than 100 readers told us about the \"soul-sucking\" reality of searching for a job.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+   "published": "2026-12-17T18:00:00Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.17,
+   "change": 3.51,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -789,7 +935,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 6.94,
+   "change": 5.21,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -936,7 +1082,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.17,
+   "change": 3.51,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -1156,153 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Craft rum makers out to shed rowdy reputation and target whisky market",
-   "summary": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
-   "published": "2026-12-17T04:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "More bad news for retail workers with further David Jones stores to close",
-   "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia. The workers' union believes this puts another 510 retail jobs on the chopping block.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-   "published": "2026-12-17T03:52:52Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
-   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "published": "2026-12-17T03:34:14Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/could-aristocrat-leisure-be-one-of-the-asxs-best-long-term-compounders/",
-   "type": "stock",
-   "ticker": "ALL",
-   "name": "Aristocrat Leisure",
-   "change": 0.99,
-   "headline": "Could Aristocrat Leisure be one of the ASX's best long-term compounders?",
-   "summary": "I've been looking at what another decade of earnings growth could mean for shareholders.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/could-aristocrat-leisure-be-one-of-the-asxs-best-long-term-compounders/",
-   "published": "2026-12-17T03:29:39Z",
-   "tags": [
-    "ALL"
-   ],
-   "quote": "ALL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/2-compelling-asx-shares-with-dividend-yields-above-10-2/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 compelling ASX shares with dividend yields above 10%",
-   "summary": "These stocks can provide investors with a huge source of income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/2-compelling-asx-shares-with-dividend-yields-above-10-2/",
-   "published": "2026-12-17T03:12:21Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Prawn prices rise as trawlers face challenging year",
-   "summary": "East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056",
-   "published": "2026-12-17T03:11:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/did-todays-surprise-employment-data-just-lock-in-higher-for-longer-interest-rates/",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Did today's surprise employment data just lock in higher-for-longer interest rates?",
-   "summary": "Today's jobs data has added another twist for the RBA to ponder at its next meeting.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/did-todays-surprise-employment-data-just-lock-in-higher-for-longer-interest-rates/",
-   "published": "2026-12-17T03:09:05Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/will-the-wisetech-share-price-ever-return-to-its-record-high-of-141/",
-   "type": "stock",
-   "ticker": "WTC",
-   "name": "WiseTech Global",
-   "change": 2.19,
-   "headline": "Will the WiseTech share price ever return to its record high of $141?",
-   "summary": "I think there is a credible path back to these levels, but a lot would need to go right.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/will-the-wisetech-share-price-ever-return-to-its-record-high-of-141/",
-   "published": "2026-12-17T02:58:32Z",
-   "tags": [
-    "WTC"
-   ],
-   "quote": "WTC.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/down-40-over-3-months-are-paladin-energy-shares-too-cheap-to-ignore/",
-   "type": "stock",
-   "ticker": "PDN",
-   "name": "Paladin Energy",
-   "change": -0.93,
-   "headline": "Down 40% over 3 months, are Paladin Energy shares too cheap to ignore?",
-   "summary": "Opinions are divided as to whether the shares are a good buy.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/down-40-over-3-months-are-paladin-energy-shares-too-cheap-to-ignore/",
-   "published": "2026-12-17T02:42:31Z",
-   "tags": [
-    "PDN"
-   ],
-   "quote": "PDN.AX"
   }
  ]
 };
