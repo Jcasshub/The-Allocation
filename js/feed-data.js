@@ -2,10 +2,106 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T16:44:43Z",
+ "updated": "2026-12-17T17:38:13Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": 4.66,
+   "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+   "published": "2026-12-17T17:32:09Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "published": "2026-12-17T17:15:05Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto lobby resets Washington strategy as Democrats take Congress",
+   "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
+   "published": "2026-12-17T17:12:06Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": 2.86,
+   "headline": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
+   "summary": "Microsoft and Meta Platforms were recommended by the bank, while chipmaker Broadcom also made a list of top picks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+   "published": "2026-12-17T17:09:26Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+   "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+   "published": "2026-12-17T17:08:07Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "type": "stock",
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": 0.97,
+   "headline": "Nike is set to report earnings after the bell. Here's what to expect",
+   "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "published": "2026-12-17T17:00:01Z",
+   "tags": [
+    "NKE"
+   ],
+   "quote": "NKE"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
    "type": "markets",
@@ -60,7 +156,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.65,
+   "change": 2.86,
    "headline": "JPMorgan says banks are trading like there’s a recession coming",
    "summary": "Worries about a slowdown are growing, but JPMorgan argues that \"markets likely already price in a high probability of recession.\"",
    "source": "CNBC",
@@ -109,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.65,
+   "change": 2.86,
    "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
    "source": "CNBC",
@@ -189,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 10.27,
+   "change": 10.23,
    "headline": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
    "summary": "Here are the biggest calls on Wall Street on Thursday.",
    "source": "CNBC",
@@ -237,7 +333,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.65,
+   "change": 2.86,
    "headline": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
    "summary": "Wells Fargo is likely to gain ground, even as a combination of macroeconomic and AI-linked concerns continue to weigh on bank stocks, according to JPMorgan.",
    "source": "CNBC",
@@ -253,7 +349,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 0.07,
+   "change": -0.09,
    "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
    "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
    "source": "CNBC",
@@ -269,7 +365,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 5.41,
+   "change": 6.14,
    "headline": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -285,7 +381,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 10.27,
+   "change": 10.23,
    "headline": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
    "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
    "source": "CNBC",
@@ -350,7 +446,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": 3.84,
+   "change": 3.85,
    "headline": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
    "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
    "source": "CNBC",
@@ -416,7 +512,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 7.21,
+   "change": 9.13,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -449,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 3.32,
+   "change": 3.65,
    "headline": "New York City Council votes on delivery bill Amazon has fought for months",
    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
    "source": "CNBC",
@@ -497,7 +593,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 10.27,
+   "change": 10.23,
    "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
    "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
    "source": "CNBC",
@@ -563,7 +659,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.99,
+   "change": 7.82,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -580,7 +676,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": 1.84,
+   "change": 2.09,
    "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
    "source": "CNBC",
@@ -1017,7 +1113,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 4.63,
+   "change": 4.22,
    "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
    "source": "CNBC",
@@ -1066,7 +1162,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": 1.59,
+   "change": 0.9,
    "headline": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
    "source": "CNBC",
@@ -1195,7 +1291,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.59,
+   "change": 1.98,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -1206,102 +1302,6 @@ window.TA_FEED = {
     "Metals"
    ],
    "quote": "GC=F"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-   "summary": "A rebound in tech shares lifted the major averages on Wednesday, and the S&P 500 managed to cling to its year-to-date advance.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "published": "2026-12-16T23:45:38Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/why-newmont-shares-are-on-my-christmas-wish-list/",
-   "type": "stock",
-   "ticker": "NEM",
-   "name": "Newmont",
-   "change": 0.64,
-   "headline": "Why Newmont shares are on my Christmas wish list",
-   "summary": "There are a few reasons why I'd be happy to find this ASX gold share under my Christmas tree.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/why-newmont-shares-are-on-my-christmas-wish-list/",
-   "published": "2026-12-16T23:37:37Z",
-   "tags": [
-    "NEM"
-   ],
-   "quote": "NEM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "type": "stock",
-   "ticker": "TSM",
-   "name": "TSMC",
-   "change": 6.02,
-   "headline": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "published": "2026-12-16T23:18:14Z",
-   "tags": [
-    "TSM"
-   ],
-   "quote": "TSM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-   "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "published": "2026-12-16T23:14:02Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/life360-and-judo-bank-shares-tipped-by-brokers-to-climb-84-to-86-higher/",
-   "type": "stock",
-   "ticker": "360",
-   "name": "Life360",
-   "change": 0.93,
-   "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
-   "summary": "I see strong potential ahead for both these ASX shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/life360-and-judo-bank-shares-tipped-by-brokers-to-climb-84-to-86-higher/",
-   "published": "2026-12-16T22:56:16Z",
-   "tags": [
-    "360"
-   ],
-   "quote": "360.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/how-long-would-it-take-for-bhp-shares-to-pay-back-your-entire-investment-in-dividends/",
-   "type": "stock",
-   "ticker": "BHP",
-   "name": "BHP Group",
-   "change": 1.62,
-   "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
-   "summary": "Let's see how long it would take to make your investment back.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/how-long-would-it-take-for-bhp-shares-to-pay-back-your-entire-investment-in-dividends/",
-   "published": "2026-12-16T22:35:15Z",
-   "tags": [
-    "BHP"
-   ],
-   "quote": "BHP.AX"
   }
  ]
 };
