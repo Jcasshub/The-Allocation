@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T04:47:54Z",
+ "updated": "2026-12-17T05:45:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Chinese state-owned grain company fined for illegal Australian wheat trading",
+   "summary": "Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
+   "published": "2026-12-17T05:34:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+   "published": "2026-12-17T05:14:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "published": "2026-12-17T05:07:40Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Shaires CEO says AI could create a $100 trillion company within five years",
+   "summary": "Shaires CEO Vick Seth joins Arjun Kharpal to discuss the outlook for AI investing in 2027. They explore whether the AI supercycle can continue, risks around data-centre financing, Nvidia’s role in the ecosystem, China’s AI ambitions and the next big opportunities in technology.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
+   "published": "2026-12-17T05:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Shop workers stunned as thieves walk out with $1k worth of perfume",
+   "summary": "The pair could be seen openly filling up bags of perfume right in front of staff.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
+   "published": "2026-12-17T04:46:07Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
    "type": "markets",
@@ -108,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ALL",
    "name": "Aristocrat Leisure",
-   "change": 1.29,
+   "change": 0.99,
    "headline": "Could Aristocrat Leisure be one of the ASX's best long-term compounders?",
    "summary": "I've been looking at what another decade of earnings growth could mean for shareholders.",
    "source": "Motley Fool Australia",
@@ -173,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.38,
+   "change": 2.19,
    "headline": "Will the WiseTech share price ever return to its record high of $141?",
    "summary": "I think there is a credible path back to these levels, but a lot would need to go right.",
    "source": "Motley Fool Australia",
@@ -189,7 +269,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PDN",
    "name": "Paladin Energy",
-   "change": -0.47,
+   "change": -0.93,
    "headline": "Down 40% over 3 months, are Paladin Energy shares too cheap to ignore?",
    "summary": "Opinions are divided as to whether the shares are a good buy.",
    "source": "Motley Fool Australia",
@@ -221,7 +301,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MPL",
    "name": "Medibank",
-   "change": -0.38,
+   "change": 0.38,
    "headline": "Should I buy Medibank Private shares for a retirement portfolio?",
    "summary": "I can see several reasons why shareholders could be receiving more passive income a decade from now.",
    "source": "Motley Fool Australia",
@@ -237,7 +317,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.43,
+   "change": -3.87,
    "headline": "Christmas without Woolworths Online: How big a blow could this be for earnings?",
    "summary": "The latest announcement makes it difficult to see how the company's earnings will escape another major hit.",
    "source": "Motley Fool Australia",
@@ -383,7 +463,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 1.23,
+   "change": 0.49,
    "headline": "What red flags just made AMP's Chief Economist predict a 2027 recession?",
    "summary": "What did Shane Oliver spot in the Australian economy that prompted him to revise his forecast?",
    "source": "Motley Fool Australia",
@@ -399,7 +479,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -1.16,
+   "change": -1.49,
    "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
    "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
    "source": "Motley Fool Australia",
@@ -415,7 +495,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.08,
+   "change": -0.33,
    "headline": "ANZ shareholders are about to receive their final dividend of 2026",
    "summary": "Pay day is coming for shareholders of the big four bank.",
    "source": "Motley Fool Australia",
@@ -464,7 +544,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.64,
+   "change": 1.54,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -545,7 +625,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.96,
+   "change": 0.93,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -561,7 +641,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.64,
+   "change": 1.62,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -577,7 +657,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.43,
+   "change": -3.87,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -609,7 +689,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.43,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -738,7 +818,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.43,
+   "change": -3.87,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -914,7 +994,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.43,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1093,7 +1173,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.43,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -1215,86 +1295,6 @@ window.TA_FEED = {
    "published": "2026-12-16T14:49:47Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
-   "summary": "Cyber risk topped Deutsche Bank’s 2027 markets survey at 55.2%, up from 7% a year earlier and just ahead of tech valuation and AI fears.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
-   "published": "2026-12-16T14:49:21Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-   "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-   "published": "2026-12-16T14:45:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-   "summary": "Futures are largely in the green this morning. Will it hold? Will we finally see some conviction?",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "published": "2026-12-16T14:06:20Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
-   "summary": "Here are Wednesday's biggest calls on Wall Street.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/wall-street-stocks-by-analyst-calls-like-nvidia.html",
-   "published": "2026-12-16T13:45:03Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-16T13:44:09Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
