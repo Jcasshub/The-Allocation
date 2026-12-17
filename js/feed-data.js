@@ -2,10 +2,77 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T07:59:34Z",
+ "updated": "2026-12-17T08:53:57Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy to focus more on exports, diversifying it from one led largely by domestic consumption.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "published": "2026-12-17T08:42:43Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Controversial Whalers Way rocket site on Eyre Peninsula set for take-off",
+   "summary": "Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
+   "published": "2026-12-17T08:20:26Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 1.74,
+   "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "published": "2026-12-17T08:17:35Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "type": "stock",
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "change": 0.18,
+   "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "published": "2026-12-17T08:01:06Z",
+   "tags": [
+    "XOM"
+   ],
+   "quote": "XOM"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
    "type": "markets",
@@ -610,7 +677,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.72,
+   "change": 1.6,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -755,7 +822,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.5,
+   "change": 1.74,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1060,7 +1127,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.5,
+   "change": 1.74,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1230,72 +1297,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
    "published": "2026-12-16T16:27:45Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.5,
-   "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
-   "published": "2026-12-16T16:24:15Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "type": "stock",
-   "ticker": "GM",
-   "name": "General Motors",
-   "change": 2.05,
-   "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "summary": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "published": "2026-12-16T16:05:33Z",
-   "tags": [
-    "GM"
-   ],
-   "quote": "GM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
-   "summary": "Wolfe Research says this year’s beaten down small- and mid-cap stocks could stage a seasonal rebound as tax-loss selling fades.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/buy-these-underperforming-dogs-for-a-new-year-bounce-trade-says-wolfe-research.html",
-   "published": "2026-12-16T16:01:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-   "published": "2026-12-16T15:27:07Z",
-   "tags": [
-    "Rates",
     "Markets"
    ],
    "quote": null
