@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T05:45:21Z",
+ "updated": "2026-12-17T06:57:45Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "published": "2026-12-17T06:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-17T06:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+   "summary": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "published": "2026-12-17T05:41:55Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
    "type": "markets",
@@ -162,6 +211,23 @@ window.TA_FEED = {
    "url": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
    "published": "2026-12-17T04:00:00Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "More bad news for retail workers with further David Jones stores to close",
+   "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia. The workers' union believes this puts another 510 retail jobs on the chopping block.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+   "published": "2026-12-17T03:52:52Z",
+   "tags": [
+    "Economy",
     "Markets"
    ],
    "quote": null
@@ -544,7 +610,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.54,
+   "change": 1.75,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -689,7 +755,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 1.71,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -994,7 +1060,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 1.71,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1173,7 +1239,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.43,
+   "change": 1.71,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -1230,70 +1296,6 @@ window.TA_FEED = {
    "published": "2026-12-16T15:27:07Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-   "published": "2026-12-16T15:20:25Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Property Play: Major technology partnership announced to make buildings healthier",
-   "summary": "The International WELL Building Institute, or IWBI, just announced a new partnership with 50 technology and testing companies to help make spaces healthier.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
-   "published": "2026-12-16T15:14:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -0.34,
-   "headline": "Apple announces $8.5 billion deal with Micron for memory",
-   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "published": "2026-12-16T14:51:32Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Supreme Court to hear Trump appeal in $83M E. Jean Carroll case",
-   "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "published": "2026-12-16T14:49:47Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
