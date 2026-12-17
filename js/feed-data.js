@@ -2,10 +2,205 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-16T23:36:33Z",
+ "updated": "2026-12-17T00:57:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
+   "summary": "Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+   "published": "2026-12-17T00:49:42Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+   "type": "stock",
+   "ticker": "BA",
+   "name": "Boeing",
+   "change": 0.23,
+   "headline": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+   "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+   "published": "2026-12-17T00:47:18Z",
+   "tags": [
+    "BA"
+   ],
+   "quote": "BA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "SEC staff says certain DeFi lending activities don’t require registration",
+   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+   "published": "2026-12-17T00:44:15Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/could-50000-invested-in-asx-dividend-shares-eventually-pay-your-annual-grocery-bill/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Could $50,000 invested in ASX dividend shares eventually pay your annual grocery bill?",
+   "summary": "Having your investments pay for your shopping bill would be very welcome.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/could-50000-invested-in-asx-dividend-shares-eventually-pay-your-annual-grocery-bill/",
+   "published": "2026-12-17T00:42:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/what-red-flags-just-made-amps-chief-economist-predict-a-2027-recession/",
+   "type": "stock",
+   "ticker": "AMP",
+   "name": "AMP",
+   "change": 0.25,
+   "headline": "What red flags just made AMP's Chief Economist predict a 2027 recession?",
+   "summary": "What did Shane Oliver spot in the Australian economy that prompted him to revise his forecast?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/what-red-flags-just-made-amps-chief-economist-predict-a-2027-recession/",
+   "published": "2026-12-17T00:37:09Z",
+   "tags": [
+    "AMP"
+   ],
+   "quote": "AMP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/nab-has-just-paid-its-dividend-how-much-income-could-1000-shares-have-generated/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": 0.29,
+   "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
+   "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/nab-has-just-paid-its-dividend-how-much-income-could-1000-shares-have-generated/",
+   "published": "2026-12-17T00:31:13Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/anz-shareholders-are-about-to-receive-their-final-dividend-of-2026/",
+   "type": "stock",
+   "ticker": "ANZ",
+   "name": "ANZ",
+   "change": 0.05,
+   "headline": "ANZ shareholders are about to receive their final dividend of 2026",
+   "summary": "Pay day is coming for shareholders of the big four bank.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/anz-shareholders-are-about-to-receive-their-final-dividend-of-2026/",
+   "published": "2026-12-17T00:10:19Z",
+   "tags": [
+    "ANZ"
+   ],
+   "quote": "ANZ.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-17T00:01:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Robinhood joins crypto firms seeking US national bank charters",
+   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+   "published": "2026-12-16T23:54:23Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": 1.1,
+   "headline": "Couple loses court battle against Victoria's largest gold mine",
+   "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012",
+   "published": "2026-12-16T23:46:43Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "A rebound in tech shares lifted the major averages on Wednesday, and the S&P 500 managed to cling to its year-to-date advance.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-16T23:45:38Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/why-newmont-shares-are-on-my-christmas-wish-list/",
+   "type": "stock",
+   "ticker": "NEM",
+   "name": "Newmont",
+   "change": -0.18,
+   "headline": "Why Newmont shares are on my Christmas wish list",
+   "summary": "There are a few reasons why I'd be happy to find this ASX gold share under my Christmas tree.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/why-newmont-shares-are-on-my-christmas-wish-list/",
+   "published": "2026-12-16T23:37:37Z",
+   "tags": [
+    "NEM"
+   ],
+   "quote": "NEM"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
    "type": "stock",
@@ -43,7 +238,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": -0.41,
+   "change": 0.03,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -59,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 0.83,
+   "change": 0.58,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -75,7 +270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -2.42,
+   "change": -2.53,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -107,7 +302,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -236,7 +431,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -2.42,
+   "change": -2.53,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -412,7 +607,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -591,7 +786,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -801,7 +996,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.98,
+   "change": -1.17,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -834,7 +1029,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -1046,7 +1241,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "source": "Cointelegraph",
@@ -1063,7 +1258,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -2.42,
+   "change": -2.53,
    "headline": "Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online",
    "summary": "Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.",
    "source": "ABC News",
@@ -1079,7 +1274,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.78,
+   "change": 0.09,
    "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "source": "Cointelegraph",
@@ -1103,202 +1298,6 @@ window.TA_FEED = {
    "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
    "published": "2026-12-16T08:07:29Z",
    "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-   "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "published": "2026-12-16T07:34:44Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Super industry's half-a-billion-dollar marketing spending spree",
-   "summary": "The annual listing showing how much members money superannuation funds outlay to spruik their schemes.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360",
-   "published": "2026-12-16T06:22:57Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals",
-   "published": "2026-12-16T04:32:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "published": "2026-12-16T04:13:32Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/westpac-shares-fall-5-to-fresh-52-week-low-today-is-it-time-to-buy-in-the-dip/",
-   "type": "stock",
-   "ticker": "WBC",
-   "name": "Westpac",
-   "change": 0.64,
-   "headline": "Westpac shares fall 5% to fresh 52-week low today: Is it time to buy in the dip?",
-   "summary": "Here's the latest out of the ASX banking giant.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/westpac-shares-fall-5-to-fresh-52-week-low-today-is-it-time-to-buy-in-the-dip/",
-   "published": "2026-12-16T03:50:25Z",
-   "tags": [
-    "WBC"
-   ],
-   "quote": "WBC.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "summary": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
-   "published": "2026-12-16T03:29:45Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/why-are-viva-energy-shares-sinking-16-today/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why are Viva Energy shares sinking 16% today?",
-   "summary": "Find out why investors are selling up their shares in the ASX energy stock.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/why-are-viva-energy-shares-sinking-16-today/",
-   "published": "2026-12-16T02:58:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/rba-dumps-half-its-gold-should-asx-gold-investors-worry/",
-   "type": "metal",
-   "ticker": "XAU",
-   "name": "Gold",
-   "change": 1.41,
-   "headline": "RBA dumps half its gold. Should ASX gold investors worry?",
-   "summary": "It's always notable whenever a major institution offloads half its holding in an asset it’s owned for three decades.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/rba-dumps-half-its-gold-should-asx-gold-investors-worry/",
-   "published": "2026-12-16T02:45:23Z",
-   "tags": [
-    "Gold",
-    "Metals"
-   ],
-   "quote": "GC=F"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/how-much-could-100000-invested-in-cba-shares-generate-in-dividends-over-20-years/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 0.95,
-   "headline": "How much could $100,000 invested in CBA shares generate in dividends over 20 years?",
-   "summary": "Investors could recover a sizeable portion of their original investment through dividends alone.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/how-much-could-100000-invested-in-cba-shares-generate-in-dividends-over-20-years/",
-   "published": "2026-12-16T02:36:40Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/16/why-l1-long-short-fund-is-my-second-biggest-asx-shareholding/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why L1 Long Short Fund is my second-biggest ASX shareholding",
-   "summary": "This is why I’m bullish on this impressive stock.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/16/why-l1-long-short-fund-is-my-second-biggest-asx-shareholding/",
-   "published": "2026-12-16T02:14:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-   "summary": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-   "published": "2026-12-16T01:58:30Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.98,
-   "headline": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
-   "published": "2026-12-16T01:55:33Z",
-   "tags": [
-    "ETH",
     "Crypto"
    ],
    "quote": null
