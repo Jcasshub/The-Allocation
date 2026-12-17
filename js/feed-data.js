@@ -2,16 +2,114 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T02:48:32Z",
+ "updated": "2026-12-17T03:42:38Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "published": "2026-12-17T03:34:14Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/could-aristocrat-leisure-be-one-of-the-asxs-best-long-term-compounders/",
+   "type": "stock",
+   "ticker": "ALL",
+   "name": "Aristocrat Leisure",
+   "change": 1.2,
+   "headline": "Could Aristocrat Leisure be one of the ASX's best long-term compounders?",
+   "summary": "I've been looking at what another decade of earnings growth could mean for shareholders.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/could-aristocrat-leisure-be-one-of-the-asxs-best-long-term-compounders/",
+   "published": "2026-12-17T03:29:39Z",
+   "tags": [
+    "ALL"
+   ],
+   "quote": "ALL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/2-compelling-asx-shares-with-dividend-yields-above-10-2/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 compelling ASX shares with dividend yields above 10%",
+   "summary": "These stocks can provide investors with a huge source of income.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/2-compelling-asx-shares-with-dividend-yields-above-10-2/",
+   "published": "2026-12-17T03:12:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Prawn prices rise as trawlers face challenging year",
+   "summary": "East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056",
+   "published": "2026-12-17T03:11:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/did-todays-surprise-employment-data-just-lock-in-higher-for-longer-interest-rates/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Did today's surprise employment data just lock in higher-for-longer interest rates?",
+   "summary": "Today's jobs data has added another twist for the RBA to ponder at its next meeting.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/did-todays-surprise-employment-data-just-lock-in-higher-for-longer-interest-rates/",
+   "published": "2026-12-17T03:09:05Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/will-the-wisetech-share-price-ever-return-to-its-record-high-of-141/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": 1.55,
+   "headline": "Will the WiseTech share price ever return to its record high of $141?",
+   "summary": "I think there is a credible path back to these levels, but a lot would need to go right.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/will-the-wisetech-share-price-ever-return-to-its-record-high-of-141/",
+   "published": "2026-12-17T02:58:32Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/17/down-40-over-3-months-are-paladin-energy-shares-too-cheap-to-ignore/",
    "type": "stock",
    "ticker": "PDN",
    "name": "Paladin Energy",
-   "change": 0.0,
+   "change": -0.53,
    "headline": "Down 40% over 3 months, are Paladin Energy shares too cheap to ignore?",
    "summary": "Opinions are divided as to whether the shares are a good buy.",
    "source": "Motley Fool Australia",
@@ -59,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.86,
+   "change": -3.56,
    "headline": "Christmas without Woolworths Online: How big a blow could this be for earnings?",
    "summary": "The latest announcement makes it difficult to see how the company's earnings will escape another major hit.",
    "source": "Motley Fool Australia",
@@ -221,7 +319,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -0.26,
+   "change": -1.43,
    "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
    "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
    "source": "Motley Fool Australia",
@@ -237,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.07,
+   "change": -0.15,
    "headline": "ANZ shareholders are about to receive their final dividend of 2026",
    "summary": "Pay day is coming for shareholders of the big four bank.",
    "source": "Motley Fool Australia",
@@ -286,7 +384,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.67,
+   "change": 1.6,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -367,7 +465,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.82,
+   "change": 0.77,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -383,7 +481,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.28,
+   "change": 1.6,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -399,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.86,
+   "change": -3.56,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -431,7 +529,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": 0.71,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -560,7 +658,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.86,
+   "change": -3.56,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -736,7 +834,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": 0.71,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -915,7 +1013,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": 0.71,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -1125,7 +1223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.56,
+   "change": -0.15,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -1158,7 +1256,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": 0.71,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -1201,103 +1299,6 @@ window.TA_FEED = {
     "META"
    ],
    "quote": "META"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.4,
-   "headline": "Stocks making the biggest moves premarket: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-16T12:45:51Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
-   "summary": "Barclays lifted Caterpillar to overweight and cut its target to $625, citing a stronger case for its mining and construction equipment businesses.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
-   "published": "2026-12-16T12:39:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-   "summary": "AstraZeneca is betting up to $11 billion on Rhythm’s drugs for rare forms of obesity, a far smaller market than the one driving today’s boom in GLP-1 drugs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
-   "published": "2026-12-16T12:35:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "The mortgage market is 'frozen,' says MBA economist",
-   "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-   "published": "2026-12-16T12:00:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "published": "2026-12-16T12:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
-   "summary": "The Procter & Gamble company is poised to continue leveraging AI in 2027 to improve its revenue, which should benefit its stock, per Piper Sandler.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
-   "published": "2026-12-16T11:49:06Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
