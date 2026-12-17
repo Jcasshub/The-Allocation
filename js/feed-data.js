@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T01:54:26Z",
+ "updated": "2026-12-17T02:48:32Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/17/down-40-over-3-months-are-paladin-energy-shares-too-cheap-to-ignore/",
+   "type": "stock",
+   "ticker": "PDN",
+   "name": "Paladin Energy",
+   "change": 0.0,
+   "headline": "Down 40% over 3 months, are Paladin Energy shares too cheap to ignore?",
+   "summary": "Opinions are divided as to whether the shares are a good buy.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/down-40-over-3-months-are-paladin-energy-shares-too-cheap-to-ignore/",
+   "published": "2026-12-17T02:42:31Z",
+   "tags": [
+    "PDN"
+   ],
+   "quote": "PDN.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
+   "summary": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
+   "published": "2026-12-17T02:39:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/should-i-buy-medibank-private-shares-for-a-retirement-portfolio/",
+   "type": "stock",
+   "ticker": "MPL",
+   "name": "Medibank",
+   "change": -0.19,
+   "headline": "Should I buy Medibank Private shares for a retirement portfolio?",
+   "summary": "I can see several reasons why shareholders could be receiving more passive income a decade from now.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/should-i-buy-medibank-private-shares-for-a-retirement-portfolio/",
+   "published": "2026-12-17T02:33:55Z",
+   "tags": [
+    "MPL"
+   ],
+   "quote": "MPL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/christmas-without-woolworths-online-how-big-a-blow-could-this-be-for-earnings/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": -3.86,
+   "headline": "Christmas without Woolworths Online: How big a blow could this be for earnings?",
+   "summary": "The latest announcement makes it difficult to see how the company's earnings will escape another major hit.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/christmas-without-woolworths-online-how-big-a-blow-could-this-be-for-earnings/",
+   "published": "2026-12-17T02:26:59Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/17/my-daughter-just-turned-18-here-are-the-3-asx-shares-id-want-her-to-own/",
    "type": "markets",
@@ -141,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 0.74,
+   "change": 0.98,
    "headline": "What red flags just made AMP's Chief Economist predict a 2027 recession?",
    "summary": "What did Shane Oliver spot in the Australian economy that prompted him to revise his forecast?",
    "source": "Motley Fool Australia",
@@ -157,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.07,
+   "change": -0.26,
    "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
    "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
    "source": "Motley Fool Australia",
@@ -173,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": 0.16,
+   "change": -0.07,
    "headline": "ANZ shareholders are about to receive their final dividend of 2026",
    "summary": "Pay day is coming for shareholders of the big four bank.",
    "source": "Motley Fool Australia",
@@ -222,7 +286,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.41,
+   "change": 1.67,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -303,7 +367,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": -0.06,
+   "change": 0.82,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -319,7 +383,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.23,
+   "change": 1.28,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -335,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.68,
+   "change": -3.86,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -367,7 +431,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.92,
+   "change": -0.14,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -496,7 +560,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.68,
+   "change": -3.86,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -672,7 +736,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.92,
+   "change": -0.14,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -851,7 +915,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.92,
+   "change": -0.14,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -1061,7 +1125,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.21,
+   "change": -0.56,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -1094,7 +1158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.92,
+   "change": -0.14,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -1231,72 +1295,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/16/procter-gamble-stock-piper-sandler-upgrade.html",
    "published": "2026-12-16T11:49:06Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "published": "2026-12-16T11:00:02Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-   "summary": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-   "published": "2026-12-16T10:30:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
-   "published": "2026-12-16T10:26:07Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "published": "2026-12-16T10:12:03Z",
-   "tags": [
-    "Rates",
     "Markets"
    ],
    "quote": null
