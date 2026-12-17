@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T12:53:25Z",
+ "updated": "2026-12-17T13:58:26Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 3.4,
+   "headline": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
+   "summary": "Here are the biggest calls on Wall Street on Thursday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
+   "published": "2026-12-17T13:28:36Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+   "published": "2026-12-17T13:13:17Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
+   "published": "2026-12-17T13:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": 0.55,
+   "headline": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
+   "summary": "Wells Fargo is likely to gain ground, even as a combination of macroeconomic and AI-linked concerns continue to weigh on bank stocks, according to JPMorgan.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+   "published": "2026-12-17T12:57:14Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "type": "stock",
+   "ticker": "DIS",
+   "name": "Disney",
+   "change": -1.93,
+   "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "published": "2026-12-17T12:55:01Z",
+   "tags": [
+    "DIS"
+   ],
+   "quote": "DIS"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
    "type": "stock",
@@ -158,7 +238,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 3.04,
+   "change": 3.59,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -305,7 +385,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.51,
+   "change": 4.1,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -937,7 +1017,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.72,
+   "change": 1.59,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -1082,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.51,
+   "change": 4.1,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1221,86 +1301,6 @@ window.TA_FEED = {
     "WOW"
    ],
    "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/5-things-to-watch-on-the-asx-200-on-thursday-17-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Thursday",
-   "summary": "It looks set to be a better day for Aussie investors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/5-things-to-watch-on-the-asx-200-on-thursday-17-december-2026/",
-   "published": "2026-12-16T20:44:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-   "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-   "published": "2026-12-16T20:42:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
-   "type": "stock",
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "change": -2.69,
-   "headline": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
-   "published": "2026-12-16T20:23:36Z",
-   "tags": [
-    "CRM"
-   ],
-   "quote": "CRM"
-  },
-  {
-   "id": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-   "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
-   "published": "2026-12-16T20:20:56Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/2-asx-blue-chip-shares-offering-large-dividend-yields-of-up-to-6-9/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX blue-chip shares offering large dividend yields of up to 6.9%",
-   "summary": "I believe these businesses can provide a compelling level of dividends.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/2-asx-blue-chip-shares-offering-large-dividend-yields-of-up-to-6-9/",
-   "published": "2026-12-16T20:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
