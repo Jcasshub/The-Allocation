@@ -2,16 +2,96 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T13:58:26Z",
+ "updated": "2026-12-17T14:50:28Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": 1.21,
+   "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "published": "2026-12-17T14:30:01Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+   "summary": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "published": "2026-12-17T14:25:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Proptech funding falls in 2026, but construction is a clear winner",
+   "summary": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+   "published": "2026-12-17T14:04:29Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "published": "2026-12-17T14:04:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+   "published": "2026-12-17T14:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.4,
+   "change": 8.96,
    "headline": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
    "summary": "Here are the biggest calls on Wall Street on Thursday.",
    "source": "CNBC",
@@ -59,7 +139,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 0.55,
+   "change": 1.21,
    "headline": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
    "summary": "Wells Fargo is likely to gain ground, even as a combination of macroeconomic and AI-linked concerns continue to weigh on bank stocks, according to JPMorgan.",
    "source": "CNBC",
@@ -75,7 +155,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": -1.93,
+   "change": -0.66,
    "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
    "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
    "source": "CNBC",
@@ -91,7 +171,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 3.07,
+   "change": 4.51,
    "headline": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -107,7 +187,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.4,
+   "change": 8.96,
    "headline": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
    "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
    "source": "CNBC",
@@ -172,7 +252,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": 1.97,
+   "change": 2.13,
    "headline": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
    "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
    "source": "CNBC",
@@ -238,7 +318,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 3.59,
+   "change": 4.19,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -271,7 +351,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.23,
+   "change": 2.39,
    "headline": "New York City Council votes on delivery bill Amazon has fought for months",
    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
    "source": "CNBC",
@@ -319,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.4,
+   "change": 8.96,
    "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
    "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
    "source": "CNBC",
@@ -385,7 +465,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.1,
+   "change": 4.5,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -402,7 +482,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": 0.18,
+   "change": 2.03,
    "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
    "source": "CNBC",
@@ -839,7 +919,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 0.0,
+   "change": 3.19,
    "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
    "source": "CNBC",
@@ -888,7 +968,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BA",
    "name": "Boeing",
-   "change": 0.23,
+   "change": 1.06,
    "headline": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
    "source": "CNBC",
@@ -1017,7 +1097,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.59,
+   "change": 1.47,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -1050,7 +1130,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NEM",
    "name": "Newmont",
-   "change": -0.18,
+   "change": 0.73,
    "headline": "Why Newmont shares are on my Christmas wish list",
    "summary": "There are a few reasons why I'd be happy to find this ASX gold share under my Christmas tree.",
    "source": "Motley Fool Australia",
@@ -1066,7 +1146,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TSM",
    "name": "TSMC",
-   "change": 5.04,
+   "change": 4.89,
    "headline": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
    "source": "CNBC",
@@ -1146,7 +1226,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": -2.23,
+   "change": 1.34,
    "headline": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
    "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
    "source": "CNBC",
@@ -1162,7 +1242,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.1,
+   "change": 4.5,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1179,7 +1259,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 1.2,
+   "change": 2.25,
    "headline": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
    "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
    "source": "CNBC",
@@ -1221,86 +1301,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-   "published": "2026-12-16T21:18:51Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
-   "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "published": "2026-12-16T21:06:02Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-   "type": "stock",
-   "ticker": "DIS",
-   "name": "Disney",
-   "change": -1.93,
-   "headline": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-   "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-   "published": "2026-12-16T21:00:15Z",
-   "tags": [
-    "DIS"
-   ],
-   "quote": "DIS"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/2-top-long-term-asx-shares-to-buy-and-hold-for-the-next-decade/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 top long-term ASX shares to buy and hold for the next decade",
-   "summary": "I think these investments have an exciting future…",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/2-top-long-term-asx-shares-to-buy-and-hold-for-the-next-decade/",
-   "published": "2026-12-16T21:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.87,
-   "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
-   "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
-   "published": "2026-12-16T20:50:38Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
   }
  ]
 };
