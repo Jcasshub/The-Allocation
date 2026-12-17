@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T22:38:17Z",
+ "updated": "2026-12-17T23:35:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": 7.24,
+   "headline": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "published": "2026-12-17T23:28:55Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+   "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+   "published": "2026-12-17T23:15:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/these-buy-rated-asx-dividend-shares-offer-5-yields/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "These buy-rated ASX dividend shares offer 5%+ yields",
+   "summary": "Brokers have good things to say about these income options.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/these-buy-rated-asx-dividend-shares-offer-5-yields/",
+   "published": "2026-12-17T23:14:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/nvidia-shares-surge-12-is-this-the-start-of-a-v-shaped-recovery/",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 11.75,
+   "headline": "Nvidia shares surge 12%. Is this the start of a V-shaped recovery?",
+   "summary": "Nvidia’s massive 12% overnight surge sparked global momentum, putting the ASX 200 on track to open 1% higher today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/nvidia-shares-surge-12-is-this-the-start-of-a-v-shaped-recovery/",
+   "published": "2026-12-17T22:57:06Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
    "type": "stock",
@@ -238,7 +302,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.93,
+   "change": 4.41,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -286,7 +350,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.63,
+   "change": 6.66,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -336,7 +400,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": 0.95,
+   "change": 0.04,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -384,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 0.0,
+   "change": -0.3,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -417,7 +481,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.51,
+   "change": 2.28,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -935,7 +999,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 5.21,
+   "change": 4.0,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1082,7 +1146,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.51,
+   "change": 2.28,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -1234,70 +1298,6 @@ window.TA_FEED = {
    "source": "ABC News",
    "url": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
    "published": "2026-12-17T04:46:07Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "SA students renovate housing trust property to learn trade skills",
-   "summary": "Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
-   "published": "2026-12-17T04:39:28Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/what-sort-of-returns-can-you-expect-from-the-vhy-etf-next-year/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "What sort of returns can you expect from the VHY ETF next year?",
-   "summary": "The outlook for next year is positive, yet cautious.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/what-sort-of-returns-can-you-expect-from-the-vhy-etf-next-year/",
-   "published": "2026-12-17T04:26:59Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Consumers see red as power networks get green light for 'EV charger tax'",
-   "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
-   "published": "2026-12-17T04:12:14Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/up-12-why-are-megaport-shares-jumping-higher-today/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Up 12%: Why are Megaport shares jumping higher today?",
-   "summary": "Find out why investors are flocking to the shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/up-12-why-are-megaport-shares-jumping-higher-today/",
-   "published": "2026-12-17T04:06:00Z",
    "tags": [
     "Markets"
    ],
