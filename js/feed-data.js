@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T10:45:18Z",
+ "updated": "2026-12-17T11:40:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "published": "2026-12-17T11:32:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": -0.23,
+   "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "published": "2026-12-17T11:00:01Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "published": "2026-12-17T10:51:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
    "type": "markets",
@@ -93,7 +141,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.15,
+   "change": 3.94,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -725,7 +773,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.59,
+   "change": 1.47,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -870,7 +918,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.15,
+   "change": 3.94,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1175,7 +1223,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.15,
+   "change": 3.94,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1250,56 +1298,6 @@ window.TA_FEED = {
     "GOOGL"
    ],
    "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "National interest fears as foreign money stalks Australian gas giant",
-   "summary": "A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218",
-   "published": "2026-12-16T18:00:00Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're buying more of this high-quality stock as its sell-off continues",
-   "summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
-   "published": "2026-12-16T17:58:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "published": "2026-12-16T17:37:36Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
