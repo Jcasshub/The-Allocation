@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T03:42:38Z",
+ "updated": "2026-12-17T04:47:54Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SA students renovate housing trust property to learn trade skills",
+   "summary": "Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
+   "published": "2026-12-17T04:39:28Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/what-sort-of-returns-can-you-expect-from-the-vhy-etf-next-year/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "What sort of returns can you expect from the VHY ETF next year?",
+   "summary": "The outlook for next year is positive, yet cautious.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/what-sort-of-returns-can-you-expect-from-the-vhy-etf-next-year/",
+   "published": "2026-12-17T04:26:59Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Consumers see red as power networks get green light for 'EV charger tax'",
+   "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+   "published": "2026-12-17T04:12:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/up-12-why-are-megaport-shares-jumping-higher-today/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Up 12%: Why are Megaport shares jumping higher today?",
+   "summary": "Find out why investors are flocking to the shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/up-12-why-are-megaport-shares-jumping-higher-today/",
+   "published": "2026-12-17T04:06:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Craft rum makers out to shed rowdy reputation and target whisky market",
+   "summary": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
+   "published": "2026-12-17T04:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "type": "markets",
@@ -28,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ALL",
    "name": "Aristocrat Leisure",
-   "change": 1.2,
+   "change": 1.29,
    "headline": "Could Aristocrat Leisure be one of the ASX's best long-term compounders?",
    "summary": "I've been looking at what another decade of earnings growth could mean for shareholders.",
    "source": "Motley Fool Australia",
@@ -93,7 +173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 1.55,
+   "change": 1.38,
    "headline": "Will the WiseTech share price ever return to its record high of $141?",
    "summary": "I think there is a credible path back to these levels, but a lot would need to go right.",
    "source": "Motley Fool Australia",
@@ -109,7 +189,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PDN",
    "name": "Paladin Energy",
-   "change": -0.53,
+   "change": -0.47,
    "headline": "Down 40% over 3 months, are Paladin Energy shares too cheap to ignore?",
    "summary": "Opinions are divided as to whether the shares are a good buy.",
    "source": "Motley Fool Australia",
@@ -141,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MPL",
    "name": "Medibank",
-   "change": -0.19,
+   "change": -0.38,
    "headline": "Should I buy Medibank Private shares for a retirement portfolio?",
    "summary": "I can see several reasons why shareholders could be receiving more passive income a decade from now.",
    "source": "Motley Fool Australia",
@@ -157,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.56,
+   "change": -3.43,
    "headline": "Christmas without Woolworths Online: How big a blow could this be for earnings?",
    "summary": "The latest announcement makes it difficult to see how the company's earnings will escape another major hit.",
    "source": "Motley Fool Australia",
@@ -303,7 +383,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 0.98,
+   "change": 1.23,
    "headline": "What red flags just made AMP's Chief Economist predict a 2027 recession?",
    "summary": "What did Shane Oliver spot in the Australian economy that prompted him to revise his forecast?",
    "source": "Motley Fool Australia",
@@ -319,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": -1.43,
+   "change": -1.16,
    "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
    "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
    "source": "Motley Fool Australia",
@@ -335,7 +415,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": -0.15,
+   "change": -0.08,
    "headline": "ANZ shareholders are about to receive their final dividend of 2026",
    "summary": "Pay day is coming for shareholders of the big four bank.",
    "source": "Motley Fool Australia",
@@ -384,7 +464,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.6,
+   "change": 1.64,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -465,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.77,
+   "change": 0.96,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -481,7 +561,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.6,
+   "change": 1.64,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -497,7 +577,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.56,
+   "change": -3.43,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -529,7 +609,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.71,
+   "change": 0.22,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -658,7 +738,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -3.56,
+   "change": -3.43,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -834,7 +914,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.71,
+   "change": 0.22,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -1013,7 +1093,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.71,
+   "change": 0.22,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -1217,88 +1297,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -0.15,
-   "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-   "published": "2026-12-16T13:15:00Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Automobile stocks are struggling. This one is a buy, HSBC says",
-   "summary": "HSBC upgraded General Motors to buy from hold and lifted its target to $105, citing refreshed pickups, continued buybacks and limited exposure to weak markets.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
-   "published": "2026-12-16T13:09:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.71,
-   "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
-   "published": "2026-12-16T13:05:34Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -0.34,
-   "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
-   "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "published": "2026-12-16T13:00:01Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "type": "stock",
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "change": 3.07,
-   "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "published": "2026-12-16T12:48:14Z",
-   "tags": [
-    "META"
-   ],
-   "quote": "META"
   }
  ]
 };
