@@ -2,10 +2,140 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T20:41:18Z",
+ "updated": "2026-12-17T21:40:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": 7.24,
+   "headline": "Micron beats on earnings as revenue more than quadruples",
+   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "published": "2026-12-17T21:29:23Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "published": "2026-12-17T21:15:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+   "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+   "published": "2026-12-17T21:14:42Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
+   "summary": "Higher bond yields are setting the stage for a solid year in 2027. Where to find value and how to invest.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
+   "published": "2026-12-17T20:58:23Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Japan’s megabanks near stablecoin trading approval: Report",
+   "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+   "published": "2026-12-17T20:55:43Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/2-asx-ai-stocks-tipped-to-climb-42-to-177-higher-by-december-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX AI stocks tipped to climb 42% to 177% higher by December 2027",
+   "summary": "Find out what brokers tip next, and what could drive the share price growth.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/2-asx-ai-stocks-tipped-to-climb-42-to-177-higher-by-december-2027/",
+   "published": "2026-12-17T20:47:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/3-fantastic-asx-growth-shares-id-buy-and-hold-including-life360/",
+   "type": "stock",
+   "ticker": "360",
+   "name": "Life360",
+   "change": 0.93,
+   "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
+   "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/3-fantastic-asx-growth-shares-id-buy-and-hold-including-life360/",
+   "published": "2026-12-17T20:46:53Z",
+   "tags": [
+    "360"
+   ],
+   "quote": "360.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 3.65,
+   "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+   "published": "2026-12-17T20:37:04Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/18/5-things-to-watch-on-the-asx-200-on-friday-18-december-2026/",
    "type": "markets",
@@ -27,7 +157,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 10.49,
+   "change": 10.15,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -61,7 +191,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.84,
+   "change": 11.75,
    "headline": "Nvidia options did something interesting during Lutnick's testimony",
    "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
    "source": "CNBC",
@@ -141,7 +271,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.31,
+   "change": 4.17,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -158,7 +288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 5.12,
+   "change": 7.24,
    "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -206,7 +336,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.93,
+   "change": 3.04,
    "headline": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
    "summary": "Microsoft and Meta Platforms were recommended by the bank, while chipmaker Broadcom also made a list of top picks.",
    "source": "CNBC",
@@ -238,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.89,
+   "change": 1.25,
    "headline": "Nike is set to report earnings after the bell. Here's what to expect",
    "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
    "source": "CNBC",
@@ -303,7 +433,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.93,
+   "change": 3.04,
    "headline": "JPMorgan says banks are trading like there’s a recession coming",
    "summary": "Worries about a slowdown are growing, but JPMorgan argues that \"markets likely already price in a high probability of recession.\"",
    "source": "CNBC",
@@ -352,7 +482,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.93,
+   "change": 3.04,
    "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
    "source": "CNBC",
@@ -432,7 +562,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.84,
+   "change": 11.75,
    "headline": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
    "summary": "Here are the biggest calls on Wall Street on Thursday.",
    "source": "CNBC",
@@ -480,7 +610,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 2.93,
+   "change": 3.04,
    "headline": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
    "summary": "Wells Fargo is likely to gain ground, even as a combination of macroeconomic and AI-linked concerns continue to weigh on bank stocks, according to JPMorgan.",
    "source": "CNBC",
@@ -496,7 +626,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": -0.05,
+   "change": 0.1,
    "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
    "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
    "source": "CNBC",
@@ -512,7 +642,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AVGO",
    "name": "Broadcom",
-   "change": 6.82,
+   "change": 7.87,
    "headline": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -528,7 +658,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.84,
+   "change": 11.75,
    "headline": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
    "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
    "source": "CNBC",
@@ -593,7 +723,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MS",
    "name": "Morgan Stanley",
-   "change": 3.86,
+   "change": 3.99,
    "headline": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
    "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
    "source": "CNBC",
@@ -659,7 +789,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 7.52,
+   "change": 6.94,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -692,7 +822,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 3.77,
+   "change": 3.65,
    "headline": "New York City Council votes on delivery bill Amazon has fought for months",
    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
    "source": "CNBC",
@@ -740,7 +870,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.84,
+   "change": 11.75,
    "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
    "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
    "source": "CNBC",
@@ -806,7 +936,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.31,
+   "change": 4.17,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -823,7 +953,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": 2.08,
+   "change": 2.2,
    "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
    "source": "CNBC",
@@ -1173,136 +1303,6 @@ window.TA_FEED = {
     "PDN"
    ],
    "quote": "PDN.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
-   "summary": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
-   "published": "2026-12-17T02:39:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/should-i-buy-medibank-private-shares-for-a-retirement-portfolio/",
-   "type": "stock",
-   "ticker": "MPL",
-   "name": "Medibank",
-   "change": 0.38,
-   "headline": "Should I buy Medibank Private shares for a retirement portfolio?",
-   "summary": "I can see several reasons why shareholders could be receiving more passive income a decade from now.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/should-i-buy-medibank-private-shares-for-a-retirement-portfolio/",
-   "published": "2026-12-17T02:33:55Z",
-   "tags": [
-    "MPL"
-   ],
-   "quote": "MPL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/christmas-without-woolworths-online-how-big-a-blow-could-this-be-for-earnings/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -3.87,
-   "headline": "Christmas without Woolworths Online: How big a blow could this be for earnings?",
-   "summary": "The latest announcement makes it difficult to see how the company's earnings will escape another major hit.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/christmas-without-woolworths-online-how-big-a-blow-could-this-be-for-earnings/",
-   "published": "2026-12-17T02:26:59Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/my-daughter-just-turned-18-here-are-the-3-asx-shares-id-want-her-to-own/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "My daughter just turned 18. Here are the 3 ASX shares I'd want her to own",
-   "summary": "Investment education at an early stage is a cheat code for life.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/my-daughter-just-turned-18-here-are-the-3-asx-shares-id-want-her-to-own/",
-   "published": "2026-12-17T01:40:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "White-collar workers are the new face of job loss. Recovery is a mixed story",
-   "summary": "Retrenchments are rising and the people losing their jobs look different from a decade ago. New data shows who is exposed and how well they recover.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
-   "published": "2026-12-17T01:38:53Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 4.01,
-   "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-   "published": "2026-12-17T01:22:57Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/heres-my-top-vanguard-etf-pick-for-easy-investing-in-2027/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Here's my top Vanguard ETF pick for easy investing in 2027",
-   "summary": "I think investors are being offered a good opportunity to invest in corporate America.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/heres-my-top-vanguard-etf-pick-for-easy-investing-in-2027/",
-   "published": "2026-12-17T01:09:19Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
-   "summary": "Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
-   "published": "2026-12-17T00:49:42Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
