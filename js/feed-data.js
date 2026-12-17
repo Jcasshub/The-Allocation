@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T00:57:50Z",
+ "updated": "2026-12-17T01:54:26Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/17/my-daughter-just-turned-18-here-are-the-3-asx-shares-id-want-her-to-own/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "My daughter just turned 18. Here are the 3 ASX shares I'd want her to own",
+   "summary": "Investment education at an early stage is a cheat code for life.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/my-daughter-just-turned-18-here-are-the-3-asx-shares-id-want-her-to-own/",
+   "published": "2026-12-17T01:40:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "White-collar workers are the new face of job loss. Recovery is a mixed story",
+   "summary": "Retrenchments are rising and the people losing their jobs look different from a decade ago. New data shows who is exposed and how well they recover.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
+   "published": "2026-12-17T01:38:53Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": 0.0,
+   "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "published": "2026-12-17T01:22:57Z",
+   "tags": [
+    "MSFT"
+   ],
+   "quote": "MSFT"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/17/heres-my-top-vanguard-etf-pick-for-easy-investing-in-2027/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Here's my top Vanguard ETF pick for easy investing in 2027",
+   "summary": "I think investors are being offered a good opportunity to invest in corporate America.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/17/heres-my-top-vanguard-etf-pick-for-easy-investing-in-2027/",
+   "published": "2026-12-17T01:09:19Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
    "type": "markets",
@@ -76,7 +141,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMP",
    "name": "AMP",
-   "change": 0.25,
+   "change": 0.74,
    "headline": "What red flags just made AMP's Chief Economist predict a 2027 recession?",
    "summary": "What did Shane Oliver spot in the Australian economy that prompted him to revise his forecast?",
    "source": "Motley Fool Australia",
@@ -92,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.29,
+   "change": 0.07,
    "headline": "NAB has just paid its dividend. How much income could 1,000 shares have generated?",
    "summary": "NAB paid its final FY26 dividend to shareholders on Tuesday.",
    "source": "Motley Fool Australia",
@@ -108,7 +173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": 0.05,
+   "change": 0.16,
    "headline": "ANZ shareholders are about to receive their final dividend of 2026",
    "summary": "Pay day is coming for shareholders of the big four bank.",
    "source": "Motley Fool Australia",
@@ -157,7 +222,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.1,
+   "change": 1.41,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -238,7 +303,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 0.03,
+   "change": -0.06,
    "headline": "Life360 and Judo Bank shares tipped by brokers to climb 84% to 86% higher",
    "summary": "I see strong potential ahead for both these ASX shares.",
    "source": "Motley Fool Australia",
@@ -254,7 +319,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 0.58,
+   "change": 1.23,
    "headline": "How long would it take for BHP shares to pay back your entire investment in dividends?",
    "summary": "Let's see how long it would take to make your investment back.",
    "source": "Motley Fool Australia",
@@ -270,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -2.53,
+   "change": -3.68,
    "headline": "Woolworths to remain offline until 2027. Are Coles shares about to rally?",
    "summary": "Is Coles about to overtake Woolworths as Australia's largest supermarket?",
    "source": "Motley Fool Australia",
@@ -302,7 +367,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.09,
+   "change": 0.92,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -431,7 +496,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -2.53,
+   "change": -3.68,
    "headline": "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained \"live and dynamic\".",
    "source": "ABC News",
@@ -607,7 +672,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.09,
+   "change": 0.92,
    "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
    "source": "Cointelegraph",
@@ -786,7 +851,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.09,
+   "change": 0.92,
    "headline": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "source": "Cointelegraph",
@@ -996,7 +1061,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.17,
+   "change": 0.21,
    "headline": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
    "source": "Cointelegraph",
@@ -1029,7 +1094,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.09,
+   "change": 0.92,
    "headline": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "source": "Cointelegraph",
@@ -1233,72 +1298,6 @@ window.TA_FEED = {
    "tags": [
     "Rates",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.09,
-   "headline": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
-   "published": "2026-12-16T10:05:34Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": -2.53,
-   "headline": "Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online",
-   "summary": "Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
-   "published": "2026-12-16T09:20:41Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.09,
-   "headline": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
-   "published": "2026-12-16T08:43:09Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
-   "published": "2026-12-16T08:07:29Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
