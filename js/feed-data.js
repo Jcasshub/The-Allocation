@@ -2,10 +2,174 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T11:40:49Z",
+ "updated": "2026-12-17T12:53:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": 3.07,
+   "headline": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-17T12:51:58Z",
+   "tags": [
+    "AVGO"
+   ],
+   "quote": "AVGO"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 3.4,
+   "headline": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+   "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "published": "2026-12-17T12:51:12Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Bank of England holds interest rates at 4%, against expectations",
+   "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T12:34:42Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
+   "published": "2026-12-17T12:30:46Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "EU fines TikTok $3 billion over harmful addictive designs",
+   "summary": "The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+   "published": "2026-12-17T12:15:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+   "type": "stock",
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "change": 1.97,
+   "headline": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
+   "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+   "published": "2026-12-17T12:01:45Z",
+   "tags": [
+    "MS"
+   ],
+   "quote": "MS"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "published": "2026-12-17T12:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "published": "2026-12-17T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "published": "2026-12-17T12:00:01Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
+   "type": "crypto",
+   "ticker": "SOL",
+   "name": "Solana",
+   "change": 3.04,
+   "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
+   "published": "2026-12-17T11:39:11Z",
+   "tags": [
+    "SOL",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
    "type": "markets",
@@ -141,7 +305,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.94,
+   "change": 3.51,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -773,7 +937,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.47,
+   "change": 1.72,
    "headline": "Couple loses court battle against Victoria's largest gold mine",
    "summary": "A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a \"living hell\" have had their case against the company dismissed by the Victorian Supreme Court.",
    "source": "ABC News",
@@ -918,7 +1082,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.94,
+   "change": 3.51,
    "headline": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
    "source": "Cointelegraph",
@@ -1137,167 +1301,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/the-asx-200-share-id-want-as-a-christmas-present/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The ASX 200 share I'd want as a Christmas present",
-   "summary": "This business has an exciting future…",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/the-asx-200-share-id-want-as-a-christmas-present/",
-   "published": "2026-12-16T19:54:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-   "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-   "published": "2026-12-16T19:40:34Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "published": "2026-12-16T19:33:04Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/17/growth-and-dividends-why-i-bought-these-two-compelling-asx-shares-this-week/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Growth and dividends: Why I bought these two compelling ASX shares this week",
-   "summary": "Owning ASX shares is a great way to grow wealth.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/17/growth-and-dividends-why-i-bought-these-two-compelling-asx-shares-this-week/",
-   "published": "2026-12-16T19:31:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "UBS loves SpaceX and these other top picks for 2027",
-   "summary": "The firm highlighted its favorite stocks for the new year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
-   "published": "2026-12-16T19:18:26Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.94,
-   "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
-   "published": "2026-12-16T18:54:11Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "type": "stock",
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "change": 0.55,
-   "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "published": "2026-12-16T18:28:36Z",
-   "tags": [
-    "JPM"
-   ],
-   "quote": "JPM"
-  },
-  {
-   "id": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
-   "published": "2026-12-16T18:17:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-   "summary": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-   "published": "2026-12-16T18:15:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": 1.31,
-   "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "summary": "The company came under fire when it announced it would turn off AI tools by default on school accounts.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-   "published": "2026-12-16T18:06:55Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
   }
  ]
 };
