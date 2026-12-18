@@ -2,10 +2,108 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-17T23:35:50Z",
+ "updated": "2026-12-18T00:57:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "NSW local council bows to backlash, abandons 70pc rate hike",
+   "summary": "The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
+   "published": "2026-12-18T00:41:58Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/brokers-name-3-asx-shares-to-buy-including-life360/",
+   "type": "stock",
+   "ticker": "360",
+   "name": "Life360",
+   "change": 5.17,
+   "headline": "Brokers name 3 ASX shares to buy (including Life360)",
+   "summary": "Let's see why analysts are recommending these shares to clients.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/brokers-name-3-asx-shares-to-buy-including-life360/",
+   "published": "2026-12-18T00:36:52Z",
+   "tags": [
+    "360"
+   ],
+   "quote": "360.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+   "published": "2026-12-18T00:18:02Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "published": "2026-12-18T00:00:10Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-17T23:53:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/huge-share-price-gains-and-decent-dividends-qbe-and-woodside-show-how-its-done/",
+   "type": "stock",
+   "ticker": "QBE",
+   "name": "QBE Insurance",
+   "change": 0.27,
+   "headline": "Huge share price gains and decent dividends. QBE and Woodside show how it's done",
+   "summary": "It's been a rewarding year for shareholders. Can they do it again?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/huge-share-price-gains-and-decent-dividends-qbe-and-woodside-show-how-its-done/",
+   "published": "2026-12-17T23:41:01Z",
+   "tags": [
+    "QBE"
+   ],
+   "quote": "QBE.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
    "type": "stock",
@@ -302,7 +400,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 4.41,
+   "change": 5.17,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -350,7 +448,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 6.66,
+   "change": 5.79,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -400,7 +498,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": 0.04,
+   "change": -0.38,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -448,7 +546,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.3,
+   "change": -0.51,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -481,7 +579,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.28,
+   "change": 1.75,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -999,7 +1097,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 4.0,
+   "change": 3.57,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1146,7 +1244,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.28,
+   "change": 1.75,
    "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "source": "Cointelegraph",
@@ -1203,103 +1301,6 @@ window.TA_FEED = {
    "published": "2026-12-17T06:00:00Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-   "summary": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "published": "2026-12-17T05:41:55Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Chinese state-owned grain company fined for illegal Australian wheat trading",
-   "summary": "Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
-   "published": "2026-12-17T05:34:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
-   "published": "2026-12-17T05:14:29Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "published": "2026-12-17T05:07:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Shaires CEO says AI could create a $100 trillion company within five years",
-   "summary": "Shaires CEO Vick Seth joins Arjun Kharpal to discuss the outlook for AI investing in 2027. They explore whether the AI supercycle can continue, risks around data-centre financing, Nvidia’s role in the ecosystem, China’s AI ambitions and the next big opportunities in technology.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
-   "published": "2026-12-17T05:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Shop workers stunned as thieves walk out with $1k worth of perfume",
-   "summary": "The pair could be seen openly filling up bags of perfume right in front of staff.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
-   "published": "2026-12-17T04:46:07Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
