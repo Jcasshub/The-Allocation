@@ -2,10 +2,125 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T17:39:00Z",
+ "updated": "2026-12-18T18:49:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/19/3-things-that-could-move-the-csl-share-price-in-2027/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": 0.51,
+   "headline": "3 things that could move the CSL share price in 2027",
+   "summary": "I suspect shareholders could be in for another eventful 12 months.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/19/3-things-that-could-move-the-csl-share-price-in-2027/",
+   "published": "2026-12-18T18:30:00Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": 1.46,
+   "headline": "Five market surprises JPMorgan Asset Management says could happen in 2027",
+   "summary": "JPMorgan Asset Management outlines five possible 2027 market surprises, including oil below $60, double-digit agency MBS returns and euro-dollar parity.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html",
+   "published": "2026-12-18T18:25:54Z",
+   "tags": [
+    "JPM"
+   ],
+   "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": -5.98,
+   "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "published": "2026-12-18T18:25:00Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+   "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+   "published": "2026-12-18T18:15:23Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
+   "type": "stock",
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": 2.79,
+   "headline": "Apple is showing early signs of a longer-term comeback. What the charts say",
+   "summary": "Apple’s recent pullback could offer a short-term buying opportunity.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
+   "published": "2026-12-18T18:08:35Z",
+   "tags": [
+    "AAPL"
+   ],
+   "quote": "AAPL"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.7,
+   "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
+   "published": "2026-12-18T17:40:44Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "published": "2026-12-18T17:37:18Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/19/tempted-by-5-75-term-deposits-heres-the-maths-that-will-make-you-think-twice/",
    "type": "markets",
@@ -60,7 +175,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": 1.03,
+   "change": 0.85,
    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
    "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
    "source": "CNBC",
@@ -124,7 +239,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BAC",
    "name": "Bank of America",
-   "change": 1.45,
+   "change": 1.38,
    "headline": "Bank of America says market buy signal triggered, but just for a short-term bounce",
    "summary": "Bank of America said stocks are finally oversold but doubts the rally will stick.",
    "source": "CNBC",
@@ -270,7 +385,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.37,
+   "change": 0.83,
    "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
    "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
    "source": "CNBC",
@@ -286,7 +401,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": -4.07,
+   "change": -4.54,
    "headline": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -302,7 +417,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 1.59,
+   "change": 1.28,
    "headline": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
    "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
    "source": "CNBC",
@@ -366,7 +481,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.37,
+   "change": 0.83,
    "headline": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
    "summary": "Here are the biggest calls on Wall Street on Friday.",
    "source": "CNBC",
@@ -382,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -7.47,
+   "change": -5.98,
    "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
    "source": "CNBC",
@@ -398,7 +513,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.11,
+   "change": 1.06,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -431,7 +546,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.37,
+   "change": 0.83,
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
    "source": "CNBC",
@@ -480,7 +595,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.32,
+   "change": -0.7,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -529,7 +644,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.11,
+   "change": 1.06,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -563,7 +678,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.11,
+   "change": 1.06,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -628,7 +743,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": 2.31,
+   "change": 2.16,
    "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
    "source": "CNBC",
@@ -660,7 +775,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -7.47,
+   "change": -5.98,
    "headline": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
    "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
    "source": "CNBC",
@@ -676,7 +791,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -0.35,
+   "change": 0.27,
    "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
    "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
    "source": "Cointelegraph",
@@ -839,7 +954,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -7.47,
+   "change": -5.98,
    "headline": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
    "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
    "source": "CNBC",
@@ -855,7 +970,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 2.32,
+   "change": 2.59,
    "headline": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
    "summary": "CNBC’s Jim Cramer said Amazon’s stock is poised for a breakout.",
    "source": "CNBC",
@@ -903,7 +1018,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.37,
+   "change": 0.83,
    "headline": "Nvidia shares surge 12%. Is this the start of a V-shaped recovery?",
    "summary": "Nvidia’s massive 12% overnight surge sparked global momentum, putting the ASX 200 on track to open 1% higher today.",
    "source": "Motley Fool Australia",
@@ -919,7 +1034,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NFLX",
    "name": "Netflix",
-   "change": 2.11,
+   "change": 2.3,
    "headline": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
    "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
    "source": "CNBC",
@@ -1047,7 +1162,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -0.35,
+   "change": 0.27,
    "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
    "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
    "source": "Cointelegraph",
@@ -1064,7 +1179,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -7.47,
+   "change": -5.98,
    "headline": "Micron beats on earnings as revenue more than quadruples",
    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
    "source": "CNBC",
@@ -1178,7 +1293,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 2.32,
+   "change": 2.59,
    "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1188,120 +1303,6 @@ window.TA_FEED = {
     "AMZN"
    ],
    "quote": "AMZN"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/5-things-to-watch-on-the-asx-200-on-friday-18-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Friday",
-   "summary": "It looks set to be a good finish to the week for Aussie investors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/5-things-to-watch-on-the-asx-200-on-friday-18-december-2026/",
-   "published": "2026-12-17T20:21:55Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": -0.68,
-   "headline": "Coles says 'shop early' for Christmas this year as US markets soar — as it happened",
-   "summary": "Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-   "published": "2026-12-17T20:20:21Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": 0.11,
-   "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
-   "published": "2026-12-17T20:05:06Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
-   "summary": "Dollar General is poised to see some upside as low-income consumers seem likely to spend more, per Citi.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html",
-   "published": "2026-12-17T19:50:13Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 1.37,
-   "headline": "Nvidia options did something interesting during Lutnick's testimony",
-   "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-   "published": "2026-12-17T19:19:18Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/prediction-xero-shares-are-going-to-double-in-2027/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": -0.36,
-   "headline": "Prediction: Xero shares could double in 2027",
-   "summary": "Here's what could drive the shares much higher next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/prediction-xero-shares-are-going-to-double-in-2027/",
-   "published": "2026-12-17T19:00:00Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Russia, Brazil move to close gaps in crypto regulation",
-   "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
-   "published": "2026-12-17T18:45:33Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
