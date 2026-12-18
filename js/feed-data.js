@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T22:37:24Z",
+ "updated": "2026-12-18T23:31:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "published": "2026-12-18T23:14:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/19/why-i-think-the-ndq-etf-could-make-you-rich/",
+   "type": "etf",
+   "ticker": "NDQ",
+   "name": "Betashares Nasdaq 100 ETF",
+   "change": 1.35,
+   "headline": "Why I think the NDQ ETF could make you rich",
+   "summary": "This popular fund has delivered strong returns in the past.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/19/why-i-think-the-ndq-etf-could-make-you-rich/",
+   "published": "2026-12-18T22:41:07Z",
+   "tags": [
+    "NDQ",
+    "ETFs"
+   ],
+   "quote": "NDQ.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/19/3-no-brainer-asx-shares-to-buy-and-hold-forever/",
    "type": "markets",
@@ -123,7 +156,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.1,
+   "change": 1.33,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -349,7 +382,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.1,
+   "change": 1.33,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -770,7 +803,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.58,
+   "change": 4.58,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -852,7 +885,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.1,
+   "change": 1.33,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -901,7 +934,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.58,
+   "change": 4.58,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -935,7 +968,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.58,
+   "change": 4.58,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1269,38 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/nvidia-shares-surge-12-is-this-the-start-of-a-v-shaped-recovery/",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.5,
-   "headline": "Nvidia shares surge 12%. Is this the start of a V-shaped recovery?",
-   "summary": "Nvidia’s massive 12% overnight surge sparked global momentum, putting the ASX 200 on track to open 1% higher today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/nvidia-shares-surge-12-is-this-the-start-of-a-v-shaped-recovery/",
-   "published": "2026-12-17T22:57:06Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-   "type": "stock",
-   "ticker": "NFLX",
-   "name": "Netflix",
-   "change": 1.74,
-   "headline": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-   "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-   "published": "2026-12-17T22:36:17Z",
-   "tags": [
-    "NFLX"
-   ],
-   "quote": "NFLX"
   }
  ]
 };
