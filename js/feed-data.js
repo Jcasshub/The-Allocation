@@ -2,16 +2,48 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T08:03:49Z",
+ "updated": "2026-12-18T08:53:11Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Landlord seeks to keep Rundle Mall's David Jones store open",
+   "summary": "Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724",
+   "published": "2026-12-18T08:10:54Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+   "type": "stock",
+   "ticker": "AMP",
+   "name": "AMP",
+   "change": 0.98,
+   "headline": "Breaking: Nearly 5,000 people affected by AMP Bank cyber attack",
+   "summary": "Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+   "published": "2026-12-18T07:58:55Z",
+   "tags": [
+    "AMP"
+   ],
+   "quote": "AMP.AX"
+  },
   {
    "id": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.06,
+   "change": 1.94,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -45,7 +77,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.06,
+   "change": 1.94,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -692,7 +724,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.06,
+   "change": 1.94,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -823,7 +855,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.42,
+   "change": -0.82,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1266,39 +1298,6 @@ window.TA_FEED = {
    "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
    "published": "2026-12-17T12:15:34Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
-   "type": "stock",
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "change": 3.99,
-   "headline": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
-   "summary": "Array Technologies is poised to rally as it positions itself to benefit from several tailwinds for the solar industry in 2027, according to Morgan Stanley.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
-   "published": "2026-12-17T12:01:45Z",
-   "tags": [
-    "MS"
-   ],
-   "quote": "MS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "published": "2026-12-17T12:00:01Z",
-   "tags": [
-    "Rates",
     "Markets"
    ],
    "quote": null
