@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T21:38:33Z",
+ "updated": "2026-12-18T22:37:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/19/3-no-brainer-asx-shares-to-buy-and-hold-forever/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "3 no-brainer ASX shares to buy and hold forever",
+   "summary": "Let's see what these top shares offer investors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/19/3-no-brainer-asx-shares-to-buy-and-hold-forever/",
+   "published": "2026-12-18T22:17:48Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "published": "2026-12-18T22:13:40Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Binance restricts KuCoin transactions following EU sanctions",
+   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+   "published": "2026-12-18T22:05:48Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/19/considering-buying-westpac-shares-heres-the-view-of-9-experts-on-whether-its-a-buy-hold-or-sell/",
+   "type": "stock",
+   "ticker": "WBC",
+   "name": "Westpac",
+   "change": 1.11,
+   "headline": "Considering buying Westpac shares? Here's the view of 9 experts on whether it's a buy, hold or sell",
+   "summary": "What’s the verdict from professional investors on Westpac?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/19/considering-buying-westpac-shares-heres-the-view-of-9-experts-on-whether-its-a-buy-hold-or-sell/",
+   "published": "2026-12-18T22:00:00Z",
+   "tags": [
+    "WBC"
+   ],
+   "quote": "WBC.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-18T21:58:56Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
    "type": "crypto",
@@ -43,7 +123,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.6,
+   "change": -0.1,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -269,7 +349,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.6,
+   "change": -0.1,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -690,7 +770,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.69,
+   "change": 2.58,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -772,7 +852,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.6,
+   "change": -0.1,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -821,7 +901,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.69,
+   "change": 2.58,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -855,7 +935,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.69,
+   "change": 2.58,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1221,86 +1301,6 @@ window.TA_FEED = {
     "NFLX"
    ],
    "quote": "NFLX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/im-50-if-i-was-starting-my-asx-share-portfolio-again-heres-what-id-buy/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I'm 50. If I were starting my ASX share portfolio again, here's what I'd buy",
-   "summary": "Early on, I was hindered by short-term thinking.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/im-50-if-i-was-starting-my-asx-share-portfolio-again-heres-what-id-buy/",
-   "published": "2026-12-17T22:22:04Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/5000-buys-2577-shares-in-an-impressively-reliable-asx-dividend-stock/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "$5,000 buys 2,577 shares in an impressively reliable ASX dividend stock",
-   "summary": "This ASX dividend stock is a strong contender for being a top option for passive income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/5000-buys-2577-shares-in-an-impressively-reliable-asx-dividend-stock/",
-   "published": "2026-12-17T22:21:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/how-to-position-your-portfolio-to-be-hack-resistant-with-asx-etfs/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "How to position your portfolio to be hack-resistant with ASX ETFs",
-   "summary": "Taking a position in major US technology companies might be worth looking into.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/how-to-position-your-portfolio-to-be-hack-resistant-with-asx-etfs/",
-   "published": "2026-12-17T22:04:59Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
-   "summary": "Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
-   "published": "2026-12-17T22:04:18Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
-   "published": "2026-12-17T22:02:28Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };

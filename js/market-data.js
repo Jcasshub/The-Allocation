@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_MARKETS = {
- "updated": "2026-12-18T21:38:33Z",
+ "updated": "2026-12-18T22:37:24Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
@@ -36,37 +36,37 @@ window.TA_MARKETS = {
   },
   {
    "label": "Gold",
-   "price": 3669.3,
-   "change": -1.75,
+   "price": 3675.1,
+   "change": -1.59,
    "prefix": "$",
    "note": "US$ / oz"
   },
   {
    "label": "Silver",
-   "price": 42.98,
-   "change": -1.71,
+   "price": 43.1,
+   "change": -1.41,
    "prefix": "$",
    "note": "US$ / oz"
   },
   {
    "label": "AUD/USD",
-   "price": 0.6464,
-   "change": 0.24,
+   "price": 0.6462,
+   "change": 0.22,
    "prefix": "",
    "note": "US$ per A$",
    "dp": 4
   },
   {
    "label": "Bitcoin",
-   "price": 45582.0,
-   "change": -0.6,
+   "price": 45654.0,
+   "change": -0.1,
    "prefix": "$",
    "note": "USD"
   },
   {
    "label": "Ether",
-   "price": 1499.99,
-   "change": 0.69,
+   "price": 1513.47,
+   "change": 2.58,
    "prefix": "$",
    "note": "USD"
   }
