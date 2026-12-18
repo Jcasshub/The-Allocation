@@ -2,16 +2,32 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T02:48:09Z",
+ "updated": "2026-12-18T03:48:27Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Site of controversial proposed abalone farm in Victoria to be sold",
+   "summary": "An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
+   "published": "2026-12-18T02:48:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/18/are-commonwealth-bank-shares-still-overvalued/",
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 1.04,
+   "change": 1.11,
    "headline": "Are Commonwealth Bank shares still overvalued?",
    "summary": "Most of us own Commonwealth Bank shares. Should we buy more?",
    "source": "Motley Fool Australia",
@@ -60,7 +76,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.67,
+   "change": -0.61,
    "headline": "Is the Qantas share price too cheap to ignore?",
    "summary": "The airline could be a considerably more profitable business by the end of the decade.",
    "source": "Motley Fool Australia",
@@ -125,7 +141,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.06,
+   "change": 5.23,
    "headline": "Brokers name 3 ASX shares to buy (including Life360)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -190,7 +206,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QBE",
    "name": "QBE Insurance",
-   "change": 0.67,
+   "change": 0.87,
    "headline": "Huge share price gains and decent dividends. QBE and Woodside show how it's done",
    "summary": "It's been a rewarding year for shareholders. Can they do it again?",
    "source": "Motley Fool Australia",
@@ -513,7 +529,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.06,
+   "change": 5.23,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -561,7 +577,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.82,
+   "change": 2.13,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -611,7 +627,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.91,
+   "change": -0.69,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -659,7 +675,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.04,
+   "change": -0.55,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -692,7 +708,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.02,
+   "change": -0.77,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1210,7 +1226,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.13,
+   "change": 0.17,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1285,22 +1301,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 11.75,
-   "headline": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-   "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-   "published": "2026-12-17T10:00:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
