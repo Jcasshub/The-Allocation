@@ -2,16 +2,129 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T13:54:42Z",
+ "updated": "2026-12-18T14:48:13Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "published": "2026-12-18T14:45:45Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+   "summary": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+   "published": "2026-12-18T14:38:46Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Bitget secures Dubai license for spot and margin crypto trading",
+   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+   "published": "2026-12-18T14:35:31Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+   "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+   "published": "2026-12-18T14:32:46Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+   "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "published": "2026-12-18T14:21:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Our top 10 things to watch in the stock market Friday",
+   "summary": "Micron shares are falling after earnings didn't check all our boxes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+   "published": "2026-12-18T14:02:18Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+   "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
+   "published": "2026-12-18T13:51:47Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.75,
+   "change": -1.1,
    "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
    "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
    "source": "CNBC",
@@ -27,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 1.25,
+   "change": -5.62,
    "headline": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -43,7 +156,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 1.08,
+   "change": 0.67,
    "headline": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
    "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
    "source": "CNBC",
@@ -71,6 +184,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
+   "summary": "CarMax has more room to run as it starts to implement a turnaround strategy and positions itself to benefit from industry tailwinds, two analyst notes say.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
+   "published": "2026-12-18T13:36:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
    "type": "markets",
    "ticker": "MKTS",
@@ -91,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.75,
+   "change": -1.1,
    "headline": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
    "summary": "Here are the biggest calls on Wall Street on Friday.",
    "source": "CNBC",
@@ -107,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 7.24,
+   "change": -8.41,
    "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
    "source": "CNBC",
@@ -123,7 +252,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.31,
+   "change": 2.41,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -156,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.75,
+   "change": -1.1,
    "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
    "source": "CNBC",
@@ -205,7 +334,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.44,
+   "change": -0.11,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -254,7 +383,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.31,
+   "change": 2.41,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -288,7 +417,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.31,
+   "change": 2.41,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -353,7 +482,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XOM",
    "name": "ExxonMobil",
-   "change": 2.2,
+   "change": 1.06,
    "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
    "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
    "source": "CNBC",
@@ -385,7 +514,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 7.24,
+   "change": -8.41,
    "headline": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
    "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
    "source": "CNBC",
@@ -401,7 +530,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 7.28,
+   "change": 0.16,
    "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
    "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
    "source": "Cointelegraph",
@@ -564,7 +693,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 7.24,
+   "change": -8.41,
    "headline": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
    "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
    "source": "CNBC",
@@ -580,7 +709,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 3.65,
+   "change": 0.37,
    "headline": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
    "summary": "CNBC’s Jim Cramer said Amazon’s stock is poised for a breakout.",
    "source": "CNBC",
@@ -628,7 +757,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.75,
+   "change": -1.1,
    "headline": "Nvidia shares surge 12%. Is this the start of a V-shaped recovery?",
    "summary": "Nvidia’s massive 12% overnight surge sparked global momentum, putting the ASX 200 on track to open 1% higher today.",
    "source": "Motley Fool Australia",
@@ -644,7 +773,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NFLX",
    "name": "Netflix",
-   "change": 1.48,
+   "change": 0.7,
    "headline": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
    "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
    "source": "CNBC",
@@ -772,7 +901,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 7.28,
+   "change": 0.16,
    "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
    "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
    "source": "Cointelegraph",
@@ -789,7 +918,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 7.24,
+   "change": -8.41,
    "headline": "Micron beats on earnings as revenue more than quadruples",
    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
    "source": "CNBC",
@@ -903,7 +1032,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 3.65,
+   "change": 0.37,
    "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -951,7 +1080,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.31,
+   "change": 2.41,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -985,7 +1114,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 11.75,
+   "change": -1.1,
    "headline": "Nvidia options did something interesting during Lutnick's testimony",
    "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
    "source": "CNBC",
@@ -1082,7 +1211,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.44,
+   "change": -0.11,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1099,7 +1228,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": 7.24,
+   "change": -8.41,
    "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -1147,7 +1276,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 3.04,
+   "change": 0.72,
    "headline": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
    "summary": "Microsoft and Meta Platforms were recommended by the bank, while chipmaker Broadcom also made a list of top picks.",
    "source": "CNBC",
@@ -1170,137 +1299,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
    "published": "2026-12-17T17:08:07Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "type": "stock",
-   "ticker": "NKE",
-   "name": "Nike",
-   "change": 1.25,
-   "headline": "Nike is set to report earnings after the bell. Here's what to expect",
-   "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "published": "2026-12-17T17:00:01Z",
-   "tags": [
-    "NKE"
-   ],
-   "quote": "NKE"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
-   "summary": "Josh and Sean break down Welltower, which owns and develops senior housing communities.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
-   "published": "2026-12-17T16:38:52Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "published": "2026-12-17T16:04:38Z",
-   "tags": [
-    "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're adding to our position in a consumer stock that's out of favor",
-   "summary": "The purchase will help us lower our cost basis in one of our newer stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
-   "published": "2026-12-17T16:04:24Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html",
-   "type": "stock",
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "change": 3.04,
-   "headline": "JPMorgan says banks are trading like there’s a recession coming",
-   "summary": "Worries about a slowdown are growing, but JPMorgan argues that \"markets likely already price in a high probability of recession.\"",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html",
-   "published": "2026-12-17T15:20:01Z",
-   "tags": [
-    "JPM"
-   ],
-   "quote": "JPM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "published": "2026-12-17T15:09:51Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-   "published": "2026-12-17T15:08:21Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "summary": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "published": "2026-12-17T14:32:08Z",
-   "tags": [
-    "Rates",
     "Markets"
    ],
    "quote": null
