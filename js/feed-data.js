@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T06:57:58Z",
+ "updated": "2026-12-18T08:03:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 2.06,
+   "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below",
+   "published": "2026-12-18T07:24:15Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
    "type": "markets",
@@ -28,7 +45,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.61,
+   "change": 2.06,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -675,7 +692,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.61,
+   "change": 2.06,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -806,7 +823,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.55,
+   "change": -0.42,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1282,22 +1299,6 @@ window.TA_FEED = {
    "published": "2026-12-17T12:00:01Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "published": "2026-12-17T12:00:01Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
