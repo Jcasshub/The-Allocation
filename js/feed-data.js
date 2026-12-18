@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T10:45:58Z",
+ "updated": "2026-12-18T11:41:36Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "OKX credits regulated derivatives for its European volume surge",
+   "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+   "published": "2026-12-18T11:03:17Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
    "type": "markets",
@@ -28,7 +44,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.05,
+   "change": -2.8,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -77,7 +93,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.91,
+   "change": 0.66,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -111,7 +127,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.91,
+   "change": 0.66,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -774,7 +790,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.91,
+   "change": 0.66,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -905,7 +921,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.05,
+   "change": -2.8,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1077,6 +1093,23 @@ window.TA_FEED = {
     "JPM"
    ],
    "quote": "JPM"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T15:09:51Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
@@ -1270,38 +1303,6 @@ window.TA_FEED = {
     "DIS"
    ],
    "quote": "DIS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "change": 7.87,
-   "headline": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-17T12:51:58Z",
-   "tags": [
-    "AVGO"
-   ],
-   "quote": "AVGO"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 11.75,
-   "headline": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-   "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-   "published": "2026-12-17T12:51:12Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
