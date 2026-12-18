@@ -2,16 +2,33 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T05:44:24Z",
+ "updated": "2026-12-18T06:57:58Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+   "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "published": "2026-12-18T06:19:28Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.99,
+   "change": 1.61,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -70,6 +87,22 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "type": "stock",
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "change": 2.2,
+   "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "published": "2026-12-18T02:24:58Z",
+   "tags": [
+    "XOM"
+   ],
+   "quote": "XOM"
   },
   {
    "id": "https://www.fool.com.au/2026/12/18/are-commonwealth-bank-shares-still-overvalued/",
@@ -622,11 +655,27 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": -0.68,
+   "headline": "Coles says 'shop early' for Christmas this year as US markets soar — as it happened",
+   "summary": "Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+   "published": "2026-12-17T20:20:21Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
    "id": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.99,
+   "change": 1.61,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -757,7 +806,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.58,
+   "change": -0.55,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1248,56 +1297,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
    "published": "2026-12-17T12:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "published": "2026-12-17T12:00:01Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
-   "type": "crypto",
-   "ticker": "SOL",
-   "name": "Solana",
-   "change": 0.06,
-   "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
-   "published": "2026-12-17T11:39:11Z",
-   "tags": [
-    "SOL",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-   "published": "2026-12-17T11:32:08Z",
    "tags": [
     "Markets"
    ],
