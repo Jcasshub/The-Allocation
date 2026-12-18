@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T03:48:27Z",
+ "updated": "2026-12-18T04:50:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 1.92,
+   "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+   "published": "2026-12-18T04:43:46Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Indigenous anti-logging activist not punished for 'principled' protest",
+   "summary": "Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court costs after no conviction was recorded for trespass in a Tasmanian logging coupe.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806",
+   "published": "2026-12-18T04:18:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/glencore-bhp-or-rio-tinto-which-global-minor-is-the-best-buy/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 1.21,
+   "headline": "Glencore, BHP or Rio Tinto. Which global minor is the best buy?",
+   "summary": "All three are generating serious cash. But which shares are the best value?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/glencore-bhp-or-rio-tinto-which-global-minor-is-the-best-buy/",
+   "published": "2026-12-18T03:57:19Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
    "type": "markets",
@@ -27,7 +76,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 1.11,
+   "change": 1.26,
    "headline": "Are Commonwealth Bank shares still overvalued?",
    "summary": "Most of us own Commonwealth Bank shares. Should we buy more?",
    "source": "Motley Fool Australia",
@@ -76,7 +125,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.61,
+   "change": -0.72,
    "headline": "Is the Qantas share price too cheap to ignore?",
    "summary": "The airline could be a considerably more profitable business by the end of the decade.",
    "source": "Motley Fool Australia",
@@ -141,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.23,
+   "change": 5.53,
    "headline": "Brokers name 3 ASX shares to buy (including Life360)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -529,7 +578,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.23,
+   "change": 5.53,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -577,7 +626,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.13,
+   "change": 1.92,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -627,7 +676,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.69,
+   "change": -0.64,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -675,7 +724,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.55,
+   "change": -0.45,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -708,7 +757,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.77,
+   "change": -1.12,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1226,7 +1275,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.17,
+   "change": -0.25,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1249,54 +1298,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
    "published": "2026-12-17T11:32:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 3.65,
-   "headline": "New York City Council votes on delivery bill Amazon has fought for months",
-   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "published": "2026-12-17T11:00:01Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-   "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
-   "published": "2026-12-17T10:51:54Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "published": "2026-12-17T10:12:39Z",
    "tags": [
     "Markets"
    ],
