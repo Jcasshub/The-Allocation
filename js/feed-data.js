@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T00:57:19Z",
+ "updated": "2026-12-18T01:54:38Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "type": "stock",
+   "ticker": "MU",
+   "name": "Micron",
+   "change": 7.24,
+   "headline": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "published": "2026-12-18T01:48:52Z",
+   "tags": [
+    "MU"
+   ],
+   "quote": "MU"
+  },
+  {
+   "id": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": 7.28,
+   "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+   "published": "2026-12-18T01:45:14Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/is-the-qantas-share-price-too-cheap-to-ignore-2/",
+   "type": "stock",
+   "ticker": "QAN",
+   "name": "Qantas",
+   "change": -0.31,
+   "headline": "Is the Qantas share price too cheap to ignore?",
+   "summary": "The airline could be a considerably more profitable business by the end of the decade.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/is-the-qantas-share-price-too-cheap-to-ignore-2/",
+   "published": "2026-12-18T01:38:26Z",
+   "tags": [
+    "QAN"
+   ],
+   "quote": "QAN.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/appen-shares-have-been-climbing-higher-whats-going-on/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Appen shares have been climbing higher. What's going on?",
+   "summary": "The AI data provider has forecast a strong second half.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/appen-shares-have-been-climbing-higher-whats-going-on/",
+   "published": "2026-12-18T01:22:13Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/18/which-vanguard-etfs-would-i-choose-if-i-were-starting-from-scratch/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Which Vanguard ETFs would I choose if I were starting from scratch?",
+   "summary": "For investors looking to turn a New Year's resolution into a long-term investment strategy, here's where I would start.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/which-vanguard-etfs-would-i-choose-if-i-were-starting-from-scratch/",
+   "published": "2026-12-18T01:20:44Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
    "type": "markets",
@@ -28,7 +109,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.17,
+   "change": 5.39,
    "headline": "Brokers name 3 ASX shares to buy (including Life360)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -93,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QBE",
    "name": "QBE Insurance",
-   "change": 0.27,
+   "change": 0.18,
    "headline": "Huge share price gains and decent dividends. QBE and Woodside show how it's done",
    "summary": "It's been a rewarding year for shareholders. Can they do it again?",
    "source": "Motley Fool Australia",
@@ -400,7 +481,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.17,
+   "change": 5.39,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -448,7 +529,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.79,
+   "change": 4.32,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -498,7 +579,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.38,
+   "change": -0.83,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -546,7 +627,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.51,
+   "change": -0.38,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -579,7 +660,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.75,
+   "change": 0.7,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1097,7 +1178,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 3.57,
+   "change": 2.16,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1219,88 +1300,6 @@ window.TA_FEED = {
    "tags": [
     "Currencies",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Controversial Whalers Way rocket site on Eyre Peninsula set for take-off",
-   "summary": "Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
-   "published": "2026-12-17T08:20:26Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.75,
-   "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-   "published": "2026-12-17T08:17:35Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "type": "stock",
-   "ticker": "XOM",
-   "name": "ExxonMobil",
-   "change": 2.2,
-   "headline": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "published": "2026-12-17T08:01:06Z",
-   "tags": [
-    "XOM"
-   ],
-   "quote": "XOM"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "published": "2026-12-17T06:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
