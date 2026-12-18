@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-18T01:54:38Z",
+ "updated": "2026-12-18T02:48:09Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/18/are-commonwealth-bank-shares-still-overvalued/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 1.04,
+   "headline": "Are Commonwealth Bank shares still overvalued?",
+   "summary": "Most of us own Commonwealth Bank shares. Should we buy more?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/18/are-commonwealth-bank-shares-still-overvalued/",
+   "published": "2026-12-18T02:17:44Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
    "type": "stock",
@@ -44,7 +60,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.31,
+   "change": -0.67,
    "headline": "Is the Qantas share price too cheap to ignore?",
    "summary": "The airline could be a considerably more profitable business by the end of the decade.",
    "source": "Motley Fool Australia",
@@ -109,7 +125,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.39,
+   "change": 5.06,
    "headline": "Brokers name 3 ASX shares to buy (including Life360)",
    "summary": "Let's see why analysts are recommending these shares to clients.",
    "source": "Motley Fool Australia",
@@ -174,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QBE",
    "name": "QBE Insurance",
-   "change": 0.18,
+   "change": 0.67,
    "headline": "Huge share price gains and decent dividends. QBE and Woodside show how it's done",
    "summary": "It's been a rewarding year for shareholders. Can they do it again?",
    "source": "Motley Fool Australia",
@@ -346,6 +362,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-17T21:59:21Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.fool.com.au/2026/12/18/an-11-yielding-asx-retirement-stock-to-consider-which-pays-its-investors-every-month/",
    "type": "markets",
    "ticker": "MKTS",
@@ -481,7 +513,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 5.39,
+   "change": 5.06,
    "headline": "3 fantastic ASX growth shares I'd buy and hold (including Life360)",
    "summary": "Let's see why these shares could be among the best to hold onto for the long term.",
    "source": "Motley Fool Australia",
@@ -529,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.32,
+   "change": 1.82,
    "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
@@ -579,7 +611,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.83,
+   "change": -0.91,
    "headline": "Prediction: Xero shares could double in 2027",
    "summary": "Here's what could drive the shares much higher next year.",
    "source": "Motley Fool Australia",
@@ -627,7 +659,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.38,
+   "change": -0.04,
    "headline": "Coles' November breach believed to be first known AI-assisted hack",
    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
    "source": "ABC News",
@@ -660,7 +692,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.7,
+   "change": -1.02,
    "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
    "source": "Cointelegraph",
@@ -1178,7 +1210,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 2.16,
+   "change": -0.13,
    "headline": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
    "source": "Cointelegraph",
@@ -1269,39 +1301,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash activates quantum-resistant payments in latest network upgrade",
-   "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
-   "published": "2026-12-17T09:26:02Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
-   "summary": "New Delhi has been aggressively working to pivot the Indian economy to focus more on exports, diversifying it from one led largely by domestic consumption.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "published": "2026-12-17T08:42:43Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
