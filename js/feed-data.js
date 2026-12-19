@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-19T11:36:10Z",
+ "updated": "2026-12-19T12:47:08Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "type": "stock",
+   "ticker": "DIS",
+   "name": "Disney",
+   "change": 2.18,
+   "headline": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "published": "2026-12-19T12:00:01Z",
+   "tags": [
+    "DIS"
+   ],
+   "quote": "DIS"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
    "type": "markets",
@@ -221,7 +237,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.25,
+   "change": 6.11,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -447,7 +463,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.25,
+   "change": 6.11,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -868,7 +884,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.81,
+   "change": 8.62,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -950,7 +966,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.25,
+   "change": 6.11,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -999,7 +1015,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.81,
+   "change": 8.62,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -1033,7 +1049,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 8.81,
+   "change": 8.62,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1287,22 +1303,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/huge-share-price-gains-and-decent-dividends-qbe-and-woodside-show-how-its-done/",
-   "type": "stock",
-   "ticker": "QBE",
-   "name": "QBE Insurance",
-   "change": 1.13,
-   "headline": "Huge share price gains and decent dividends. QBE and Woodside show how it's done",
-   "summary": "It's been a rewarding year for shareholders. Can they do it again?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/huge-share-price-gains-and-decent-dividends-qbe-and-woodside-show-how-its-done/",
-   "published": "2026-12-17T23:41:01Z",
-   "tags": [
-    "QBE"
-   ],
-   "quote": "QBE.AX"
   }
  ]
 };
