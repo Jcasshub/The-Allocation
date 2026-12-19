@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-19T10:35:45Z",
+ "updated": "2026-12-19T11:36:10Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Anthropic expands Claude safeguards on AI research",
+   "summary": "Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+   "published": "2026-12-19T07:32:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
    "type": "markets",
@@ -34,6 +50,23 @@ window.TA_FEED = {
    "url": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
    "published": "2026-12-19T02:41:37Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+   "published": "2026-12-19T00:10:18Z",
+   "tags": [
+    "Rates",
     "Markets"
    ],
    "quote": null
@@ -188,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.19,
+   "change": 6.25,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -414,7 +447,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.19,
+   "change": 6.25,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -835,7 +868,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 9.84,
+   "change": 8.81,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -917,7 +950,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.19,
+   "change": 6.25,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -966,7 +999,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 9.84,
+   "change": 8.81,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -1000,7 +1033,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 9.84,
+   "change": 8.81,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1270,38 +1303,6 @@ window.TA_FEED = {
     "QBE"
    ],
    "quote": "QBE.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "type": "stock",
-   "ticker": "MU",
-   "name": "Micron",
-   "change": -6.21,
-   "headline": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "published": "2026-12-17T23:28:55Z",
-   "tags": [
-    "MU"
-   ],
-   "quote": "MU"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.91,
-   "headline": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
-   "summary": "CNBC’s Jim Cramer said Amazon’s stock is poised for a breakout.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html",
-   "published": "2026-12-17T23:27:26Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
   }
  ]
 };
