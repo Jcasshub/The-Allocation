@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-19T18:41:01Z",
+ "updated": "2026-12-19T19:37:19Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/20/heres-the-dividend-forecast-out-to-2029-for-coles-shares-2/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": -0.68,
+   "headline": "Here's the dividend forecast out to 2029 for Coles shares",
+   "summary": "Are Coles a strong blue-chip option for dividends?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/20/heres-the-dividend-forecast-out-to-2029-for-coles-shares-2/",
+   "published": "2026-12-19T19:30:00Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/20/westpac-is-about-to-distribute-2-6-billion-in-dividends-to-shareholders/",
    "type": "stock",
@@ -349,7 +365,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.24,
+   "change": 2.89,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -575,7 +591,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.24,
+   "change": 2.89,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -996,7 +1012,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.64,
+   "change": 3.21,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -1078,7 +1094,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.24,
+   "change": 2.89,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -1127,7 +1143,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.64,
+   "change": 3.21,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -1161,7 +1177,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.64,
+   "change": 3.21,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1285,23 +1301,6 @@ window.TA_FEED = {
     "MU"
    ],
    "quote": "MU"
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": 0.86,
-   "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
-   "published": "2026-12-18T01:45:14Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
   }
  ]
 };
