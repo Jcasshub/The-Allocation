@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-19T17:31:42Z",
+ "updated": "2026-12-19T18:41:01Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/20/westpac-is-about-to-distribute-2-6-billion-in-dividends-to-shareholders/",
+   "type": "stock",
+   "ticker": "WBC",
+   "name": "Westpac",
+   "change": 1.11,
+   "headline": "Westpac is about to distribute $2.6 billion in dividends to shareholders",
+   "summary": "What can you expect to arrive in your bank account tomorrow?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/20/westpac-is-about-to-distribute-2-6-billion-in-dividends-to-shareholders/",
+   "published": "2026-12-19T18:30:00Z",
+   "tags": [
+    "WBC"
+   ],
+   "quote": "WBC.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "published": "2026-12-19T18:19:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
+   "summary": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+   "published": "2026-12-19T18:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
    "type": "markets",
@@ -301,7 +349,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.01,
+   "change": 2.24,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -527,7 +575,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.01,
+   "change": 2.24,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -948,7 +996,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.24,
+   "change": 2.64,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -1030,7 +1078,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.01,
+   "change": 2.24,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -1079,7 +1127,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.24,
+   "change": 2.64,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -1113,7 +1161,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.24,
+   "change": 2.64,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1254,54 +1302,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": "COIN"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/is-the-qantas-share-price-too-cheap-to-ignore-2/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": -0.2,
-   "headline": "Is the Qantas share price too cheap to ignore?",
-   "summary": "The airline could be a considerably more profitable business by the end of the decade.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/is-the-qantas-share-price-too-cheap-to-ignore-2/",
-   "published": "2026-12-18T01:38:26Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/appen-shares-have-been-climbing-higher-whats-going-on/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Appen shares have been climbing higher. What's going on?",
-   "summary": "The AI data provider has forecast a strong second half.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/appen-shares-have-been-climbing-higher-whats-going-on/",
-   "published": "2026-12-18T01:22:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/18/which-vanguard-etfs-would-i-choose-if-i-were-starting-from-scratch/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Which Vanguard ETFs would I choose if I were starting from scratch?",
-   "summary": "For investors looking to turn a New Year's resolution into a long-term investment strategy, here's where I would start.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/18/which-vanguard-etfs-would-i-choose-if-i-were-starting-from-scratch/",
-   "published": "2026-12-18T01:20:44Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
   }
  ]
 };
