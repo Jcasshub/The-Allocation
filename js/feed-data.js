@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T16:57:49Z",
+ "updated": "2026-12-20T17:52:17Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.5,
+   "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published": "2026-12-20T17:39:54Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
    "type": "markets",
@@ -158,7 +174,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.25,
+   "change": 0.41,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -577,7 +593,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.92,
+   "change": -0.14,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -803,7 +819,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.92,
+   "change": -0.14,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1224,7 +1240,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.25,
+   "change": 0.41,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -1281,23 +1297,6 @@ window.TA_FEED = {
    "published": "2026-12-18T11:03:17Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "published": "2026-12-18T10:20:37Z",
-   "tags": [
-    "Energy",
-    "Markets"
    ],
    "quote": null
   }
