@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T15:39:32Z",
+ "updated": "2026-12-20T16:57:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
@@ -158,7 +158,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.05,
+   "change": -1.25,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -577,7 +577,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -0.92,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -803,7 +803,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.14,
+   "change": -0.92,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1224,7 +1224,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.05,
+   "change": -1.25,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
