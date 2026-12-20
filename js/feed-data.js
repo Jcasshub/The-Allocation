@@ -2,16 +2,113 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T19:40:23Z",
+ "updated": "2026-12-20T20:56:55Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/21/5-things-to-watch-on-the-asx-200-on-monday-21-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Monday",
+   "summary": "It looks set to be a good start to the week for Aussie investors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/5-things-to-watch-on-the-asx-200-on-monday-21-december-2026/",
+   "published": "2026-12-20T20:44:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+   "type": "stock",
+   "ticker": "STO",
+   "name": "Santos",
+   "change": 0.54,
+   "headline": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
+   "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+   "published": "2026-12-20T20:34:05Z",
+   "tags": [
+    "STO"
+   ],
+   "quote": "STO.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/are-skinkandy-shares-the-next-great-asx-small-cap-share-to-buy/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Are Skinkandy shares the next great ASX small-cap share to buy?",
+   "summary": "Small shares can deliver big returns. Should investors get skin in the game with this stock?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/are-skinkandy-shares-the-next-great-asx-small-cap-share-to-buy/",
+   "published": "2026-12-20T20:30:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Insurance quote of $25,000 for fire-resilient home shocks couple",
+   "summary": "Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
+   "published": "2026-12-20T20:03:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/are-sigma-healthcare-shares-a-rare-buying-opportunity-in-one-of-australias-top-shares/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Are Sigma Healthcare shares a rare buying opportunity in one of Australia's top shares?",
+   "summary": "This looks like a very healthy opportunity to me.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/are-sigma-healthcare-shares-a-rare-buying-opportunity-in-one-of-australias-top-shares/",
+   "published": "2026-12-20T20:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
+   "summary": "Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
+   "published": "2026-12-20T19:53:19Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.42,
+   "change": -0.85,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -288,7 +385,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.22,
+   "change": -0.26,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -707,7 +804,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.42,
+   "change": -0.85,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -933,7 +1030,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.42,
+   "change": -0.85,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1200,102 +1297,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
    "published": "2026-12-18T14:02:18Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
-   "published": "2026-12-18T13:51:47Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.5,
-   "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "published": "2026-12-18T13:49:13Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-   "type": "stock",
-   "ticker": "NKE",
-   "name": "Nike",
-   "change": -6.64,
-   "headline": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-18T13:48:19Z",
-   "tags": [
-    "NKE"
-   ],
-   "quote": "NKE"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "type": "stock",
-   "ticker": "UBER",
-   "name": "Uber",
-   "change": 1.53,
-   "headline": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-   "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "published": "2026-12-18T13:41:33Z",
-   "tags": [
-    "UBER"
-   ],
-   "quote": "UBER"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-   "summary": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "published": "2026-12-18T13:39:23Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
-   "summary": "CarMax has more room to run as it starts to implement a turnaround strategy and positions itself to benefit from industry tailwinds, two analyst notes say.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
-   "published": "2026-12-18T13:36:14Z",
    "tags": [
     "Markets"
    ],
