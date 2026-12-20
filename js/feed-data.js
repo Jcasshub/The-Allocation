@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T17:52:17Z",
+ "updated": "2026-12-20T18:48:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "published": "2026-12-20T18:18:35Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "published": "2026-12-20T18:18:29Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "NZ bank's climate risk policy holds a warning for Australian home owners",
+   "summary": "As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
+   "published": "2026-12-20T18:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/why-is-australiansuper-buying-up-nextdc-shares/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 4.44,
+   "headline": "Why is AustralianSuper buying up NextDC shares?",
+   "summary": "The NextDC share price continues to rise. The question is how high will it go?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/why-is-australiansuper-buying-up-nextdc-shares/",
+   "published": "2026-12-20T18:00:00Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "type": "stock",
@@ -174,7 +239,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.41,
+   "change": 0.43,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -593,7 +658,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": -0.12,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -819,7 +884,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.14,
+   "change": -0.12,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1234,71 +1299,6 @@ window.TA_FEED = {
     "MU"
    ],
    "quote": "MU"
-  },
-  {
-   "id": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": 0.41,
-   "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
-   "published": "2026-12-18T12:00:07Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "published": "2026-12-18T12:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 2.5,
-   "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "published": "2026-12-18T12:00:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "OKX credits regulated derivatives for its European volume surge",
-   "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
-   "published": "2026-12-18T11:03:17Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
