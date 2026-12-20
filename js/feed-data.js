@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T08:44:22Z",
+ "updated": "2026-12-20T09:37:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -0.93,
+   "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+   "published": "2026-12-20T09:05:00Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
    "type": "crypto",
@@ -413,7 +430,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.0,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -639,7 +656,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.0,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1060,7 +1077,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.6,
+   "change": -0.93,
    "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
    "source": "Cointelegraph",
@@ -1142,7 +1159,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.0,
    "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
    "source": "Cointelegraph",
@@ -1191,7 +1208,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.6,
+   "change": -0.93,
    "headline": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
    "source": "Cointelegraph",
@@ -1225,7 +1242,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.6,
+   "change": -0.93,
    "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
@@ -1285,22 +1302,6 @@ window.TA_FEED = {
     "BHP"
    ],
    "quote": "BHP.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Site of controversial proposed abalone farm in Victoria to be sold",
-   "summary": "An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966",
-   "published": "2026-12-18T02:48:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
