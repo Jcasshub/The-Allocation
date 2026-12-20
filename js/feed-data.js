@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T20:56:55Z",
+ "updated": "2026-12-20T21:49:08Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/21/the-10-most-shorted-asx-shares-including-nextdc-and-wisetech/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 4.44,
+   "headline": "The 10 most shorted ASX shares (including NextDC and WiseTech)",
+   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/the-10-most-shorted-asx-shares-including-nextdc-and-wisetech/",
+   "published": "2026-12-20T21:32:24Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "published": "2026-12-20T21:30:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Government takes $500 from man's bank account to pay someone else's fine",
+   "summary": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+   "published": "2026-12-20T21:11:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/2-asx-undervalued-shares-tipped-to-grow-up-to-83-in-the-next-12-months/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX undervalued shares tipped to grow up to 83% in the next 12 months",
+   "summary": "These stocks could be undervalued and deliver good returns.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/2-asx-undervalued-shares-tipped-to-grow-up-to-83-in-the-next-12-months/",
+   "published": "2026-12-20T21:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/21/5-things-to-watch-on-the-asx-200-on-monday-21-december-2026/",
    "type": "markets",
@@ -108,7 +172,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.85,
+   "change": -1.91,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -385,7 +449,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.26,
+   "change": -1.66,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -804,7 +868,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.85,
+   "change": -1.91,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1030,7 +1094,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.85,
+   "change": -1.91,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1233,70 +1297,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
    "published": "2026-12-18T14:38:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bitget secures Dubai license for spot and margin crypto trading",
-   "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
-   "published": "2026-12-18T14:35:31Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "summary": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "published": "2026-12-18T14:32:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
-   "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "published": "2026-12-18T14:21:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Our top 10 things to watch in the stock market Friday",
-   "summary": "Micron shares are falling after earnings didn't check all our boxes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-   "published": "2026-12-18T14:02:18Z",
    "tags": [
     "Markets"
    ],
