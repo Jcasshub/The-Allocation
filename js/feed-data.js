@@ -2,10 +2,123 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T20:43:03Z",
+ "updated": "2026-12-21T21:42:38Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/22/harvey-norman-is-now-the-time-to-buy-after-a-44-share-price-drop/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Harvey Norman: Is now the time to buy after a 44% share price drop?",
+   "summary": "This business could be one of the most underrated on the ASX.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/harvey-norman-is-now-the-time-to-buy-after-a-44-share-price-drop/",
+   "published": "2026-12-21T21:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "published": "2026-12-21T21:13:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/why-coles-and-these-asx-dividend-stocks-are-my-top-picks-for-2027/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": -0.13,
+   "headline": "Why Coles and these ASX dividend stocks are my top picks for 2027",
+   "summary": "These shares could be worth considering if you're looking for income next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/why-coles-and-these-asx-dividend-stocks-are-my-top-picks-for-2027/",
+   "published": "2026-12-21T21:07:44Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
+   "published": "2026-12-21T21:00:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/2-asx-stocks-recommended-to-buy-including-qantas-experts/",
+   "type": "stock",
+   "ticker": "QAN",
+   "name": "Qantas",
+   "change": -0.31,
+   "headline": "2 ASX stocks recommended to buy (including Qantas): Experts",
+   "summary": "Can these stocks fly higher for investors?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/2-asx-stocks-recommended-to-buy-including-qantas-experts/",
+   "published": "2026-12-21T21:00:00Z",
+   "tags": [
+    "QAN"
+   ],
+   "quote": "QAN.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/5-things-to-watch-on-the-asx-200-on-tuesday-22-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Tuesday",
+   "summary": "Another positive session for Aussie investors is expected today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/5-things-to-watch-on-the-asx-200-on-tuesday-22-december-2026/",
+   "published": "2026-12-21T20:43:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
+   "type": "stock",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": 0.56,
+   "headline": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
+   "published": "2026-12-21T20:38:35Z",
+   "tags": [
+    "JPM",
+    "Crypto"
+   ],
+   "quote": "JPM"
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
    "type": "markets",
@@ -56,11 +169,27 @@ window.TA_FEED = {
    "quote": "PME.AX"
   },
   {
+   "id": "https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
+   "summary": "The pool's troubled refurbishment created political headaches for Trump, who repeatedly sought to blame vandals for issues with the Reflecting Pool.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html",
+   "published": "2026-12-21T20:26:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.07,
+   "change": 0.16,
    "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
    "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
    "source": "CNBC",
@@ -76,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.97,
+   "change": 1.98,
    "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -140,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -5.87,
+   "change": -3.67,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -157,7 +286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.07,
+   "change": 0.16,
    "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
    "source": "CNBC",
@@ -205,7 +334,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -0.29,
+   "change": -0.27,
    "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
    "source": "CNBC",
@@ -221,7 +350,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -5.57,
+   "change": -4.21,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -254,7 +383,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.7,
+   "change": -3.39,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -368,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.97,
+   "change": 1.98,
    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "source": "CNBC",
@@ -496,7 +625,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 2.13,
+   "change": 2.02,
    "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
    "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
    "source": "CNBC",
@@ -512,7 +641,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.07,
+   "change": 0.16,
    "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -545,7 +674,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.7,
+   "change": -3.39,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -594,7 +723,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 3.42,
+   "change": 3.37,
    "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
    "source": "Cointelegraph",
@@ -611,7 +740,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.56,
+   "change": 1.46,
    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "source": "CNBC",
@@ -659,7 +788,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.7,
+   "change": -3.39,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -742,7 +871,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -2.22,
+   "change": -2.18,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -775,7 +904,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.7,
+   "change": -3.39,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -872,7 +1001,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.07,
+   "change": 0.16,
    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "source": "CNBC",
@@ -905,7 +1034,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.56,
+   "change": 1.46,
    "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
    "source": "Cointelegraph",
@@ -1173,138 +1302,6 @@ window.TA_FEED = {
     "STO"
    ],
    "quote": "STO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/are-skinkandy-shares-the-next-great-asx-small-cap-share-to-buy/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Are Skinkandy shares the next great ASX small-cap share to buy?",
-   "summary": "Small shares can deliver big returns. Should investors get skin in the game with this stock?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/are-skinkandy-shares-the-next-great-asx-small-cap-share-to-buy/",
-   "published": "2026-12-20T20:30:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "ASX gains 1per cent in broad rally; market strategist says 2027 recession a 'coin toss' — as it happened",
-   "summary": "The ASX makes solid 1 per cent gain, while a leading market strategist says the odds of an Australian recession is a \"coin toss\".",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
-   "published": "2026-12-20T20:06:25Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Insurance quote of $25,000 for fire-resilient home shocks couple",
-   "summary": "Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
-   "published": "2026-12-20T20:03:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/are-sigma-healthcare-shares-a-rare-buying-opportunity-in-one-of-australias-top-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Are Sigma Healthcare shares a rare buying opportunity in one of Australia's top shares?",
-   "summary": "This looks like a very healthy opportunity to me.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/are-sigma-healthcare-shares-a-rare-buying-opportunity-in-one-of-australias-top-shares/",
-   "published": "2026-12-20T20:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
-   "summary": "Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
-   "published": "2026-12-20T19:53:19Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -4.7,
-   "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-   "published": "2026-12-20T19:00:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-   "type": "stock",
-   "ticker": "UBER",
-   "name": "Uber",
-   "change": 1.16,
-   "headline": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
-   "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-   "published": "2026-12-20T18:43:38Z",
-   "tags": [
-    "UBER"
-   ],
-   "quote": "UBER"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-   "published": "2026-12-20T18:18:35Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
