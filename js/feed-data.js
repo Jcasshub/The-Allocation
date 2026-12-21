@@ -2,16 +2,97 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T18:51:01Z",
+ "updated": "2026-12-21T19:46:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/22/the-asx-share-ive-bought-the-most-of-in-2026-and-why-ill-top-it-up-in-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The ASX share I've bought the most of in 2026 (and why I'll top it up in 2027)",
+   "summary": "From joining the capital raising to adding more through the year, it's been my biggest ASX buy of 2026. Here's why I'm not done yet.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/the-asx-share-ive-bought-the-most-of-in-2026-and-why-ill-top-it-up-in-2027/",
+   "published": "2026-12-21T19:42:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+   "type": "crypto",
+   "ticker": "SOL",
+   "name": "Solana",
+   "change": -5.02,
+   "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+   "published": "2026-12-21T19:25:26Z",
+   "tags": [
+    "SOL",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -0.51,
+   "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published": "2026-12-21T19:15:23Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This e-commerce software stock is emerging as an unlikely AI winner",
+   "summary": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+   "published": "2026-12-21T19:12:51Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/2-asx-dividend-shares-id-use-to-generate-500-a-month-in-2027-2/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX dividend shares I'd use to generate $500 a month in 2027",
+   "summary": "I’d rate these businesses as a compelling buy for the dividend income.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/2-asx-dividend-shares-id-use-to-generate-500-a-month-in-2027-2/",
+   "published": "2026-12-21T19:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -0.46,
+   "change": -0.45,
    "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
    "source": "CNBC",
@@ -27,7 +108,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.78,
+   "change": -4.81,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -60,7 +141,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.29,
+   "change": -4.39,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -174,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.5,
+   "change": 1.62,
    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "source": "CNBC",
@@ -302,7 +383,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 1.18,
+   "change": 2.19,
    "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
    "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
    "source": "CNBC",
@@ -318,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.31,
+   "change": -0.51,
    "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -351,7 +432,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.29,
+   "change": -4.39,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -400,7 +481,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 3.9,
+   "change": 3.92,
    "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
    "source": "Cointelegraph",
@@ -417,7 +498,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.71,
+   "change": 1.46,
    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "source": "CNBC",
@@ -465,7 +546,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.29,
+   "change": -4.39,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -548,7 +629,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -1.99,
+   "change": -1.96,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -581,7 +662,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.29,
+   "change": -4.39,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -678,7 +759,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.31,
+   "change": -0.51,
    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "source": "CNBC",
@@ -711,7 +792,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.71,
+   "change": 1.46,
    "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
    "source": "Cointelegraph",
@@ -1067,7 +1148,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.29,
+   "change": -4.39,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -1084,7 +1165,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 0.65,
+   "change": 0.93,
    "headline": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
    "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
    "source": "ABC News",
@@ -1165,7 +1246,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.31,
+   "change": -0.51,
    "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "source": "CNBC",
@@ -1221,87 +1302,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
    "published": "2026-12-20T13:26:34Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "published": "2026-12-20T13:08:38Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-   "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-   "published": "2026-12-20T13:04:02Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Running shoes are booming. Wall Street isn't sold",
-   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "published": "2026-12-20T13:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "published": "2026-12-20T12:45:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-   "summary": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "published": "2026-12-20T12:33:47Z",
-   "tags": [
-    "Energy",
     "Markets"
    ],
    "quote": null
