@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T15:51:14Z",
+ "updated": "2026-12-21T16:49:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "published": "2026-12-21T16:34:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "We're buying more shares of our other 2 financial stocks",
+   "summary": "We're stepping back in with a few more buys as the market attempts to work off its oversold condition from last week",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+   "published": "2026-12-21T16:15:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/some-fast-food-stocks-are-attempting-to-break-out-josh-brown-on-how-to-trade-them.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
+   "summary": "Josh and Sean review the various restaurant and fast food stocks on the Best Stocks list.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/some-fast-food-stocks-are-attempting-to-break-out-josh-brown-on-how-to-trade-them.html",
+   "published": "2026-12-21T16:07:06Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+   "summary": "A Santa Claus rally could give the stock market just the push it needs to get out of a downtrend.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
+   "published": "2026-12-21T15:58:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
    "type": "markets",
@@ -28,7 +92,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.57,
+   "change": 1.2,
    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "source": "CNBC",
@@ -156,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.62,
+   "change": -0.14,
    "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
    "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
    "source": "CNBC",
@@ -172,7 +236,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.62,
+   "change": 0.31,
    "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -205,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.64,
+   "change": -2.65,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -254,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 4.88,
+   "change": 4.79,
    "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
    "source": "Cointelegraph",
@@ -271,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 2.67,
+   "change": 2.46,
    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "source": "CNBC",
@@ -319,7 +383,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.64,
+   "change": -2.65,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -402,7 +466,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -2.18,
+   "change": -1.82,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -435,7 +499,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.64,
+   "change": -2.65,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -532,7 +596,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.62,
+   "change": 0.31,
    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "source": "CNBC",
@@ -565,7 +629,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 2.67,
+   "change": 2.46,
    "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
    "source": "Cointelegraph",
@@ -921,7 +985,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.64,
+   "change": -2.65,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -938,7 +1002,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 1.2,
+   "change": 0.8,
    "headline": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
    "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
    "source": "ABC News",
@@ -1019,7 +1083,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.62,
+   "change": 0.31,
    "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "source": "CNBC",
@@ -1165,7 +1229,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BRK.B",
    "name": "Berkshire Hathaway",
-   "change": 0.22,
+   "change": -0.09,
    "headline": "New Berkshire buys push its Delta stake above 10%",
    "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
    "source": "CNBC",
@@ -1181,7 +1245,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 2.67,
+   "change": 2.46,
    "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
    "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
    "source": "Cointelegraph",
@@ -1198,7 +1262,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.43,
+   "change": -3.57,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1241,70 +1305,6 @@ window.TA_FEED = {
     "360"
    ],
    "quote": "360.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/20/top-brokers-name-3-asx-shares-to-buy-next-week-20-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Top brokers name 3 ASX shares to buy next week",
-   "summary": "Brokers gave buy ratings to these ASX shares last week. Why are they bullish?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/20/top-brokers-name-3-asx-shares-to-buy-next-week-20-december-2026/",
-   "published": "2026-12-19T22:11:07Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/20/heres-the-dividend-forecast-out-to-2029-for-coles-shares-2/",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": -0.13,
-   "headline": "Here's the dividend forecast out to 2029 for Coles shares",
-   "summary": "Are Coles a strong blue-chip option for dividends?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/20/heres-the-dividend-forecast-out-to-2029-for-coles-shares-2/",
-   "published": "2026-12-19T19:30:00Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/20/westpac-is-about-to-distribute-2-6-billion-in-dividends-to-shareholders/",
-   "type": "stock",
-   "ticker": "WBC",
-   "name": "Westpac",
-   "change": 2.01,
-   "headline": "Westpac is about to distribute $2.6 billion in dividends to shareholders",
-   "summary": "What can you expect to arrive in your bank account tomorrow?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/20/westpac-is-about-to-distribute-2-6-billion-in-dividends-to-shareholders/",
-   "published": "2026-12-19T18:30:00Z",
-   "tags": [
-    "WBC"
-   ],
-   "quote": "WBC.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "published": "2026-12-19T18:19:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
