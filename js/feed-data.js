@@ -2,10 +2,140 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T12:58:51Z",
+ "updated": "2026-12-21T14:03:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "summary": "Futures are in the green, looking to extend last week's three-day winning streak.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "published": "2026-12-21T13:53:03Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Aptos community approves post-quantum signatures with 100% support",
+   "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
+   "published": "2026-12-21T13:51:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "published": "2026-12-21T13:45:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+   "type": "stock",
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": -6.64,
+   "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+   "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+   "published": "2026-12-21T13:35:01Z",
+   "tags": [
+    "NKE"
+   ],
+   "quote": "NKE"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.5,
+   "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
+   "summary": "Here are the biggest calls on Wall Street on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
+   "published": "2026-12-21T13:32:35Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
+   "summary": "Dollar General is likely to get a boost as tough economic conditions bring more affluent customers to its stores, per Stifel.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+   "published": "2026-12-21T13:29:02Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.76,
+   "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+   "published": "2026-12-21T13:28:07Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How wealthy investors use stock-market volatility to save on taxes",
+   "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "published": "2026-12-21T13:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
    "type": "crypto",
@@ -92,7 +222,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.1,
+   "change": -2.76,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -155,11 +285,27 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.fool.com.au/2026/12/21/silver-mines-shares-surge-as-the-company-hits-back-after-development-application-refusal/",
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -0.68,
+   "change": -1.15,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -192,7 +338,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.1,
+   "change": -2.76,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -678,7 +824,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.1,
+   "change": -2.76,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -955,7 +1101,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.23,
+   "change": -3.12,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1158,152 +1304,6 @@ window.TA_FEED = {
     "DIS"
    ],
    "quote": "DIS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic expands Claude safeguards on AI research",
-   "summary": "Under the company's new policy, Claude will refuse requests related to pretraining, the first stage of building large language models.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
-   "published": "2026-12-19T07:32:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Space sector disappointed by failure to launch Australian astronaut",
-   "summary": "The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
-   "published": "2026-12-19T07:25:07Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "End of an era as David Jones stores begin to close",
-   "summary": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
-   "published": "2026-12-19T02:41:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "summary": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-   "published": "2026-12-19T00:10:18Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-   "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "published": "2026-12-18T23:14:06Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/19/why-i-think-the-ndq-etf-could-make-you-rich/",
-   "type": "etf",
-   "ticker": "NDQ",
-   "name": "Betashares Nasdaq 100 ETF",
-   "change": 2.97,
-   "headline": "Why I think the NDQ ETF could make you rich",
-   "summary": "This popular fund has delivered strong returns in the past.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/19/why-i-think-the-ndq-etf-could-make-you-rich/",
-   "published": "2026-12-18T22:41:07Z",
-   "tags": [
-    "NDQ",
-    "ETFs"
-   ],
-   "quote": "NDQ.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/19/3-no-brainer-asx-shares-to-buy-and-hold-forever/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "3 no-brainer ASX shares to buy and hold forever",
-   "summary": "Let's see what these top shares offer investors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/19/3-no-brainer-asx-shares-to-buy-and-hold-forever/",
-   "published": "2026-12-18T22:17:48Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "published": "2026-12-18T22:13:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Binance restricts KuCoin transactions following EU sanctions",
-   "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
-   "published": "2026-12-18T22:05:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
