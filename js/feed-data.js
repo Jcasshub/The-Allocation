@@ -2,10 +2,92 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T01:28:46Z",
+ "updated": "2026-12-21T02:55:02Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/21/how-much-would-i-need-invested-in-bhp-shares-to-receive-500-a-month-in-dividends/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 0.51,
+   "headline": "How much would I need invested in BHP shares to receive $500 a month in dividends?",
+   "summary": "Investors could be receiving even more passive income from their investment by the end of the decade.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/how-much-would-i-need-invested-in-bhp-shares-to-receive-500-a-month-in-dividends/",
+   "published": "2026-12-21T02:42:41Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/droneshield-shares-are-up-almost-10-whats-going-on/",
+   "type": "stock",
+   "ticker": "DRO",
+   "name": "DroneShield",
+   "change": 11.03,
+   "headline": "DroneShield shares are up almost 10%. What's going on?",
+   "summary": "The volatile stock is having a good day.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/droneshield-shares-are-up-almost-10-whats-going-on/",
+   "published": "2026-12-21T02:19:16Z",
+   "tags": [
+    "DRO"
+   ],
+   "quote": "DRO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 2.5,
+   "headline": "Nvidia customer Megaspeed could face further action in Singapore",
+   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "published": "2026-12-21T02:02:34Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/64-us-cents-why-a-weak-aussie-dollar-is-bad-news-for-your-pocket/",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "64 US cents: Why a weak Aussie dollar is bad news for your pocket",
+   "summary": "A lower dollar can mean higher prices.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/64-us-cents-why-a-weak-aussie-dollar-is-bad-news-for-your-pocket/",
+   "published": "2026-12-21T01:44:29Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+   "type": "stock",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": 2.95,
+   "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+   "published": "2026-12-21T01:32:03Z",
+   "tags": [
+    "MSFT",
+    "Crypto"
+   ],
+   "quote": "MSFT"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/21/why-id-buy-these-betashares-etfs-with-5000-for-2027/",
    "type": "etf",
@@ -27,7 +109,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 2.4,
+   "change": 2.57,
    "headline": "Leading brokers name 3 ASX shares to buy (including WiseTech)",
    "summary": "Brokers believe that now could be the time to buy these shares.",
    "source": "Motley Fool Australia",
@@ -108,7 +190,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 8.37,
+   "change": 10.4,
    "headline": "Pro Medicus wins $288 million contract. Should I buy shares?",
    "summary": "The medical imaging company has secured almost half a billion dollars in new contracts in less than a week.",
    "source": "Motley Fool Australia",
@@ -140,7 +222,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.06,
+   "change": 1.79,
    "headline": "Aldi hit by cyberattack just days after Woolworths. What happens if the entire sector goes down?",
    "summary": "Back-to-back cyberattacks at Woolworths and Aldi have ASX investors considering what the unthinkable might look like.",
    "source": "Motley Fool Australia",
@@ -172,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 1.6,
+   "change": 1.14,
    "headline": "The 10 most shorted ASX shares (including NextDC and WiseTech)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -252,7 +334,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 1.3,
+   "change": 0.97,
    "headline": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
    "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
    "source": "ABC News",
@@ -333,7 +415,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.13,
+   "change": -1.95,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -415,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 1.6,
+   "change": 1.14,
    "headline": "Why is AustralianSuper buying up NextDC shares?",
    "summary": "The NextDC share price continues to rise. The question is how high will it go?",
    "source": "Motley Fool Australia",
@@ -610,7 +692,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.9,
+   "change": -2.91,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -643,7 +725,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 4.43,
+   "change": 4.27,
    "headline": "Should I buy Catapult, Life360, WiseTech, and Xero shares?",
    "summary": "There is a lot to like about these tech stocks.",
    "source": "Motley Fool Australia",
@@ -675,7 +757,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 0.34,
+   "change": 0.73,
    "headline": "Here's the dividend forecast out to 2029 for Coles shares",
    "summary": "Are Coles a strong blue-chip option for dividends?",
    "source": "Motley Fool Australia",
@@ -691,7 +773,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": 0.52,
+   "change": 1.42,
    "headline": "Westpac is about to distribute $2.6 billion in dividends to shareholders",
    "summary": "What can you expect to arrive in your bank account tomorrow?",
    "source": "Motley Fool Australia",
@@ -900,7 +982,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "NDQ",
    "name": "Betashares Nasdaq 100 ETF",
-   "change": 2.26,
+   "change": 2.61,
    "headline": "Why I think the NDQ ETF could make you rich",
    "summary": "This popular fund has delivered strong returns in the past.",
    "source": "Motley Fool Australia",
@@ -965,7 +1047,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": 0.52,
+   "change": 1.42,
    "headline": "Considering buying Westpac shares? Here's the view of 9 experts on whether it's a buy, hold or sell",
    "summary": "What’s the verdict from professional investors on Westpac?",
    "source": "Motley Fool Australia",
@@ -1013,7 +1095,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NWL",
    "name": "Netwealth",
-   "change": 2.32,
+   "change": 2.93,
    "headline": "Why I'd invest $10,000 in Netwealth and these ASX 200 shares",
    "summary": "I think the market could be underestimating the longer-term potential of these businesses.",
    "source": "Motley Fool Australia",
@@ -1029,7 +1111,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.13,
+   "change": -1.95,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1142,7 +1224,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DRO",
    "name": "DroneShield",
-   "change": 9.25,
+   "change": 11.03,
    "headline": "Is DroneShield a stock I'd be comfortable owning for the next 10 years?",
    "summary": "I think some of its biggest growth opportunities over the next decade could come from outside the defence industry.",
    "source": "Motley Fool Australia",
@@ -1174,7 +1256,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -1.45,
+   "change": -1.18,
    "headline": "3 things that could move the CSL share price in 2027",
    "summary": "I suspect shareholders could be in for another eventful 12 months.",
    "source": "Motley Fool Australia",
@@ -1216,90 +1298,6 @@ window.TA_FEED = {
     "MU"
    ],
    "quote": "MU"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "published": "2026-12-18T18:15:23Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": 2.75,
-   "headline": "Apple is showing early signs of a longer-term comeback. What the charts say",
-   "summary": "Apple’s recent pullback could offer a short-term buying opportunity.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-   "published": "2026-12-18T18:08:35Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.13,
-   "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
-   "published": "2026-12-18T17:40:44Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "published": "2026-12-18T17:37:18Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/19/tempted-by-5-75-term-deposits-heres-the-maths-that-will-make-you-think-twice/",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Tempted by 5.75% term deposits? Here's the maths that will make you think twice",
-   "summary": "What are you really left with after tax and inflation are taken into account?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/19/tempted-by-5-75-term-deposits-heres-the-maths-that-will-make-you-think-twice/",
-   "published": "2026-12-18T17:30:00Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
