@@ -2,10 +2,76 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T17:43:52Z",
+ "updated": "2026-12-21T18:51:01Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": -0.46,
+   "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "published": "2026-12-21T18:27:13Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -4.78,
+   "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+   "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+   "published": "2026-12-21T18:26:41Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Collapsed sunscreen maker Wild Child facing $20m in creditor claims",
+   "summary": "The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
+   "published": "2026-12-21T18:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -4.29,
+   "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+   "published": "2026-12-21T17:42:56Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
    "type": "crypto",
@@ -108,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.64,
+   "change": 1.5,
    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "source": "CNBC",
@@ -236,7 +302,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.91,
+   "change": 1.18,
    "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
    "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
    "source": "CNBC",
@@ -252,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.58,
+   "change": 0.31,
    "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -285,7 +351,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.86,
+   "change": -4.29,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -334,7 +400,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 4.64,
+   "change": 3.9,
    "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
    "source": "Cointelegraph",
@@ -351,7 +417,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 2.15,
+   "change": 1.71,
    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "source": "CNBC",
@@ -399,7 +465,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.86,
+   "change": -4.29,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -482,7 +548,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -2.0,
+   "change": -1.99,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -515,7 +581,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.86,
+   "change": -4.29,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -612,7 +678,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.58,
+   "change": 0.31,
    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "source": "CNBC",
@@ -645,7 +711,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 2.15,
+   "change": 1.71,
    "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
    "source": "Cointelegraph",
@@ -1001,7 +1067,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.86,
+   "change": -4.29,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -1018,7 +1084,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 0.66,
+   "change": 0.65,
    "headline": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
    "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
    "source": "ABC News",
@@ -1099,7 +1165,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.58,
+   "change": 0.31,
    "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "source": "CNBC",
@@ -1237,72 +1303,6 @@ window.TA_FEED = {
    "tags": [
     "Energy",
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "type": "stock",
-   "ticker": "BRK.B",
-   "name": "Berkshire Hathaway",
-   "change": -0.06,
-   "headline": "New Berkshire buys push its Delta stake above 10%",
-   "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "published": "2026-12-20T12:30:21Z",
-   "tags": [
-    "BRK.B"
-   ],
-   "quote": "BRK-B"
-  },
-  {
-   "id": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 2.15,
-   "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
-   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
-   "published": "2026-12-20T11:53:00Z",
-   "tags": [
-    "MSFT",
-    "Crypto"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -4.46,
-   "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-   "published": "2026-12-20T09:05:00Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
-   "published": "2026-12-20T07:43:00Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
