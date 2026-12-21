@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T09:00:11Z",
+ "updated": "2026-12-21T09:59:30Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+   "published": "2026-12-21T09:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "type": "markets",
@@ -45,7 +61,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -0.83,
+   "change": -0.41,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -78,7 +94,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.41,
+   "change": -2.48,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -564,7 +580,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.41,
+   "change": -2.48,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -841,7 +857,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.95,
+   "change": -3.44,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1260,7 +1276,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.41,
+   "change": -2.48,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1283,22 +1299,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
    "published": "2026-12-18T20:49:01Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-   "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-   "published": "2026-12-18T20:42:03Z",
    "tags": [
     "Crypto"
    ],
