@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-20T23:43:03Z",
+ "updated": "2026-12-21T01:28:46Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/21/why-id-buy-these-betashares-etfs-with-5000-for-2027/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Why I'd buy these Betashares ETFs with $5,000 for 2027",
+   "summary": "Here's how I would balance broad market exposure with some of my favourite long-term investment themes.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/why-id-buy-these-betashares-etfs-with-5000-for-2027/",
+   "published": "2026-12-21T01:26:21Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/leading-brokers-name-3-asx-shares-to-buy-including-wisetech/",
+   "type": "stock",
+   "ticker": "WTC",
+   "name": "WiseTech Global",
+   "change": 2.4,
+   "headline": "Leading brokers name 3 ASX shares to buy (including WiseTech)",
+   "summary": "Brokers believe that now could be the time to buy these shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/leading-brokers-name-3-asx-shares-to-buy-including-wisetech/",
+   "published": "2026-12-21T00:37:56Z",
+   "tags": [
+    "WTC"
+   ],
+   "quote": "WTC.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/wam-microcap-shares-a-10-dividend-yield-while-you-wait-for-rate-cuts/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "WAM Microcap shares: A 10% dividend yield while you wait for rate cuts",
+   "summary": "Most 10% yields end in a dividend cut. Here’s why WAM Microcap is built differently while investors wait for the cycle to turn.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/wam-microcap-shares-a-10-dividend-yield-while-you-wait-for-rate-cuts/",
+   "published": "2026-12-21T00:35:37Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/21/how-much-dividend-income-could-100000-invested-in-the-big-four-banks-generate/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How much dividend income could $100,000 invested in the big four banks generate?",
+   "summary": "I've crunched the numbers using the latest dividend forecasts from analysts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/21/how-much-dividend-income-could-100000-invested-in-the-big-four-banks-generate/",
+   "published": "2026-12-20T23:50:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "published": "2026-12-20T23:45:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
    "type": "markets",
@@ -27,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 5.95,
+   "change": 8.37,
    "headline": "Pro Medicus wins $288 million contract. Should I buy shares?",
    "summary": "The medical imaging company has secured almost half a billion dollars in new contracts in less than a week.",
    "source": "Motley Fool Australia",
@@ -59,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.15,
+   "change": 1.06,
    "headline": "Aldi hit by cyberattack just days after Woolworths. What happens if the entire sector goes down?",
    "summary": "Back-to-back cyberattacks at Woolworths and Aldi have ASX investors considering what the unthinkable might look like.",
    "source": "Motley Fool Australia",
@@ -91,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -0.99,
+   "change": 1.6,
    "headline": "The 10 most shorted ASX shares (including NextDC and WiseTech)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -171,7 +252,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.97,
+   "change": 1.3,
    "headline": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
    "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
    "source": "ABC News",
@@ -252,7 +333,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.67,
+   "change": -2.13,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -334,7 +415,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -0.99,
+   "change": 1.6,
    "headline": "Why is AustralianSuper buying up NextDC shares?",
    "summary": "The NextDC share price continues to rise. The question is how high will it go?",
    "source": "Motley Fool Australia",
@@ -529,7 +610,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.72,
+   "change": -2.9,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -562,7 +643,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "360",
    "name": "Life360",
-   "change": 3.91,
+   "change": 4.43,
    "headline": "Should I buy Catapult, Life360, WiseTech, and Xero shares?",
    "summary": "There is a lot to like about these tech stocks.",
    "source": "Motley Fool Australia",
@@ -594,7 +675,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 1.31,
+   "change": 0.34,
    "headline": "Here's the dividend forecast out to 2029 for Coles shares",
    "summary": "Are Coles a strong blue-chip option for dividends?",
    "source": "Motley Fool Australia",
@@ -610,7 +691,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": 1.16,
+   "change": 0.52,
    "headline": "Westpac is about to distribute $2.6 billion in dividends to shareholders",
    "summary": "What can you expect to arrive in your bank account tomorrow?",
    "source": "Motley Fool Australia",
@@ -819,7 +900,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "NDQ",
    "name": "Betashares Nasdaq 100 ETF",
-   "change": 2.77,
+   "change": 2.26,
    "headline": "Why I think the NDQ ETF could make you rich",
    "summary": "This popular fund has delivered strong returns in the past.",
    "source": "Motley Fool Australia",
@@ -884,7 +965,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WBC",
    "name": "Westpac",
-   "change": 1.16,
+   "change": 0.52,
    "headline": "Considering buying Westpac shares? Here's the view of 9 experts on whether it's a buy, hold or sell",
    "summary": "What’s the verdict from professional investors on Westpac?",
    "source": "Motley Fool Australia",
@@ -932,7 +1013,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NWL",
    "name": "Netwealth",
-   "change": 2.14,
+   "change": 2.32,
    "headline": "Why I'd invest $10,000 in Netwealth and these ASX 200 shares",
    "summary": "I think the market could be underestimating the longer-term potential of these businesses.",
    "source": "Motley Fool Australia",
@@ -948,7 +1029,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.67,
+   "change": -2.13,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1061,7 +1142,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DRO",
    "name": "DroneShield",
-   "change": 7.83,
+   "change": 9.25,
    "headline": "Is DroneShield a stock I'd be comfortable owning for the next 10 years?",
    "summary": "I think some of its biggest growth opportunities over the next decade could come from outside the defence industry.",
    "source": "Motley Fool Australia",
@@ -1093,7 +1174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -0.6,
+   "change": -1.45,
    "headline": "3 things that could move the CSL share price in 2027",
    "summary": "I suspect shareholders could be in for another eventful 12 months.",
    "source": "Motley Fool Australia",
@@ -1174,7 +1255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.67,
+   "change": -2.13,
    "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "source": "Cointelegraph",
@@ -1216,86 +1297,6 @@ window.TA_FEED = {
    "published": "2026-12-18T17:30:00Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "published": "2026-12-18T17:09:50Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "published": "2026-12-18T16:59:15Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": 0.92,
-   "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "published": "2026-12-18T16:35:38Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/bank-stocks-get-upgrade-after-record-losing-streak-makes-them-cheap.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Bank stocks get another upgrade after record losing streak makes them cheap",
-   "summary": "Oppenheimer upgraded Wells Fargo & Company and Citigroup to outperform, a new note from one of its analysts shows.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-get-upgrade-after-record-losing-streak-makes-them-cheap.html",
-   "published": "2026-12-18T16:28:51Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
-   "summary": "Constellation Energy's strong earnings, nuclear power expansion and growing electricity demand present a buying opportunity as data center concerns weigh on shares.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
-   "published": "2026-12-18T16:23:08Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
