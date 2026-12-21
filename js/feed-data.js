@@ -2,16 +2,33 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T05:59:16Z",
+ "updated": "2026-12-21T07:22:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Investors are betting on a bond bounce in 2027. Here's why",
+   "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "published": "2026-12-21T06:00:01Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/21/silver-mines-shares-surge-as-the-company-hits-back-after-development-application-refusal/",
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": 0.08,
+   "change": -0.25,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -44,7 +61,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.55,
+   "change": -1.02,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -460,6 +477,23 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "ASX gains 1per cent in broad rally; market strategist says 2027 recession a 'coin toss' — as it happened",
+   "summary": "The ASX makes solid 1 per cent gain, while a leading market strategist says the odds of an Australian recession is a \"coin toss\".",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+   "published": "2026-12-20T20:06:25Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
    "type": "markets",
    "ticker": "MKTS",
@@ -513,7 +547,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.55,
+   "change": -1.02,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -790,7 +824,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.06,
+   "change": -1.49,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1209,7 +1243,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.55,
+   "change": -1.02,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1264,38 +1298,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
    "published": "2026-12-18T20:01:52Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 2.95,
-   "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-   "published": "2026-12-18T19:58:58Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-   "summary": "The one guarantee for investors in the final trading weeks of 2026 is that things could get very dicey.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html",
-   "published": "2026-12-18T19:44:39Z",
    "tags": [
     "Markets"
    ],
