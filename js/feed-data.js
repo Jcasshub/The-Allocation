@@ -2,10 +2,123 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T19:46:50Z",
+ "updated": "2026-12-21T20:43:03Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "Yemen's war is crippling its economy. Now its people are paying the price",
+   "summary": "In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
+   "published": "2026-12-21T20:36:51Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Woman's $7,000 energy debt slashed after move into energy-efficient rental",
+   "summary": "An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876",
+   "published": "2026-12-21T20:30:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/considering-buying-pro-medicus-shares-heres-the-view-of-6-experts-on-whether-its-a-buy-hold-or-sell/",
+   "type": "stock",
+   "ticker": "PME",
+   "name": "Pro Medicus",
+   "change": 13.0,
+   "headline": "Considering buying Pro Medicus shares? Here's the view of 6 experts on whether it's a buy, hold or sell",
+   "summary": "Are experts excited about this rapidly growing business?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/considering-buying-pro-medicus-shares-heres-the-view-of-6-experts-on-whether-its-a-buy-hold-or-sell/",
+   "published": "2026-12-21T20:30:00Z",
+   "tags": [
+    "PME"
+   ],
+   "quote": "PME.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 0.07,
+   "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "published": "2026-12-21T20:09:14Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 1.97,
+   "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "published": "2026-12-21T20:03:45Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/why-telstra-shares-are-a-retirees-dream-for-2027/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.39,
+   "headline": "Why Telstra shares are a retiree's dream for 2027",
+   "summary": "Retirees could be well rewarded by owning Telstra shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/why-telstra-shares-are-a-retirees-dream-for-2027/",
+   "published": "2026-12-21T20:00:00Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "published": "2026-12-21T19:52:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/22/the-asx-share-ive-bought-the-most-of-in-2026-and-why-ill-top-it-up-in-2027/",
    "type": "markets",
@@ -27,7 +140,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -5.02,
+   "change": -5.87,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -44,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.51,
+   "change": 0.07,
    "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
    "source": "CNBC",
@@ -92,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": -0.45,
+   "change": -0.29,
    "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
    "source": "CNBC",
@@ -108,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.81,
+   "change": -5.57,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -141,7 +254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.39,
+   "change": -4.7,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -255,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.62,
+   "change": 1.97,
    "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "source": "CNBC",
@@ -383,7 +496,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 2.19,
+   "change": 2.13,
    "headline": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
    "summary": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
    "source": "CNBC",
@@ -399,7 +512,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.51,
+   "change": 0.07,
    "headline": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Monday.",
    "source": "CNBC",
@@ -432,7 +545,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.39,
+   "change": -4.7,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -481,7 +594,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": 3.92,
+   "change": 3.42,
    "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
    "source": "Cointelegraph",
@@ -498,7 +611,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.46,
+   "change": 1.56,
    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "source": "CNBC",
@@ -546,7 +659,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.39,
+   "change": -4.7,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -629,7 +742,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -1.96,
+   "change": -2.22,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -662,7 +775,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.39,
+   "change": -4.7,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -759,7 +872,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -0.51,
+   "change": 0.07,
    "headline": "Nvidia customer Megaspeed could face further action in Singapore",
    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "source": "CNBC",
@@ -792,7 +905,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": 1.46,
+   "change": 1.56,
    "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
    "source": "Cointelegraph",
@@ -1148,7 +1261,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -4.39,
+   "change": -4.7,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -1165,7 +1278,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "UBER",
    "name": "Uber",
-   "change": 0.93,
+   "change": 1.16,
    "headline": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
    "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
    "source": "ABC News",
@@ -1189,119 +1302,6 @@ window.TA_FEED = {
    "published": "2026-12-20T18:18:35Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "published": "2026-12-20T18:18:29Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "NZ bank's climate risk policy holds a warning for Australian home owners",
-   "summary": "As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
-   "published": "2026-12-20T18:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/why-is-australiansuper-buying-up-nextdc-shares/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 1.6,
-   "headline": "Why is AustralianSuper buying up NextDC shares?",
-   "summary": "The NextDC share price continues to rise. The question is how high will it go?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/why-is-australiansuper-buying-up-nextdc-shares/",
-   "published": "2026-12-20T18:00:00Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -0.51,
-   "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "published": "2026-12-20T17:39:54Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-   "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "published": "2026-12-20T14:30:01Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "How the fight against financial crime is helping criminals",
-   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
-   "published": "2026-12-20T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "published": "2026-12-20T13:26:34Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
