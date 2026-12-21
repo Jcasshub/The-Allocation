@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T11:48:52Z",
+ "updated": "2026-12-21T12:58:51Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+   "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+   "published": "2026-12-21T12:53:55Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": 0.86,
+   "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+   "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+   "published": "2026-12-21T12:14:52Z",
+   "tags": [
+    "COIN",
+    "Crypto"
+   ],
+   "quote": "COIN"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
    "type": "stock",
@@ -59,7 +92,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.06,
+   "change": -3.1,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -126,7 +159,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -0.5,
+   "change": -0.68,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -159,7 +192,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.06,
+   "change": -3.1,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -645,7 +678,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.06,
+   "change": -3.1,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -922,7 +955,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.75,
+   "change": -4.23,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1267,38 +1300,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
    "published": "2026-12-18T22:05:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/19/considering-buying-westpac-shares-heres-the-view-of-9-experts-on-whether-its-a-buy-hold-or-sell/",
-   "type": "stock",
-   "ticker": "WBC",
-   "name": "Westpac",
-   "change": 2.01,
-   "headline": "Considering buying Westpac shares? Here's the view of 9 experts on whether it's a buy, hold or sell",
-   "summary": "What’s the verdict from professional investors on Westpac?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/19/considering-buying-westpac-shares-heres-the-view-of-9-experts-on-whether-its-a-buy-hold-or-sell/",
-   "published": "2026-12-18T22:00:00Z",
-   "tags": [
-    "WBC"
-   ],
-   "quote": "WBC.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-18T21:58:56Z",
    "tags": [
     "Crypto"
    ],
