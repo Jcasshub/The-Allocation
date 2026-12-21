@@ -2,10 +2,122 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T22:42:21Z",
+ "updated": "2026-12-21T23:38:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+   "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "published": "2026-12-21T23:36:37Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/down-39-in-a-year-should-i-buy-or-avoid-fortescue-shares/",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": 0.62,
+   "headline": "Down 39% in a year. Should I buy or avoid Fortescue shares?",
+   "summary": "The ASX iron ore miner has faced strong headwinds this year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/down-39-in-a-year-should-i-buy-or-avoid-fortescue-shares/",
+   "published": "2026-12-21T23:30:03Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "published": "2026-12-21T23:25:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+   "published": "2026-12-21T23:08:15Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/heres-the-dividend-forecast-out-to-2028-for-nab-shares-4/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": 0.97,
+   "headline": "Here's the dividend forecast out to 2028 for NAB shares",
+   "summary": "How big could the dividends be in the next two financial years?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/heres-the-dividend-forecast-out-to-2028-for-nab-shares-4/",
+   "published": "2026-12-21T23:00:00Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/resmed-csl-and-pro-medicus-shares-have-rocketed-in-2026-heres-my-pick-for-2027/",
+   "type": "stock",
+   "ticker": "RMD",
+   "name": "ResMed",
+   "change": 0.05,
+   "headline": "ResMed, CSL and Pro Medicus shares have rocketed in 2026. Here's my pick for 2027",
+   "summary": "These ASX healthcare gains have climbed 45% to 161% since their 2026 lows. Here's the one I'd back for the new year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/resmed-csl-and-pro-medicus-shares-have-rocketed-in-2026-heres-my-pick-for-2027/",
+   "published": "2026-12-21T22:57:39Z",
+   "tags": [
+    "RMD"
+   ],
+   "quote": "RMD.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/is-gqg-partners-41-dividend-yield-too-good-to-be-true/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Is GQG Partners' 41% dividend yield too good to be true?",
+   "summary": "Is this an extraordinary income opportunity, or is there a catch?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/is-gqg-partners-41-dividend-yield-too-good-to-be-true/",
+   "published": "2026-12-21T22:46:42Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
    "type": "stock",
@@ -107,7 +219,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.13,
+   "change": 1.25,
    "headline": "Why Coles and these ASX dividend stocks are my top picks for 2027",
    "summary": "These shares could be worth considering if you're looking for income next year.",
    "source": "Motley Fool Australia",
@@ -139,7 +251,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": -0.31,
+   "change": 0.72,
    "headline": "2 ASX stocks recommended to buy (including Qantas): Experts",
    "summary": "Can these stocks fly higher for investors?",
    "source": "Motley Fool Australia",
@@ -221,7 +333,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 13.0,
+   "change": -0.01,
    "headline": "Considering buying Pro Medicus shares? Here's the view of 6 experts on whether it's a buy, hold or sell",
    "summary": "Are experts excited about this rapidly growing business?",
    "source": "Motley Fool Australia",
@@ -285,7 +397,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.39,
+   "change": 0.48,
    "headline": "Why Telstra shares are a retiree's dream for 2027",
    "summary": "Retirees could be well rewarded by owning Telstra shares.",
    "source": "Motley Fool Australia",
@@ -333,7 +445,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -1.48,
+   "change": -2.33,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -414,7 +526,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.51,
+   "change": -3.49,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -447,7 +559,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.29,
+   "change": -2.94,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -738,7 +850,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.29,
+   "change": -2.94,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -852,7 +964,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.29,
+   "change": -2.94,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -935,7 +1047,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -1.98,
+   "change": 0.17,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -952,7 +1064,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 1.6,
+   "change": 0.22,
    "headline": "NextDC shares rise as class action against the company is launched",
    "summary": "Investors seem unruffled by the lawsuit.",
    "source": "Motley Fool Australia",
@@ -968,7 +1080,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.29,
+   "change": -2.94,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -985,7 +1097,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.39,
+   "change": 0.48,
    "headline": "Could $100,000 invested in Telstra shares eventually generate $10,000 a year in passive income?",
    "summary": "Could Australia's telecommunications giant eventually reward today's buyers with a double-digit yield on cost?",
    "source": "Motley Fool Australia",
@@ -1001,7 +1113,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": -0.13,
+   "change": 1.25,
    "headline": "Coles shares are up 9% in a month. Time to buy?",
    "summary": "Coles has been on fire, but is it too late to cash in?",
    "source": "Motley Fool Australia",
@@ -1017,7 +1129,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.81,
+   "change": 0.62,
    "headline": "I've watched Fortescue shares fall 38% in 12 months. Here's what I'd need to see before buying",
    "summary": "The key Chinese market is proving problematic.",
    "source": "Motley Fool Australia",
@@ -1033,7 +1145,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 0.63,
+   "change": 0.71,
    "headline": "How much would I need invested in BHP shares to receive $500 a month in dividends?",
    "summary": "Investors could be receiving even more passive income from their investment by the end of the decade.",
    "source": "Motley Fool Australia",
@@ -1049,7 +1161,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DRO",
    "name": "DroneShield",
-   "change": 9.96,
+   "change": -1.17,
    "headline": "DroneShield shares are up almost 10%. What's going on?",
    "summary": "The volatile stock is having a good day.",
    "source": "Motley Fool Australia",
@@ -1131,7 +1243,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WTC",
    "name": "WiseTech Global",
-   "change": 3.17,
+   "change": -0.15,
    "headline": "Leading brokers name 3 ASX shares to buy (including WiseTech)",
    "summary": "Brokers believe that now could be the time to buy these shares.",
    "source": "Motley Fool Australia",
@@ -1186,118 +1298,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
    "published": "2026-12-20T23:45:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-   "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "published": "2026-12-20T23:38:17Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/pro-medicus-wins-288-million-contract-should-i-buy-shares/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": 13.0,
-   "headline": "Pro Medicus wins $288 million contract. Should I buy shares?",
-   "summary": "The medical imaging company has secured almost half a billion dollars in new contracts in less than a week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/pro-medicus-wins-288-million-contract-should-i-buy-shares/",
-   "published": "2026-12-20T23:29:01Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/i-looked-under-the-hood-of-hack-etf-and-bugg-etf-heres-where-my-money-would-go/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "I looked under the hood of HACK ETF and BUGG ETF. Here's where my money would go",
-   "summary": "Here’s the metrics that made my decision easy.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/i-looked-under-the-hood-of-hack-etf-and-bugg-etf-heres-where-my-money-would-go/",
-   "published": "2026-12-20T22:54:59Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/aldi-hit-by-cyberattack-just-days-after-woolworths-what-happens-if-the-entire-sector-goes-down/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 1.15,
-   "headline": "Aldi hit by cyberattack just days after Woolworths. What happens if the entire sector goes down?",
-   "summary": "Back-to-back cyberattacks at Woolworths and Aldi have ASX investors considering what the unthinkable might look like.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/aldi-hit-by-cyberattack-just-days-after-woolworths-what-happens-if-the-entire-sector-goes-down/",
-   "published": "2026-12-20T22:26:01Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/2-asx-high-conviction-buys-recommended-by-experts/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX high-conviction buys recommended by experts",
-   "summary": "Analysts are feeling very bullish on these names. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/2-asx-high-conviction-buys-recommended-by-experts/",
-   "published": "2026-12-20T22:03:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/the-10-most-shorted-asx-shares-including-nextdc-and-wisetech/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": 1.6,
-   "headline": "The 10 most shorted ASX shares (including NextDC and WiseTech)",
-   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/the-10-most-shorted-asx-shares-including-nextdc-and-wisetech/",
-   "published": "2026-12-20T21:32:24Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "published": "2026-12-20T21:30:01Z",
    "tags": [
     "Markets"
    ],
