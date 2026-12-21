@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T07:22:56Z",
+ "updated": "2026-12-21T09:00:11Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields hold steady as holiday-shortened week begins",
+   "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "published": "2026-12-21T08:41:15Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
    "type": "markets",
@@ -28,7 +45,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -0.25,
+   "change": -0.83,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -61,7 +78,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.02,
+   "change": -2.41,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -547,7 +564,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.02,
+   "change": -2.41,
    "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
    "source": "Cointelegraph",
@@ -824,7 +841,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.49,
+   "change": -3.95,
    "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "source": "Cointelegraph",
@@ -1243,7 +1260,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.02,
+   "change": -2.41,
    "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
    "source": "Cointelegraph",
@@ -1284,22 +1301,6 @@ window.TA_FEED = {
    "published": "2026-12-18T20:42:03Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
-   "summary": "Greater artificial intelligence integration at the enterprise level is catching Wall Street's eye.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
-   "published": "2026-12-18T20:01:52Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
