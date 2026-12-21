@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T21:42:38Z",
+ "updated": "2026-12-21T22:42:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "type": "stock",
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": 2.02,
+   "headline": "Nike ends lifetime deal with Kevin Durant",
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "published": "2026-12-21T22:39:22Z",
+   "tags": [
+    "NKE"
+   ],
+   "quote": "NKE"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/are-these-the-best-asx-etfs-for-investors-in-2027/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Are these the best ASX ETFs for investors in 2027?",
+   "summary": "There are good reasons to be positive on these funds heading into the new year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/are-these-the-best-asx-etfs-for-investors-in-2027/",
+   "published": "2026-12-21T22:12:59Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-31/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 top ASX shares to buy and hold for the next decade",
+   "summary": "I’m excited about the long-term potential of these investments.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-31/",
+   "published": "2026-12-21T22:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US Congress passes bill to ban prediction market bets on war, death",
+   "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+   "published": "2026-12-21T21:40:33Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/22/harvey-norman-is-now-the-time-to-buy-after-a-44-share-price-drop/",
    "type": "markets",
@@ -269,7 +333,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -3.67,
+   "change": -1.48,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -350,7 +414,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.21,
+   "change": -2.51,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -383,7 +447,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.39,
+   "change": -2.29,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -674,7 +738,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.39,
+   "change": -2.29,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -788,7 +852,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.39,
+   "change": -2.29,
    "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
    "source": "Cointelegraph",
@@ -871,7 +935,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -2.18,
+   "change": -1.98,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -904,7 +968,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.39,
+   "change": -2.29,
    "headline": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
    "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
    "source": "Cointelegraph",
@@ -1238,70 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Government takes $500 from man's bank account to pay someone else's fine",
-   "summary": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
-   "published": "2026-12-20T21:11:22Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/2-asx-undervalued-shares-tipped-to-grow-up-to-83-in-the-next-12-months/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX undervalued shares tipped to grow up to 83% in the next 12 months",
-   "summary": "These stocks could be undervalued and deliver good returns.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/2-asx-undervalued-shares-tipped-to-grow-up-to-83-in-the-next-12-months/",
-   "published": "2026-12-20T21:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/21/5-things-to-watch-on-the-asx-200-on-monday-21-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Monday",
-   "summary": "It looks set to be a good start to the week for Aussie investors.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/21/5-things-to-watch-on-the-asx-200-on-monday-21-december-2026/",
-   "published": "2026-12-20T20:44:08Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": 1.3,
-   "headline": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
-   "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
-   "published": "2026-12-20T20:34:05Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
   }
  ]
 };
