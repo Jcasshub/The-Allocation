@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_SYMBOLS = {
- "updated": "2026-12-21T10:55:01Z",
+ "updated": "2026-12-21T11:48:52Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
@@ -1915,105 +1915,165 @@ window.TA_SYMBOLS = {
    "n": "Bitcoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 45068.0,
+   "c": -3.06,
+   "v": 20796372008,
+   "mc": 908029259892
   },
   {
    "t": "ETH",
    "n": "Ether",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 1493.07,
+   "c": -3.75,
+   "v": 7950111097,
+   "mc": 182636853401
   },
   {
    "t": "SOL",
    "n": "Solana",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 57.85,
+   "c": -3.33,
+   "v": 1943514511,
+   "mc": 34499272471
   },
   {
    "t": "XRP",
    "n": "XRP",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.7579,
+   "c": -3.26,
+   "v": 917525859,
+   "mc": 48351332156
   },
   {
    "t": "ADA",
    "n": "Cardano",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.127,
+   "c": -3.97,
+   "v": 199387569,
+   "mc": 4780409369
   },
   {
    "t": "DOGE",
    "n": "Dogecoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.0478,
+   "c": -4.48,
+   "v": 388113972,
+   "mc": 7526647017
   },
   {
    "t": "BNB",
    "n": "BNB",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 440.53,
+   "c": -2.39,
+   "v": 315605832,
+   "mc": 57966184100
   },
   {
    "t": "DOT",
    "n": "Polkadot",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.5571,
+   "c": -6.16,
+   "v": 45450571,
+   "mc": 956958561
   },
   {
    "t": "AVAX",
    "n": "Avalanche",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 5.79,
+   "c": -4.13,
+   "v": 99495740,
+   "mc": 2588801105
   },
   {
    "t": "LTC",
    "n": "Litecoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 41.41,
+   "c": -3.23,
+   "v": 184660818,
+   "mc": 3228895832
   },
   {
    "t": "LINK",
    "n": "Chainlink",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 7.72,
+   "c": -2.42,
+   "v": 132199757,
+   "mc": 6007415710
   },
   {
    "t": "TRX",
    "n": "Tron",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.2785,
+   "c": -0.96,
+   "v": 267901493,
+   "mc": 26484724655
   },
   {
    "t": "TON",
    "n": "Toncoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.742,
+   "c": -2.4,
+   "v": 26007125,
+   "mc": 2172118306
   },
   {
    "t": "HYPE",
    "n": "Hyperliquid",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 66.2,
+   "c": -0.21,
+   "v": 639423094,
+   "mc": 15579375292
   },
   {
    "t": "SUI",
    "n": "Sui",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.5696,
+   "c": -4.08,
+   "v": 192302018,
+   "mc": 2369195650
   },
   {
    "t": "XAG",
@@ -2021,13 +2081,13 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 42.91,
-   "c": -0.53,
+   "p": 42.92,
+   "c": -0.5,
    "h": 43.84,
    "l": 42.72,
    "yh": 121.3,
    "yl": 40.052,
-   "v": 12283
+   "v": 12784
   },
   {
    "t": "XPT",
@@ -2035,13 +2095,13 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 1325.8,
-   "c": 0.39,
+   "p": 1322.1,
+   "c": 0.11,
    "h": 1344.6,
    "l": 1318.8,
    "yh": 2852.4,
    "yl": 1241.4,
-   "v": 7419
+   "v": 8165
   },
   {
    "t": "XAU",
@@ -2049,13 +2109,13 @@ window.TA_SYMBOLS = {
    "k": "metal",
    "x": "Metal",
    "cur": "US$",
-   "p": 3662.3,
+   "p": 3662.5,
    "c": -0.42,
    "h": 3708.0,
    "l": 3657.5,
    "yh": 5586.2,
    "yl": 3425.2,
-   "v": 32259
+   "v": 34212
   }
  ]
 };
