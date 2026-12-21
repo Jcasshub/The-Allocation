@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-21T09:59:30Z",
+ "updated": "2026-12-21T10:55:01Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US Senate confirms four new SEC, CFTC commissioners",
+   "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
+   "published": "2026-12-21T10:32:11Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+   "summary": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
+   "published": "2026-12-21T10:22:30Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": null,
+   "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+   "published": "2026-12-21T10:08:20Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
    "type": "crypto",
@@ -61,7 +110,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAG",
    "name": "Silver",
-   "change": -0.41,
+   "change": -0.53,
    "headline": "Silver Mines shares surge as the company hits back after development application refusal",
    "summary": "The company says it will explore all avenues to get its project approved.",
    "source": "Motley Fool Australia",
@@ -1250,55 +1299,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
    "published": "2026-12-18T21:31:21Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/19/why-id-invest-10000-in-netwealth-and-these-asx-200-shares/",
-   "type": "stock",
-   "ticker": "NWL",
-   "name": "Netwealth",
-   "change": 2.62,
-   "headline": "Why I'd invest $10,000 in Netwealth and these ASX 200 shares",
-   "summary": "I think the market could be underestimating the longer-term potential of these businesses.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/19/why-id-invest-10000-in-netwealth-and-these-asx-200-shares/",
-   "published": "2026-12-18T21:30:00Z",
-   "tags": [
-    "NWL"
-   ],
-   "quote": "NWL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -2.48,
-   "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
-   "published": "2026-12-18T21:09:22Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-   "published": "2026-12-18T20:49:01Z",
    "tags": [
     "Crypto"
    ],
