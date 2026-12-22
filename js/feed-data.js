@@ -2,16 +2,80 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T17:45:59Z",
+ "updated": "2026-12-22T18:53:17Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+   "type": "stock",
+   "ticker": "IBM",
+   "name": "IBM",
+   "change": 0.15,
+   "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+   "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+   "published": "2026-12-22T18:29:41Z",
+   "tags": [
+    "IBM"
+   ],
+   "quote": "IBM"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "NDIS provider slammed over failure to pay workers properly",
+   "summary": "Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
+   "published": "2026-12-22T18:14:28Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -4.1,
+   "headline": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
+   "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+   "published": "2026-12-22T18:06:17Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+   "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+   "published": "2026-12-22T17:52:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.83,
+   "change": -4.1,
    "headline": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
    "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
    "source": "CNBC",
@@ -21,6 +85,22 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
+  },
+  {
+   "id": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "published": "2026-12-22T17:30:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.fool.com.au/2026/12/23/how-much-do-i-need-to-retire-on-75000-a-year-at-60/",
@@ -108,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": -0.28,
+   "change": 0.82,
    "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
    "summary": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
    "source": "CNBC",
@@ -173,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.68,
+   "change": -3.19,
    "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
    "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
    "source": "CNBC",
@@ -237,7 +317,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.83,
+   "change": -4.1,
    "headline": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -253,7 +333,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.83,
+   "change": -4.1,
    "headline": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
    "summary": "Here are the biggest calls on Wall Street on Tuesday.",
    "source": "CNBC",
@@ -302,7 +382,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.2,
+   "change": -0.04,
    "headline": "2026 was a big year for Apple. Here's what's in store for next year",
    "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
    "source": "CNBC",
@@ -1062,7 +1142,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": -0.28,
+   "change": 0.82,
    "headline": "Nike ends lifetime deal with Kevin Durant",
    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
    "source": "CNBC",
@@ -1216,88 +1296,6 @@ window.TA_FEED = {
     "QAN"
    ],
    "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/5-things-to-watch-on-the-asx-200-on-tuesday-22-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Tuesday",
-   "summary": "Another positive session for Aussie investors is expected today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/5-things-to-watch-on-the-asx-200-on-tuesday-22-december-2026/",
-   "published": "2026-12-21T20:43:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
-   "type": "stock",
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "change": 0.03,
-   "headline": "JPMorgan extends blockchain deposit services to Japanese lenders",
-   "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
-   "published": "2026-12-21T20:38:35Z",
-   "tags": [
-    "JPM",
-    "Crypto"
-   ],
-   "quote": "JPM"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Yemen's war is crippling its economy. Now its people are paying the price",
-   "summary": "In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
-   "published": "2026-12-21T20:36:51Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Woman's $7,000 energy debt slashed after move into energy-efficient rental",
-   "summary": "An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876",
-   "published": "2026-12-21T20:30:44Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/considering-buying-pro-medicus-shares-heres-the-view-of-6-experts-on-whether-its-a-buy-hold-or-sell/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": -1.83,
-   "headline": "Considering buying Pro Medicus shares? Here's the view of 6 experts on whether it's a buy, hold or sell",
-   "summary": "Are experts excited about this rapidly growing business?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/considering-buying-pro-medicus-shares-heres-the-view-of-6-experts-on-whether-its-a-buy-hold-or-sell/",
-   "published": "2026-12-21T20:30:00Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
   }
  ]
 };
