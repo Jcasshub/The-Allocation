@@ -2,16 +2,64 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T11:45:06Z",
+ "updated": "2026-12-22T12:57:13Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+   "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+   "published": "2026-12-22T12:54:40Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+   "published": "2026-12-22T12:21:50Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+   "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
+   "published": "2026-12-22T12:01:57Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.7,
+   "change": 0.37,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -44,7 +92,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.7,
+   "change": 0.37,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -77,7 +125,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.36,
+   "change": -1.68,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -465,7 +513,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.7,
+   "change": 0.37,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -1045,7 +1093,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.49,
+   "change": -0.8,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -1126,7 +1174,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.36,
+   "change": -1.68,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -1159,7 +1207,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.7,
+   "change": 0.37,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -1246,55 +1294,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
    "published": "2026-12-21T15:58:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "published": "2026-12-21T15:09:00Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 1.98,
-   "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "published": "2026-12-21T14:52:48Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
-   "summary": "CNBC's Kelly Evans breaks down Cinemark's surprising run and talked to a hedge fund manager about what's next to run in media.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/cinemark-netflix-stock-john-huber.html",
-   "published": "2026-12-21T14:52:24Z",
    "tags": [
     "Markets"
    ],
