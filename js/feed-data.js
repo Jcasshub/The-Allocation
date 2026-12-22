@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T21:39:16Z",
+ "updated": "2026-12-22T22:41:29Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/23/how-much-superannuation-do-i-need-to-generate-79989-in-passive-income/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How much superannuation do I need to generate $79,989 in passive income?",
+   "summary": "Find out what you'd need, and the ASX shares which could help get you there.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/how-much-superannuation-do-i-need-to-generate-79989-in-passive-income/",
+   "published": "2026-12-22T22:28:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Locals worried as seabed mining green-lit off WA's far northern coast",
+   "summary": "Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
+   "published": "2026-12-22T22:00:48Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/why-ive-invested-more-in-mff-capital-shares-than-in-every-car-ive-ever-owned/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why I've invested more in MFF Capital shares than in every car I've ever owned",
+   "summary": "This ASX share offers me everything I’m looking for.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/why-ive-invested-more-in-mff-capital-shares-than-in-every-car-ive-ever-owned/",
+   "published": "2026-12-22T22:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/23/top-brokers-name-3-asx-shares-to-buy-including-goodman/",
    "type": "markets",
@@ -381,7 +430,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.51,
+   "change": 7.32,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -672,7 +721,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.51,
+   "change": 7.32,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -737,7 +786,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.51,
+   "change": 7.32,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -770,7 +819,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.51,
+   "change": 7.32,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -803,7 +852,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.48,
+   "change": 4.37,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -1191,7 +1240,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.51,
+   "change": 7.32,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -1250,54 +1299,6 @@ window.TA_FEED = {
     "WOW"
    ],
    "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/could-anz-shares-deliver-a-10-return-or-more-in-2027/",
-   "type": "stock",
-   "ticker": "ANZ",
-   "name": "ANZ",
-   "change": 0.78,
-   "headline": "Could ANZ shares deliver a 10% return or more in 2027?",
-   "summary": "I think the next 12 months could be an important period for the banking giant.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/could-anz-shares-deliver-a-10-return-or-more-in-2027/",
-   "published": "2026-12-21T23:57:56Z",
-   "tags": [
-    "ANZ"
-   ],
-   "quote": "ANZ.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bangladesh banks begin restoring online services after cyberattack fears",
-   "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-   "published": "2026-12-21T23:56:36Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-   "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "published": "2026-12-21T23:36:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
