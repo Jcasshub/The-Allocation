@@ -2,10 +2,91 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T22:41:29Z",
+ "updated": "2026-12-22T23:39:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/23/4-asx-shares-that-could-be-takeover-targets-in-2027-including-nextdc/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": -0.41,
+   "headline": "4 ASX shares that could be takeover targets in 2027 (including NextDC)",
+   "summary": "It could be an interesting start to the year for these companies.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/4-asx-shares-that-could-be-takeover-targets-in-2027-including-nextdc/",
+   "published": "2026-12-22T23:29:24Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+   "summary": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "published": "2026-12-22T23:23:21Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "published": "2026-12-22T23:12:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+   "published": "2026-12-22T23:02:28Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/could-woolworths-really-suspend-its-dividend-in-2027/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 1.33,
+   "headline": "Could Woolworths really suspend its dividend in 2027?",
+   "summary": "What would it take for management to give Woolworths investors a pay cut next year?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/could-woolworths-really-suspend-its-dividend-in-2027/",
+   "published": "2026-12-22T22:52:56Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/23/how-much-superannuation-do-i-need-to-generate-79989-in-passive-income/",
    "type": "markets",
@@ -204,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -1.83,
+   "change": -2.21,
    "headline": "Pro Medicus shares have surged 46% in a month. Here's what I'd do now",
    "summary": "Here's what I think about the outlook for this ASX healthcare stock.",
    "source": "Motley Fool Australia",
@@ -237,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 0.03,
+   "change": 1.33,
    "headline": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
    "summary": "With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.",
    "source": "ABC News",
@@ -301,7 +382,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.13,
+   "change": 1.01,
    "headline": "VAS is one of Australia's most popular ETFs. Here's why I wouldn't invest my life savings in it",
    "summary": "Is the Australian share market the best place to invest?",
    "source": "Motley Fool Australia",
@@ -430,7 +511,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.32,
+   "change": 7.11,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -721,7 +802,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.32,
+   "change": 7.11,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -786,7 +867,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.32,
+   "change": 7.11,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -819,7 +900,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.32,
+   "change": 7.11,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -852,7 +933,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.37,
+   "change": 4.39,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -869,7 +950,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 1.29,
+   "change": 2.29,
    "headline": "Coles scores landmark outback win against competition regulator",
    "summary": "Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.",
    "source": "ABC News",
@@ -1079,7 +1160,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -1.0,
+   "change": 0.87,
    "headline": "How much income could I earn in 10 years from Rio Tinto shares?",
    "summary": "How much of my original investment could I recover through dividends alone? Here are the numbers.",
    "source": "Motley Fool Australia",
@@ -1095,7 +1176,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.41,
+   "change": 0.9,
    "headline": "Buying ASX bank shares like CBA? Read this first",
    "summary": "Banks come with their own risks and rewards.",
    "source": "Motley Fool Australia",
@@ -1111,7 +1192,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.88,
+   "change": 0.78,
    "headline": "What's next for CSL shares? What investors need to know heading into 2027",
    "summary": "It's been a turbulent year for CSL. So what's next?",
    "source": "Motley Fool Australia",
@@ -1143,7 +1224,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.6,
+   "change": 0.8,
    "headline": "At $74 each, are Wesfarmers shares a bargain buy or value trap?",
    "summary": "Here's my take on the conglomerate's shares.",
    "source": "Motley Fool Australia",
@@ -1175,7 +1256,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 1.54,
+   "change": 0.25,
    "headline": "3 ASX blue chips I think the market is undervaluing (including Qantas)",
    "summary": "Two of these shares are trading at less than eight times their forecast FY29 earnings.",
    "source": "Motley Fool Australia",
@@ -1207,7 +1288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.43,
+   "change": 1.65,
    "headline": "Sell Santos shares and 2 others before the year is out: Experts",
    "summary": "As we enter the home stretch for 2026, experts have issued some sell calls for this week.",
    "source": "Motley Fool Australia",
@@ -1217,88 +1298,6 @@ window.TA_FEED = {
     "STO"
    ],
    "quote": "STO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/should-i-buy-the-vas-etf-for-christmas/",
-   "type": "etf",
-   "ticker": "VAS",
-   "name": "Vanguard Australian Shares ETF",
-   "change": 0.13,
-   "headline": "Should I buy the VAS ETF for Christmas?",
-   "summary": "I think this could be one Christmas present that keeps on giving.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/should-i-buy-the-vas-etf-for-christmas/",
-   "published": "2026-12-22T00:31:20Z",
-   "tags": [
-    "VAS",
-    "ETFs"
-   ],
-   "quote": "VAS.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 7.32,
-   "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-   "published": "2026-12-22T00:25:54Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/electro-optic-systems-vs-droneshield-which-counter-drone-company-stands-out/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Electro Optic Systems vs Droneshield: Which counter-drone company stands out?",
-   "summary": "One company appears to have the clear edge at the moment.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/electro-optic-systems-vs-droneshield-which-counter-drone-company-stands-out/",
-   "published": "2026-12-22T00:22:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/could-netwealth-deliver-stronger-returns-than-westpac-shares-over-the-next-decade/",
-   "type": "stock",
-   "ticker": "NWL",
-   "name": "Netwealth",
-   "change": -0.24,
-   "headline": "Could Netwealth deliver stronger returns than Westpac shares over the next decade?",
-   "summary": "Small differences in annual returns can make a surprisingly large difference to your wealth over a decade.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/could-netwealth-deliver-stronger-returns-than-westpac-shares-over-the-next-decade/",
-   "published": "2026-12-22T00:18:22Z",
-   "tags": [
-    "NWL"
-   ],
-   "quote": "NWL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/buy-hold-sell-woolworths-paladin-energy-bhp-shares/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.03,
-   "headline": "Buy, hold, sell: Woolworths, Paladin Energy, BHP shares",
-   "summary": "Michael Gable from Fairmont Equities explains his ratings on these ASX 200 shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/buy-hold-sell-woolworths-paladin-energy-bhp-shares/",
-   "published": "2026-12-22T00:08:42Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
   }
  ]
 };
