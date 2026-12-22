@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T09:51:53Z",
+ "updated": "2026-12-22T10:50:02Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 0.98,
+   "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+   "published": "2026-12-22T10:14:15Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
    "type": "markets",
@@ -27,7 +44,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.1,
+   "change": -1.11,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -415,7 +432,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": 0.98,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -995,7 +1012,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -1.16,
+   "change": -0.42,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -1076,7 +1093,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.1,
+   "change": -1.11,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -1109,7 +1126,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.07,
+   "change": 0.98,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -1277,22 +1294,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
    "published": "2026-12-21T14:15:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Duke signs jersey patch deal with AI startup Serval",
-   "summary": "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-   "published": "2026-12-21T14:00:02Z",
    "tags": [
     "Markets"
    ],
