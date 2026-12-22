@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T15:50:32Z",
+ "updated": "2026-12-22T16:51:46Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "published": "2026-12-22T16:49:31Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+   "summary": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "published": "2026-12-22T16:46:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "type": "stock",
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": -0.14,
+   "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+   "summary": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "published": "2026-12-22T16:44:57Z",
+   "tags": [
+    "NKE"
+   ],
+   "quote": "NKE"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
    "type": "markets",
@@ -60,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -1.52,
+   "change": -3.57,
    "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
    "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
    "source": "CNBC",
@@ -124,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.7,
+   "change": -4.17,
    "headline": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -140,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.7,
+   "change": -4.17,
    "headline": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
    "summary": "Here are the biggest calls on Wall Street on Tuesday.",
    "source": "CNBC",
@@ -189,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.12,
+   "change": -0.07,
    "headline": "2026 was a big year for Apple. Here's what's in store for next year",
    "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
    "source": "CNBC",
@@ -205,7 +253,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": -0.01,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -270,7 +318,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": -0.01,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -303,7 +351,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": -0.01,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -336,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.14,
+   "change": -1.17,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -724,7 +772,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.83,
+   "change": -0.01,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -949,7 +997,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": -1.2,
+   "change": -0.14,
    "headline": "Nike ends lifetime deal with Kevin Durant",
    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
    "source": "CNBC",
@@ -1125,7 +1173,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 0.33,
+   "change": 0.15,
    "headline": "JPMorgan extends blockchain deposit services to Japanese lenders",
    "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
    "source": "Cointelegraph",
@@ -1224,7 +1272,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -3.7,
+   "change": -4.17,
    "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
    "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
    "source": "CNBC",
@@ -1240,7 +1288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.71,
+   "change": 0.69,
    "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1250,54 +1298,6 @@ window.TA_FEED = {
     "AMZN"
    ],
    "quote": "AMZN"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/why-telstra-shares-are-a-retirees-dream-for-2027/",
-   "type": "stock",
-   "ticker": "TLS",
-   "name": "Telstra",
-   "change": 0.97,
-   "headline": "Why Telstra shares are a retiree's dream for 2027",
-   "summary": "Retirees could be well rewarded by owning Telstra shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/why-telstra-shares-are-a-retirees-dream-for-2027/",
-   "published": "2026-12-21T20:00:00Z",
-   "tags": [
-    "TLS"
-   ],
-   "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-   "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-   "published": "2026-12-21T19:52:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/the-asx-share-ive-bought-the-most-of-in-2026-and-why-ill-top-it-up-in-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The ASX share I've bought the most of in 2026 (and why I'll top it up in 2027)",
-   "summary": "From joining the capital raising to adding more through the year, it's been my biggest ASX buy of 2026. Here's why I'm not done yet.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/the-asx-share-ive-bought-the-most-of-in-2026-and-why-ill-top-it-up-in-2027/",
-   "published": "2026-12-21T19:42:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
