@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T03:51:36Z",
+ "updated": "2026-12-22T04:52:44Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/22/how-to-own-anthropic-shares-through-an-asx-etf/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "How to own Anthropic shares through an ASX ETF",
+   "summary": "The expected growth figures for this company are staggering.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/how-to-own-anthropic-shares-through-an-asx-etf/",
+   "published": "2026-12-22T04:36:55Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/this-asx-mining-stock-is-jumping-15-higher-today-and-analysts-tip-more-upside-ahead-in-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This ASX mining stock is jumping 15% higher today, and analysts tip more upside ahead in 2027",
+   "summary": "Find out why the shares are soaring on Tuesday.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/this-asx-mining-stock-is-jumping-15-higher-today-and-analysts-tip-more-upside-ahead-in-2027/",
+   "published": "2026-12-22T04:02:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/buying-iag-shares-heres-the-dividend-yield-youll-get-today-2/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Buying IAG shares? Here's the dividend yield you'll get today",
+   "summary": "How does IAG's yield measure up this Christmas?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/buying-iag-shares-heres-the-dividend-yield-youll-get-today-2/",
+   "published": "2026-12-22T03:55:26Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
    "type": "crypto",
@@ -92,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -0.77,
+   "change": -0.89,
    "headline": "How much income could I earn in 10 years from Rio Tinto shares?",
    "summary": "How much of my original investment could I recover through dividends alone? Here are the numbers.",
    "source": "Motley Fool Australia",
@@ -108,7 +156,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.71,
+   "change": -0.63,
    "headline": "Buying ASX bank shares like CBA? Read this first",
    "summary": "Banks come with their own risks and rewards.",
    "source": "Motley Fool Australia",
@@ -124,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.47,
+   "change": 0.59,
    "headline": "What's next for CSL shares? What investors need to know heading into 2027",
    "summary": "It's been a turbulent year for CSL. So what's next?",
    "source": "Motley Fool Australia",
@@ -156,7 +204,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.22,
+   "change": 0.46,
    "headline": "At $74 each, are Wesfarmers shares a bargain buy or value trap?",
    "summary": "Here's my take on the conglomerate's shares.",
    "source": "Motley Fool Australia",
@@ -220,7 +268,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.69,
+   "change": 0.59,
    "headline": "Sell Santos shares and 2 others before the year is out: Experts",
    "summary": "As we enter the home stretch for 2026, experts have issued some sell calls for this week.",
    "source": "Motley Fool Australia",
@@ -236,7 +284,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.14,
+   "change": 0.07,
    "headline": "Should I buy the VAS ETF for Christmas?",
    "summary": "I think this could be one Christmas present that keeps on giving.",
    "source": "Motley Fool Australia",
@@ -253,7 +301,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.56,
+   "change": -0.02,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -286,7 +334,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NWL",
    "name": "Netwealth",
-   "change": 0.12,
+   "change": -0.18,
    "headline": "Could Netwealth deliver stronger returns than Westpac shares over the next decade?",
    "summary": "Small differences in annual returns can make a surprisingly large difference to your wealth over a decade.",
    "source": "Motley Fool Australia",
@@ -302,7 +350,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.61,
+   "change": -0.44,
    "headline": "Buy, hold, sell: Woolworths, Paladin Energy, BHP shares",
    "summary": "Michael Gable from Fairmont Equities explains his ratings on these ASX 200 shares.",
    "source": "Motley Fool Australia",
@@ -318,7 +366,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": 0.24,
+   "change": 0.27,
    "headline": "Could ANZ shares deliver a 10% return or more in 2027?",
    "summary": "I think the next 12 months could be an important period for the banking giant.",
    "source": "Motley Fool Australia",
@@ -382,7 +430,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": -0.07,
+   "change": -0.62,
    "headline": "Down 39% in a year. Should I buy or avoid Fortescue shares?",
    "summary": "The ASX iron ore miner has faced strong headwinds this year.",
    "source": "Motley Fool Australia",
@@ -430,7 +478,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.24,
+   "change": 0.34,
    "headline": "Here's the dividend forecast out to 2028 for NAB shares",
    "summary": "How big could the dividends be in the next two financial years?",
    "source": "Motley Fool Australia",
@@ -446,7 +494,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": 0.5,
+   "change": 0.62,
    "headline": "ResMed, CSL and Pro Medicus shares have rocketed in 2026. Here's my pick for 2027",
    "summary": "These ASX healthcare gains have climbed 45% to 161% since their 2026 lows. Here's the one I'd back for the new year.",
    "source": "Motley Fool Australia",
@@ -590,7 +638,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 1.31,
+   "change": 1.38,
    "headline": "Why Coles and these ASX dividend stocks are my top picks for 2027",
    "summary": "These shares could be worth considering if you're looking for income next year.",
    "source": "Motley Fool Australia",
@@ -704,7 +752,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -2.2,
+   "change": -2.02,
    "headline": "Considering buying Pro Medicus shares? Here's the view of 6 experts on whether it's a buy, hold or sell",
    "summary": "Are experts excited about this rapidly growing business?",
    "source": "Motley Fool Australia",
@@ -727,6 +775,23 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/2026/12/21/olympian-alleges-wrongful-prosecution-in-reflecting-pool-case.html",
    "published": "2026-12-21T20:26:44Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "RBA warns of challenging 2027 — as it happened",
+   "summary": "The ASX battled to hold on to early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes showed members were hopeful higher interest rates were \"working\", but uncertainty abounds for 2027.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+   "published": "2026-12-21T20:23:51Z",
+   "tags": [
+    "Rates",
     "Markets"
    ],
    "quote": null
@@ -768,7 +833,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.39,
+   "change": 0.58,
    "headline": "Why Telstra shares are a retiree's dream for 2027",
    "summary": "Retirees could be well rewarded by owning Telstra shares.",
    "source": "Motley Fool Australia",
@@ -816,7 +881,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -1.58,
+   "change": -2.06,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -897,7 +962,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.16,
+   "change": -0.95,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -930,7 +995,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.56,
+   "change": -0.02,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -1221,7 +1286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.56,
+   "change": -0.02,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -1232,71 +1297,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How wealthy investors use stock-market volatility to save on taxes",
-   "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "published": "2026-12-21T13:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-   "published": "2026-12-21T12:53:55Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": 3.37,
-   "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
-   "published": "2026-12-21T12:14:52Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 1.46,
-   "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "published": "2026-12-21T10:55:35Z",
-   "tags": [
-    "MSFT"
-   ],
-   "quote": "MSFT"
   }
  ]
 };
