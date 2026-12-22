@@ -2,16 +2,96 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T19:51:52Z",
+ "updated": "2026-12-22T20:45:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Gemini expands prediction market business as crypto trading slows",
+   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
+   "published": "2026-12-22T20:29:20Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/5-things-to-watch-on-the-asx-200-on-wednesday-23-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Wednesday",
+   "summary": "Will the market push higher again on hump day? Let's find out.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/5-things-to-watch-on-the-asx-200-on-wednesday-23-december-2026/",
+   "published": "2026-12-22T20:29:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "published": "2026-12-22T20:17:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+   "type": "stock",
+   "ticker": "SBUX",
+   "name": "Starbucks",
+   "change": 1.06,
+   "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
+   "summary": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+   "published": "2026-12-22T20:15:02Z",
+   "tags": [
+    "SBUX"
+   ],
+   "quote": "SBUX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/argo-and-this-other-asx-blue-chip-share-offer-large-dividend-yields-of-up-to-6/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Argo and this other ASX blue-chip share offer large dividend yields of up to 6%",
+   "summary": "Blue-chips can provide investors with stability and good dividend yields.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/argo-and-this-other-asx-blue-chip-share-offer-large-dividend-yields-of-up-to-6/",
+   "published": "2026-12-22T20:15:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.45,
+   "change": -4.62,
    "headline": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -157,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -0.35,
+   "change": -0.2,
    "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here",
    "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
    "source": "CNBC",
@@ -189,7 +269,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.45,
+   "change": -4.62,
    "headline": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
    "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
    "source": "CNBC",
@@ -221,7 +301,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.45,
+   "change": -4.62,
    "headline": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
    "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
    "source": "CNBC",
@@ -269,7 +349,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.97,
+   "change": 4.55,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -334,7 +414,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.0,
+   "change": 0.74,
    "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
    "summary": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
    "source": "CNBC",
@@ -399,7 +479,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.06,
+   "change": -1.13,
    "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
    "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
    "source": "CNBC",
@@ -463,7 +543,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.45,
+   "change": -4.62,
    "headline": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -479,7 +559,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.45,
+   "change": -4.62,
    "headline": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
    "summary": "Here are the biggest calls on Wall Street on Tuesday.",
    "source": "CNBC",
@@ -489,6 +569,22 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-22T13:37:09Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
@@ -528,7 +624,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.12,
+   "change": -0.01,
    "headline": "2026 was a big year for Apple. Here's what's in store for next year",
    "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
    "source": "CNBC",
@@ -544,7 +640,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.97,
+   "change": 4.55,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -609,7 +705,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.97,
+   "change": 4.55,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -642,7 +738,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.97,
+   "change": 4.55,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -675,7 +771,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.13,
+   "change": 3.5,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -1063,7 +1159,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.97,
+   "change": 4.55,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -1202,102 +1298,6 @@ window.TA_FEED = {
     "FMG"
    ],
    "quote": "FMG.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "published": "2026-12-21T23:25:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-   "published": "2026-12-21T23:08:15Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/heres-the-dividend-forecast-out-to-2028-for-nab-shares-4/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": 0.74,
-   "headline": "Here's the dividend forecast out to 2028 for NAB shares",
-   "summary": "How big could the dividends be in the next two financial years?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/heres-the-dividend-forecast-out-to-2028-for-nab-shares-4/",
-   "published": "2026-12-21T23:00:00Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/resmed-csl-and-pro-medicus-shares-have-rocketed-in-2026-heres-my-pick-for-2027/",
-   "type": "stock",
-   "ticker": "RMD",
-   "name": "ResMed",
-   "change": 0.73,
-   "headline": "ResMed, CSL and Pro Medicus shares have rocketed in 2026. Here's my pick for 2027",
-   "summary": "These ASX healthcare gains have climbed 45% to 161% since their 2026 lows. Here's the one I'd back for the new year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/resmed-csl-and-pro-medicus-shares-have-rocketed-in-2026-heres-my-pick-for-2027/",
-   "published": "2026-12-21T22:57:39Z",
-   "tags": [
-    "RMD"
-   ],
-   "quote": "RMD.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/is-gqg-partners-41-dividend-yield-too-good-to-be-true/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Is GQG Partners' 41% dividend yield too good to be true?",
-   "summary": "Is this an extraordinary income opportunity, or is there a catch?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/is-gqg-partners-41-dividend-yield-too-good-to-be-true/",
-   "published": "2026-12-21T22:46:42Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "type": "stock",
-   "ticker": "NKE",
-   "name": "Nike",
-   "change": 0.0,
-   "headline": "Nike ends lifetime deal with Kevin Durant",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "published": "2026-12-21T22:39:22Z",
-   "tags": [
-    "NKE"
-   ],
-   "quote": "NKE"
   }
  ]
 };
