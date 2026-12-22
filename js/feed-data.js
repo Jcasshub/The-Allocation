@@ -2,16 +2,80 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T14:02:27Z",
+ "updated": "2026-12-22T14:53:28Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -1.88,
+   "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
+   "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+   "published": "2026-12-22T14:08:12Z",
+   "tags": [
+    "COIN"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "summary": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "published": "2026-12-22T14:06:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+   "published": "2026-12-22T14:04:58Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "More sellers walk away without a profit amid Australia's housing downturn",
+   "summary": "Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+   "published": "2026-12-22T14:01:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.16,
+   "change": -4.15,
    "headline": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -27,7 +91,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.16,
+   "change": -4.15,
    "headline": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
    "summary": "Here are the biggest calls on Wall Street on Tuesday.",
    "source": "CNBC",
@@ -76,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 1.26,
+   "change": 0.46,
    "headline": "2026 was a big year for Apple. Here's what's in store for next year",
    "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
    "source": "CNBC",
@@ -92,7 +156,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.09,
+   "change": 1.24,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -157,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.09,
+   "change": 1.24,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -190,7 +254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.09,
+   "change": 1.24,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -223,7 +287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.47,
+   "change": -0.17,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -611,7 +675,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.09,
+   "change": 1.24,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -836,7 +900,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 2.02,
+   "change": -0.53,
    "headline": "Nike ends lifetime deal with Kevin Durant",
    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
    "source": "CNBC",
@@ -1012,7 +1076,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": 0.56,
+   "change": -0.14,
    "headline": "JPMorgan extends blockchain deposit services to Japanese lenders",
    "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
    "source": "Cointelegraph",
@@ -1111,7 +1175,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.16,
+   "change": -4.15,
    "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
    "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
    "source": "CNBC",
@@ -1127,7 +1191,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 1.98,
+   "change": 0.49,
    "headline": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1191,7 +1255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.91,
+   "change": -0.16,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -1208,7 +1272,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.16,
+   "change": -4.15,
    "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
    "source": "CNBC",
@@ -1230,71 +1294,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
    "published": "2026-12-21T19:12:51Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/2-asx-dividend-shares-id-use-to-generate-500-a-month-in-2027-2/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX dividend shares I'd use to generate $500 a month in 2027",
-   "summary": "I’d rate these businesses as a compelling buy for the dividend income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/2-asx-dividend-shares-id-use-to-generate-500-a-month-in-2027-2/",
-   "published": "2026-12-21T19:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": -0.27,
-   "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-   "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-   "published": "2026-12-21T18:27:13Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.47,
-   "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
-   "published": "2026-12-21T18:26:41Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Collapsed sunscreen maker Wild Child facing $20m in creditor claims",
-   "summary": "The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
-   "published": "2026-12-21T18:00:00Z",
    "tags": [
     "Markets"
    ],
