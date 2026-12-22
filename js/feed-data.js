@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T02:54:14Z",
+ "updated": "2026-12-22T03:51:36Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+   "published": "2026-12-22T03:36:21Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Inside a battle to protect bushland from bulldozers amid housing crisis",
+   "summary": "Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298",
+   "published": "2026-12-22T03:12:22Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/22/asx-stw-ozr-syi-and-other-spdr-etf-dividends-just-announced/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "ASX STW, OZR, SYI and other SPDR ETF dividends just announced",
+   "summary": "The first of the major ASX ETF providers has just announced its next lot of distributions.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/22/asx-stw-ozr-syi-and-other-spdr-etf-dividends-just-announced/",
+   "published": "2026-12-22T03:02:21Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
    "type": "markets",
@@ -44,7 +92,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -0.58,
+   "change": -0.77,
    "headline": "How much income could I earn in 10 years from Rio Tinto shares?",
    "summary": "How much of my original investment could I recover through dividends alone? Here are the numbers.",
    "source": "Motley Fool Australia",
@@ -60,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": -0.75,
+   "change": -0.71,
    "headline": "Buying ASX bank shares like CBA? Read this first",
    "summary": "Banks come with their own risks and rewards.",
    "source": "Motley Fool Australia",
@@ -76,7 +124,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.29,
+   "change": 0.47,
    "headline": "What's next for CSL shares? What investors need to know heading into 2027",
    "summary": "It's been a turbulent year for CSL. So what's next?",
    "source": "Motley Fool Australia",
@@ -108,7 +156,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.18,
+   "change": 0.22,
    "headline": "At $74 each, are Wesfarmers shares a bargain buy or value trap?",
    "summary": "Here's my take on the conglomerate's shares.",
    "source": "Motley Fool Australia",
@@ -140,7 +188,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 1.44,
+   "change": 1.24,
    "headline": "3 ASX blue chips I think the market is undervaluing (including Qantas)",
    "summary": "Two of these shares are trading at less than eight times their forecast FY29 earnings.",
    "source": "Motley Fool Australia",
@@ -172,7 +220,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 0.32,
+   "change": 0.69,
    "headline": "Sell Santos shares and 2 others before the year is out: Experts",
    "summary": "As we enter the home stretch for 2026, experts have issued some sell calls for this week.",
    "source": "Motley Fool Australia",
@@ -188,7 +236,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.24,
+   "change": 0.14,
    "headline": "Should I buy the VAS ETF for Christmas?",
    "summary": "I think this could be one Christmas present that keeps on giving.",
    "source": "Motley Fool Australia",
@@ -205,7 +253,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.55,
+   "change": 0.56,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -238,7 +286,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NWL",
    "name": "Netwealth",
-   "change": 0.89,
+   "change": 0.12,
    "headline": "Could Netwealth deliver stronger returns than Westpac shares over the next decade?",
    "summary": "Small differences in annual returns can make a surprisingly large difference to your wealth over a decade.",
    "source": "Motley Fool Australia",
@@ -254,7 +302,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": -0.64,
+   "change": -0.61,
    "headline": "Buy, hold, sell: Woolworths, Paladin Energy, BHP shares",
    "summary": "Michael Gable from Fairmont Equities explains his ratings on these ASX 200 shares.",
    "source": "Motley Fool Australia",
@@ -270,7 +318,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": 0.08,
+   "change": 0.24,
    "headline": "Could ANZ shares deliver a 10% return or more in 2027?",
    "summary": "I think the next 12 months could be an important period for the banking giant.",
    "source": "Motley Fool Australia",
@@ -334,7 +382,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 0.18,
+   "change": -0.07,
    "headline": "Down 39% in a year. Should I buy or avoid Fortescue shares?",
    "summary": "The ASX iron ore miner has faced strong headwinds this year.",
    "source": "Motley Fool Australia",
@@ -382,7 +430,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.23,
+   "change": 0.24,
    "headline": "Here's the dividend forecast out to 2028 for NAB shares",
    "summary": "How big could the dividends be in the next two financial years?",
    "source": "Motley Fool Australia",
@@ -398,7 +446,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": 0.32,
+   "change": 0.5,
    "headline": "ResMed, CSL and Pro Medicus shares have rocketed in 2026. Here's my pick for 2027",
    "summary": "These ASX healthcare gains have climbed 45% to 161% since their 2026 lows. Here's the one I'd back for the new year.",
    "source": "Motley Fool Australia",
@@ -440,6 +488,22 @@ window.TA_FEED = {
     "NKE"
    ],
    "quote": "NKE"
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-21T22:20:25Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
   },
   {
    "id": "https://www.fool.com.au/2026/12/22/are-these-the-best-asx-etfs-for-investors-in-2027/",
@@ -526,7 +590,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 1.07,
+   "change": 1.31,
    "headline": "Why Coles and these ASX dividend stocks are my top picks for 2027",
    "summary": "These shares could be worth considering if you're looking for income next year.",
    "source": "Motley Fool Australia",
@@ -558,7 +622,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 1.44,
+   "change": 1.24,
    "headline": "2 ASX stocks recommended to buy (including Qantas): Experts",
    "summary": "Can these stocks fly higher for investors?",
    "source": "Motley Fool Australia",
@@ -640,7 +704,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -2.08,
+   "change": -2.2,
    "headline": "Considering buying Pro Medicus shares? Here's the view of 6 experts on whether it's a buy, hold or sell",
    "summary": "Are experts excited about this rapidly growing business?",
    "source": "Motley Fool Australia",
@@ -752,7 +816,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -1.63,
+   "change": -1.58,
    "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "source": "Cointelegraph",
@@ -833,7 +897,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.15,
+   "change": 0.16,
    "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "source": "Cointelegraph",
@@ -866,7 +930,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.55,
+   "change": 0.56,
    "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
    "source": "Cointelegraph",
@@ -1157,7 +1221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.55,
+   "change": 0.56,
    "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
    "source": "Cointelegraph",
@@ -1233,71 +1297,6 @@ window.TA_FEED = {
     "MSFT"
    ],
    "quote": "MSFT"
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US Senate confirms four new SEC, CFTC commissioners",
-   "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
-   "published": "2026-12-21T10:32:11Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-   "summary": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
-   "published": "2026-12-21T10:22:30Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.55,
-   "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-   "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-   "published": "2026-12-21T10:08:20Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bitget secures MiCA license in Austria, eyes European expansion",
-   "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
-   "published": "2026-12-21T09:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
