@@ -2,16 +2,162 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T18:53:17Z",
+ "updated": "2026-12-22T19:51:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -4.45,
+   "headline": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+   "published": "2026-12-22T19:45:25Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
+   "published": "2026-12-22T19:45:13Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/pro-medicus-shares-have-surged-46-in-a-month-heres-what-id-do-now/",
+   "type": "stock",
+   "ticker": "PME",
+   "name": "Pro Medicus",
+   "change": -1.83,
+   "headline": "Pro Medicus shares have surged 46% in a month. Here's what I'd do now",
+   "summary": "Here's what I think about the outlook for this ASX healthcare stock.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/pro-medicus-shares-have-surged-46-in-a-month-heres-what-id-do-now/",
+   "published": "2026-12-22T19:37:00Z",
+   "tags": [
+    "PME"
+   ],
+   "quote": "PME.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Pensioners say they 'don't stand a chance' to get ahead of mortgage",
+   "summary": "A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170",
+   "published": "2026-12-22T19:31:26Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 0.03,
+   "headline": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
+   "summary": "With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100",
+   "published": "2026-12-22T19:23:59Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
+   "published": "2026-12-22T19:22:24Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
+   "summary": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+   "published": "2026-12-22T19:14:19Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+   "published": "2026-12-22T19:09:44Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/vas-is-one-of-australias-most-popular-etfs-heres-why-i-wouldnt-invest-my-life-savings-in-it/",
+   "type": "etf",
+   "ticker": "VAS",
+   "name": "Vanguard Australian Shares ETF",
+   "change": 0.13,
+   "headline": "VAS is one of Australia's most popular ETFs. Here's why I wouldn't invest my life savings in it",
+   "summary": "Is the Australian share market the best place to invest?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/vas-is-one-of-australias-most-popular-etfs-heres-why-i-wouldnt-invest-my-life-savings-in-it/",
+   "published": "2026-12-22T19:00:00Z",
+   "tags": [
+    "VAS",
+    "ETFs"
+   ],
+   "quote": "VAS.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": 0.15,
+   "change": -0.35,
    "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here",
    "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
    "source": "CNBC",
@@ -43,7 +189,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.1,
+   "change": -4.45,
    "headline": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
    "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
    "source": "CNBC",
@@ -75,7 +221,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.1,
+   "change": -4.45,
    "headline": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
    "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
    "source": "CNBC",
@@ -123,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.1,
+   "change": 0.97,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -188,7 +334,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.82,
+   "change": 0.0,
    "headline": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
    "summary": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
    "source": "CNBC",
@@ -253,7 +399,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.19,
+   "change": -3.06,
    "headline": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
    "summary": "Coinbase Global is likely to keep struggling as uncertainties around AI-linked cyberattacks and the risks they pose to bitcoin remain top of mind, per KBW.",
    "source": "CNBC",
@@ -317,7 +463,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.1,
+   "change": -4.45,
    "headline": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -333,7 +479,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": -4.1,
+   "change": -4.45,
    "headline": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
    "summary": "Here are the biggest calls on Wall Street on Tuesday.",
    "source": "CNBC",
@@ -382,7 +528,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.04,
+   "change": -0.12,
    "headline": "2026 was a big year for Apple. Here's what's in store for next year",
    "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
    "source": "CNBC",
@@ -398,7 +544,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.1,
+   "change": 0.97,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -463,7 +609,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.1,
+   "change": 0.97,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -496,7 +642,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.1,
+   "change": 0.97,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -529,7 +675,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.44,
+   "change": -0.13,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -917,7 +1063,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.1,
+   "change": 0.97,
    "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "source": "Cointelegraph",
@@ -1142,7 +1288,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": 0.82,
+   "change": 0.0,
    "headline": "Nike ends lifetime deal with Kevin Durant",
    "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
    "source": "CNBC",
@@ -1152,150 +1298,6 @@ window.TA_FEED = {
     "NKE"
    ],
    "quote": "NKE"
-  },
-  {
-   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Here’s what happened in crypto today",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "published": "2026-12-21T22:20:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/are-these-the-best-asx-etfs-for-investors-in-2027/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Are these the best ASX ETFs for investors in 2027?",
-   "summary": "There are good reasons to be positive on these funds heading into the new year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/are-these-the-best-asx-etfs-for-investors-in-2027/",
-   "published": "2026-12-21T22:12:59Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-31/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 top ASX shares to buy and hold for the next decade",
-   "summary": "I’m excited about the long-term potential of these investments.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-31/",
-   "published": "2026-12-21T22:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US Congress passes bill to ban prediction market bets on war, death",
-   "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
-   "published": "2026-12-21T21:40:33Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/harvey-norman-is-now-the-time-to-buy-after-a-44-share-price-drop/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Harvey Norman: Is now the time to buy after a 44% share price drop?",
-   "summary": "This business could be one of the most underrated on the ASX.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/harvey-norman-is-now-the-time-to-buy-after-a-44-share-price-drop/",
-   "published": "2026-12-21T21:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-   "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "published": "2026-12-21T21:13:10Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/why-coles-and-these-asx-dividend-stocks-are-my-top-picks-for-2027/",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": 1.29,
-   "headline": "Why Coles and these ASX dividend stocks are my top picks for 2027",
-   "summary": "These shares could be worth considering if you're looking for income next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/why-coles-and-these-asx-dividend-stocks-are-my-top-picks-for-2027/",
-   "published": "2026-12-21T21:07:44Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "AI models cast doubt on agentic payments gaining traction in 2027",
-   "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
-   "published": "2026-12-21T21:00:29Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/2-asx-stocks-recommended-to-buy-including-qantas-experts/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": 1.54,
-   "headline": "2 ASX stocks recommended to buy (including Qantas): Experts",
-   "summary": "Can these stocks fly higher for investors?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/2-asx-stocks-recommended-to-buy-including-qantas-experts/",
-   "published": "2026-12-21T21:00:00Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
   }
  ]
 };
