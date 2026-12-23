@@ -2,10 +2,61 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T08:10:38Z",
+ "updated": "2026-12-23T09:52:47Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "published": "2026-12-23T09:44:20Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.83,
+   "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+   "published": "2026-12-23T09:38:14Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.83,
+   "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+   "published": "2026-12-23T09:00:17Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
    "type": "markets",
@@ -914,7 +965,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.51,
+   "change": 3.83,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -1205,7 +1256,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.51,
+   "change": 3.83,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -1244,55 +1295,6 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
    "published": "2026-12-22T12:21:50Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
-   "published": "2026-12-22T12:01:57Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.51,
-   "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
-   "published": "2026-12-22T11:40:44Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Eclipse announces wind-down 2 years after mainnet launch",
-   "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
-   "published": "2026-12-22T10:53:12Z",
    "tags": [
     "Crypto"
    ],
