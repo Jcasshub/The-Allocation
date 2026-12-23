@@ -2,10 +2,107 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T17:48:14Z",
+ "updated": "2026-12-23T18:53:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": 3.01,
+   "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "published": "2026-12-23T18:50:01Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Renters' personal information at risk of being hackers' paradise",
+   "summary": "Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+   "published": "2026-12-23T18:34:58Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "published": "2026-12-23T18:14:15Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+   "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "published": "2026-12-23T18:09:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+   "published": "2026-12-23T18:08:28Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.81,
+   "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "published": "2026-12-23T17:48:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
    "type": "markets",
@@ -27,7 +124,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.21,
+   "change": 3.81,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -92,7 +189,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.19,
+   "change": 3.01,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -157,7 +254,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 2.33,
+   "change": 2.39,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -255,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.14,
+   "change": 0.38,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -287,7 +384,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.5,
+   "change": 2.7,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -304,7 +401,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -0.02,
+   "change": -0.19,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -352,7 +449,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.39,
+   "change": -0.21,
    "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
    "source": "CNBC",
@@ -418,7 +515,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.21,
+   "change": 3.81,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -435,7 +532,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.21,
+   "change": 3.81,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -468,7 +565,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.19,
+   "change": 3.01,
    "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
    "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
    "source": "CNBC",
@@ -710,7 +807,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.19,
+   "change": 3.01,
    "headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
    "summary": "Australian investors can now gain exposure to two of this year's biggest IPOs without buying US shares directly.",
    "source": "Motley Fool Australia",
@@ -774,7 +871,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.21,
+   "change": 3.81,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -839,7 +936,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -0.52,
+   "change": -0.03,
    "headline": "Cramer's lightning round: Buy IBM",
    "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
    "source": "CNBC",
@@ -1098,7 +1195,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": 0.22,
+   "change": 0.5,
    "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
    "summary": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
    "source": "CNBC",
@@ -1130,7 +1227,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 2.19,
+   "change": 3.01,
    "headline": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1205,103 +1302,6 @@ window.TA_FEED = {
     "WOW"
    ],
    "quote": "WOW.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
-   "published": "2026-12-22T19:22:24Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
-   "summary": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
-   "published": "2026-12-22T19:14:19Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
-   "published": "2026-12-22T19:09:44Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/vas-is-one-of-australias-most-popular-etfs-heres-why-i-wouldnt-invest-my-life-savings-in-it/",
-   "type": "etf",
-   "ticker": "VAS",
-   "name": "Vanguard Australian Shares ETF",
-   "change": 0.99,
-   "headline": "VAS is one of Australia's most popular ETFs. Here's why I wouldn't invest my life savings in it",
-   "summary": "Is the Australian share market the best place to invest?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/vas-is-one-of-australias-most-popular-etfs-heres-why-i-wouldnt-invest-my-life-savings-in-it/",
-   "published": "2026-12-22T19:00:00Z",
-   "tags": [
-    "VAS",
-    "ETFs"
-   ],
-   "quote": "VAS.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-   "type": "stock",
-   "ticker": "IBM",
-   "name": "IBM",
-   "change": -0.52,
-   "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-   "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-   "published": "2026-12-22T18:29:41Z",
-   "tags": [
-    "IBM"
-   ],
-   "quote": "IBM"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "NDIS provider slammed over failure to pay workers properly",
-   "summary": "Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
-   "published": "2026-12-22T18:14:28Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
