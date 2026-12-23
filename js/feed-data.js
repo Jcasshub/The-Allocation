@@ -2,16 +2,209 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-22T23:39:05Z",
+ "updated": "2026-12-23T01:01:48Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/23/xero-and-2-other-asx-shares-tipped-to-climb-52-to-61-in-2027/",
+   "type": "stock",
+   "ticker": "XRO",
+   "name": "Xero",
+   "change": -0.14,
+   "headline": "Xero and 2 other ASX shares tipped to climb 52% to 61% in 2027",
+   "summary": "Here's what could drive each of these shares higher over the next 12 months.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/xero-and-2-other-asx-shares-tipped-to-climb-52-to-61-in-2027/",
+   "published": "2026-12-23T00:56:21Z",
+   "tags": [
+    "XRO"
+   ],
+   "quote": "XRO.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+   "published": "2026-12-23T00:55:18Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/down-18-are-nab-shares-the-asxs-biggest-bank-bargain-for-2027/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": 0.49,
+   "headline": "Down 18%, are NAB shares the ASX's biggest bank bargain for 2027?",
+   "summary": "Are NAB shares poised for a rebound?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/down-18-are-nab-shares-the-asxs-biggest-bank-bargain-for-2027/",
+   "published": "2026-12-23T00:47:35Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/should-i-buy-ndq-for-exposure-to-spacex-nvidia-and-anthropic/",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -4.6,
+   "headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
+   "summary": "Australian investors can now gain exposure to two of this year's biggest IPOs without buying US shares directly.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/should-i-buy-ndq-for-exposure-to-spacex-nvidia-and-anthropic/",
+   "published": "2026-12-23T00:43:59Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/codan-shares-hit-a-new-record-as-another-acquisition-announced/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Codan shares hit a new record as another acquisition announced",
+   "summary": "The company is building out its defence division.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/codan-shares-hit-a-new-record-as-another-acquisition-announced/",
+   "published": "2026-12-23T00:23:15Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/should-i-buy-coles-shares-after-todays-trading-update/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": 2.5,
+   "headline": "Should I buy Coles shares after today's trading update?",
+   "summary": "The supermarket giant is enjoying an unexpected sales boost, but there is more to consider before buying its shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/should-i-buy-coles-shares-after-todays-trading-update/",
+   "published": "2026-12-23T00:21:03Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/how-big-could-the-nib-dividend-be-in-10-years/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How big could the NIB dividend be in 10 years?",
+   "summary": "Here's why I think today's dividend yield could look considerably more attractive to investors in 2036.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/how-big-could-the-nib-dividend-be-in-10-years/",
+   "published": "2026-12-23T00:13:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+   "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "published": "2026-12-23T00:08:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+   "type": "stock",
+   "ticker": "WDS",
+   "name": "Woodside Energy",
+   "change": 2.43,
+   "headline": "Woodside ships first gas from Scarborough project",
+   "summary": "Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+   "published": "2026-12-23T00:02:38Z",
+   "tags": [
+    "WDS"
+   ],
+   "quote": "WDS.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "published": "2026-12-22T23:56:51Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "type": "stock",
+   "ticker": "IBM",
+   "name": "IBM",
+   "change": -0.24,
+   "headline": "Cramer's lightning round: Buy IBM",
+   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "published": "2026-12-22T23:55:01Z",
+   "tags": [
+    "IBM"
+   ],
+   "quote": "IBM"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/rba-minutes-cast-doubt-on-2027-rate-cuts-what-that-means-for-asx-shares/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "RBA minutes cast doubt on 2027 rate cuts: What that means for ASX shares",
+   "summary": "A cut to interest rates next year shouldn't be taken for granted.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/rba-minutes-cast-doubt-on-2027-rate-cuts-what-that-means-for-asx-shares/",
+   "published": "2026-12-22T23:53:23Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/23/4-asx-shares-that-could-be-takeover-targets-in-2027-including-nextdc/",
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": -0.41,
+   "change": -1.31,
    "headline": "4 ASX shares that could be takeover targets in 2027 (including NextDC)",
    "summary": "It could be an interesting start to the year for these companies.",
    "source": "Motley Fool Australia",
@@ -76,7 +269,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.33,
+   "change": 1.22,
    "headline": "Could Woolworths really suspend its dividend in 2027?",
    "summary": "What would it take for management to give Woolworths investors a pay cut next year?",
    "source": "Motley Fool Australia",
@@ -285,7 +478,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": -2.21,
+   "change": -3.96,
    "headline": "Pro Medicus shares have surged 46% in a month. Here's what I'd do now",
    "summary": "Here's what I think about the outlook for this ASX healthcare stock.",
    "source": "Motley Fool Australia",
@@ -318,7 +511,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WOW",
    "name": "Woolworths",
-   "change": 1.33,
+   "change": 1.22,
    "headline": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
    "summary": "With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.",
    "source": "ABC News",
@@ -382,7 +575,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 1.01,
+   "change": 0.88,
    "headline": "VAS is one of Australia's most popular ETFs. Here's why I wouldn't invest my life savings in it",
    "summary": "Is the Australian share market the best place to invest?",
    "source": "Motley Fool Australia",
@@ -511,7 +704,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.11,
+   "change": 5.64,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -802,7 +995,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.11,
+   "change": 5.64,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -867,7 +1060,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.11,
+   "change": 5.64,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -900,7 +1093,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 7.11,
+   "change": 5.64,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -933,7 +1126,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.39,
+   "change": 3.14,
    "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
    "source": "Cointelegraph",
@@ -950,7 +1143,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 2.29,
+   "change": 2.5,
    "headline": "Coles scores landmark outback win against competition regulator",
    "summary": "Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.",
    "source": "ABC News",
@@ -1105,199 +1298,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/asx-stw-ozr-syi-and-other-spdr-etf-dividends-just-announced/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "ASX STW, OZR, SYI and other SPDR ETF dividends just announced",
-   "summary": "The first of the major ASX ETF providers has just announced its next lot of distributions.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/asx-stw-ozr-syi-and-other-spdr-etf-dividends-just-announced/",
-   "published": "2026-12-22T03:02:21Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "published": "2026-12-22T02:48:32Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/codan-shares-have-surged-141-this-year-are-they-still-a-good-buy/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Codan shares have surged 141% this year. Are they still a good buy?",
-   "summary": "The technology company's shares have hit a new record high.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/codan-shares-have-surged-141-this-year-are-they-still-a-good-buy/",
-   "published": "2026-12-22T02:39:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/how-much-income-could-i-earn-in-10-years-from-rio-tinto-shares/",
-   "type": "stock",
-   "ticker": "RIO",
-   "name": "Rio Tinto",
-   "change": 0.87,
-   "headline": "How much income could I earn in 10 years from Rio Tinto shares?",
-   "summary": "How much of my original investment could I recover through dividends alone? Here are the numbers.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/how-much-income-could-i-earn-in-10-years-from-rio-tinto-shares/",
-   "published": "2026-12-22T02:27:38Z",
-   "tags": [
-    "RIO"
-   ],
-   "quote": "RIO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/buying-asx-bank-shares-like-cba-read-this-first/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 0.9,
-   "headline": "Buying ASX bank shares like CBA? Read this first",
-   "summary": "Banks come with their own risks and rewards.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/buying-asx-bank-shares-like-cba-read-this-first/",
-   "published": "2026-12-22T02:22:48Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/whats-next-for-csl-shares-what-investors-need-to-know-heading-into-2027/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": 0.78,
-   "headline": "What's next for CSL shares? What investors need to know heading into 2027",
-   "summary": "It's been a turbulent year for CSL. So what's next?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/whats-next-for-csl-shares-what-investors-need-to-know-heading-into-2027/",
-   "published": "2026-12-22T01:53:09Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/32-asx-shares-going-ex-dividend-before-new-years-eve/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "32 ASX shares going ex-dividend before New Year's Eve",
-   "summary": "All I want for Christmas... is some extra dividend income.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/32-asx-shares-going-ex-dividend-before-new-years-eve/",
-   "published": "2026-12-22T01:30:19Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/at-74-each-are-wesfarmers-shares-a-bargain-buy-or-value-trap/",
-   "type": "stock",
-   "ticker": "WES",
-   "name": "Wesfarmers",
-   "change": 0.8,
-   "headline": "At $74 each, are Wesfarmers shares a bargain buy or value trap?",
-   "summary": "Here's my take on the conglomerate's shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/at-74-each-are-wesfarmers-shares-a-bargain-buy-or-value-trap/",
-   "published": "2026-12-22T01:18:50Z",
-   "tags": [
-    "WES"
-   ],
-   "quote": "WES.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "published": "2026-12-22T01:14:14Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/3-asx-blue-chips-i-think-the-market-is-undervaluing-including-qantas/",
-   "type": "stock",
-   "ticker": "QAN",
-   "name": "Qantas",
-   "change": 0.25,
-   "headline": "3 ASX blue chips I think the market is undervaluing (including Qantas)",
-   "summary": "Two of these shares are trading at less than eight times their forecast FY29 earnings.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/3-asx-blue-chips-i-think-the-market-is-undervaluing-including-qantas/",
-   "published": "2026-12-22T01:03:29Z",
-   "tags": [
-    "QAN"
-   ],
-   "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/2-asx-healthcare-stocks-tipped-by-analysts-to-climb-99-to-146-by-december-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 ASX healthcare stocks tipped by analysts to climb 99% to 146% by December 2027",
-   "summary": "Find out what the experts tip next, and what could drive the share price growth.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/2-asx-healthcare-stocks-tipped-by-analysts-to-climb-99-to-146-by-december-2027/",
-   "published": "2026-12-22T00:54:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/22/sell-santos-shares-and-2-others-before-the-year-is-out-experts/",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": 1.65,
-   "headline": "Sell Santos shares and 2 others before the year is out: Experts",
-   "summary": "As we enter the home stretch for 2026, experts have issued some sell calls for this week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/22/sell-santos-shares-and-2-others-before-the-year-is-out-experts/",
-   "published": "2026-12-22T00:46:19Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
   }
  ]
 };
