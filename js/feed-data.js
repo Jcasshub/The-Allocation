@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T16:51:11Z",
+ "updated": "2026-12-23T17:48:14Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "We're scooping up more of this unloved consumer staples stock",
+   "summary": "The risk/reward profile is highly favorable at current levels.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "published": "2026-12-23T17:47:23Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 4.21,
+   "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
+   "published": "2026-12-23T17:40:18Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+   "published": "2026-12-23T17:14:51Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html",
    "type": "markets",
@@ -43,7 +92,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.51,
+   "change": 2.19,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -108,7 +157,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 2.16,
+   "change": 2.33,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -206,7 +255,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": -0.06,
+   "change": 0.14,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -238,7 +287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.5,
+   "change": 3.5,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -255,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -0.76,
+   "change": -0.02,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -303,7 +352,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.89,
+   "change": -0.39,
    "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
    "source": "CNBC",
@@ -369,7 +418,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.29,
+   "change": 4.21,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -386,7 +435,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.29,
+   "change": 4.21,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -419,7 +468,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.51,
+   "change": 2.19,
    "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
    "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
    "source": "CNBC",
@@ -661,7 +710,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.51,
+   "change": 2.19,
    "headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
    "summary": "Australian investors can now gain exposure to two of this year's biggest IPOs without buying US shares directly.",
    "source": "Motley Fool Australia",
@@ -725,7 +774,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.29,
+   "change": 4.21,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -790,7 +839,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -0.59,
+   "change": -0.52,
    "headline": "Cramer's lightning round: Buy IBM",
    "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
    "source": "CNBC",
@@ -1049,7 +1098,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": 0.24,
+   "change": 0.22,
    "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
    "summary": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
    "source": "CNBC",
@@ -1081,7 +1130,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.51,
+   "change": 2.19,
    "headline": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -1227,7 +1276,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -0.59,
+   "change": -0.52,
    "headline": "Josh Brown buys IBM, says buyers are ‘in control’ here",
    "summary": "Big Blue has been rallying on growing optimism around its quantum business.",
    "source": "CNBC",
@@ -1253,54 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 0.51,
-   "headline": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-   "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-   "published": "2026-12-22T18:06:17Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-   "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-   "published": "2026-12-22T17:52:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 0.51,
-   "headline": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
-   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "published": "2026-12-22T17:40:13Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
