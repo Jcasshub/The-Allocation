@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T21:40:45Z",
+ "updated": "2026-12-23T22:42:22Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/24/many-self-managed-superannuation-funds-underperform-are-they-worth-the-effort/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Many self-managed superannuation funds underperform. Are they worth the effort?",
+   "summary": "Managing your own money can be enticing, but might not be a good idea.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/many-self-managed-superannuation-funds-underperform-are-they-worth-the-effort/",
+   "published": "2026-12-23T22:36:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/missed-the-2025-rare-earths-rally-2027-could-be-your-second-chance/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Missed the 2025 rare earths rally? 2027 could be your second chance",
+   "summary": "ASX rare earths stocks doubled in 2025. The exact same setup could be brewing for the new year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/missed-the-2025-rare-earths-rally-2027-could-be-your-second-chance/",
+   "published": "2026-12-23T22:29:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Australia's new lobster rival in China is growing fast",
+   "summary": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+   "published": "2026-12-23T22:00:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/3-top-asx-dividend-shares-id-buy-for-yields-above-6/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "3 top ASX dividend shares I'd buy for yields above 6%",
+   "summary": "Big yields could be on the way for buyers of these shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/3-top-asx-dividend-shares-id-buy-for-yields-above-6/",
+   "published": "2026-12-23T21:41:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/24/5-things-to-watch-on-the-asx-200-on-thursday-24-december-2026/",
    "type": "markets",
@@ -203,7 +267,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.66,
+   "change": -2.7,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -236,7 +300,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.66,
+   "change": -2.7,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -496,7 +560,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.55,
+   "change": -2.02,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -627,7 +691,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.66,
+   "change": -2.7,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -644,7 +708,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.66,
+   "change": -2.7,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -983,7 +1047,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.66,
+   "change": -2.7,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -1235,70 +1299,6 @@ window.TA_FEED = {
    "published": "2026-12-22T20:56:26Z",
    "tags": [
     "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": 1.87,
-   "headline": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
-   "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
-   "published": "2026-12-22T20:36:05Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Gemini expands prediction market business as crypto trading slows",
-   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
-   "published": "2026-12-22T20:29:20Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/5-things-to-watch-on-the-asx-200-on-wednesday-23-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Wednesday",
-   "summary": "Will the market push higher again on hump day? Let's find out.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/5-things-to-watch-on-the-asx-200-on-wednesday-23-december-2026/",
-   "published": "2026-12-22T20:29:14Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "published": "2026-12-22T20:17:23Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
