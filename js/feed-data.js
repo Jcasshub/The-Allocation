@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T05:51:04Z",
+ "updated": "2026-12-23T07:01:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "type": "stock",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": -4.6,
+   "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "published": "2026-12-23T06:00:01Z",
+   "tags": [
+    "NVDA"
+   ],
+   "quote": "NVDA"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/23/wam-capital-shares-have-a-16-yield-id-be-making-a-run-for-the-hills/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "WAM Capital shares have a 16% yield. I'd be making a run for the hills",
+   "summary": "When something looks too good to be true, it probably is.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/23/wam-capital-shares-have-a-16-yield-id-be-making-a-run-for-the-hills/",
+   "published": "2026-12-23T05:53:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "type": "markets",
@@ -508,6 +540,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": 1.87,
+   "headline": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
+   "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+   "published": "2026-12-22T20:36:05Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
    "id": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
    "type": "crypto",
    "ticker": "CRYPTO",
@@ -850,7 +898,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.24,
+   "change": 5.68,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -1141,7 +1189,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.24,
+   "change": 5.68,
    "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "source": "Cointelegraph",
@@ -1206,7 +1254,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.24,
+   "change": 5.68,
    "headline": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "source": "Cointelegraph",
@@ -1239,7 +1287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.24,
+   "change": 5.68,
    "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
    "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
    "source": "Cointelegraph",
@@ -1250,55 +1298,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "published": "2026-12-22T09:50:54Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": 4.25,
-   "headline": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
-   "published": "2026-12-22T09:27:56Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": 1.87,
-   "headline": "Coles scores landmark outback win against competition regulator",
-   "summary": "Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160",
-   "published": "2026-12-22T09:04:09Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
   }
  ]
 };
