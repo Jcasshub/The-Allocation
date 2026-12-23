@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T10:50:29Z",
+ "updated": "2026-12-23T11:44:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "How to survive a merry little crypto interrogation this Christmas",
+   "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+   "published": "2026-12-23T11:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html",
+   "type": "stock",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": 1.19,
+   "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+   "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html",
+   "published": "2026-12-23T10:59:15Z",
+   "tags": [
+    "AMZN"
+   ],
+   "quote": "AMZN"
+  },
   {
    "id": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
    "type": "crypto",
@@ -61,7 +93,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.56,
+   "change": 3.86,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -78,7 +110,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.56,
+   "change": 3.86,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -401,7 +433,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.56,
+   "change": 3.86,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -1015,7 +1047,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.56,
+   "change": 3.86,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -1267,39 +1299,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-   "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-   "published": "2026-12-22T13:12:44Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/video/2026/12/22/2026-was-a-big-year-for-apple-heres-whats-in-store-for-next-year.html",
-   "type": "stock",
-   "ticker": "AAPL",
-   "name": "Apple",
-   "change": -0.14,
-   "headline": "2026 was a big year for Apple. Here's what's in store for next year",
-   "summary": "Apple entered the final stretch of 2026 as the Magnificent Seven’s top-performing stock. CNBC’s Kif Leswing and MacKenzie Sigalos break down what drove Apple’s banner year, from strong iPhone demand and the debut of the foldable iPhone Duo to a deal with Google that gave Apple…",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/22/2026-was-a-big-year-for-apple-heres-whats-in-store-for-next-year.html",
-   "published": "2026-12-22T13:00:01Z",
-   "tags": [
-    "AAPL"
-   ],
-   "quote": "AAPL"
   }
  ]
 };
