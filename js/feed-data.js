@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T09:52:47Z",
+ "updated": "2026-12-23T10:50:29Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "French working group wants Paris to become a tokenized stock hub by 2030",
+   "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+   "published": "2026-12-23T10:44:56Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields are little changed ahead of PCE inflation data",
+   "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "published": "2026-12-23T10:06:04Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
    "type": "markets",
@@ -28,7 +61,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.83,
+   "change": 3.56,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -45,7 +78,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.83,
+   "change": 3.56,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -360,6 +393,23 @@ window.TA_FEED = {
    "published": "2026-12-23T00:13:23Z",
    "tags": [
     "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.56,
+   "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "published": "2026-12-23T00:08:53Z",
+   "tags": [
+    "BTC",
+    "Crypto"
    ],
    "quote": null
   },
@@ -965,7 +1015,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.83,
+   "change": 3.56,
    "headline": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "source": "Cointelegraph",
@@ -1250,55 +1300,6 @@ window.TA_FEED = {
     "AAPL"
    ],
    "quote": "AAPL"
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.83,
-   "headline": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-   "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
-   "published": "2026-12-22T13:00:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "published": "2026-12-22T12:54:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-   "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
-   "published": "2026-12-22T12:21:50Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
