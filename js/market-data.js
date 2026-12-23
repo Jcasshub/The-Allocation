@@ -2,28 +2,28 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_MARKETS = {
- "updated": "2026-12-23T19:48:43Z",
+ "updated": "2026-12-23T20:43:05Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
   {
    "label": "S&P 500",
-   "price": 7358.58,
-   "change": 0.55,
+   "price": 7362.53,
+   "change": 0.61,
    "prefix": "",
    "note": "index"
   },
   {
    "label": "Nasdaq",
-   "price": 24946.15,
-   "change": 0.81,
+   "price": 24964.46,
+   "change": 0.88,
    "prefix": "",
    "note": "index"
   },
   {
    "label": "Dow Jones",
-   "price": 50019.46,
-   "change": 0.48,
+   "price": 50035.21,
+   "change": 0.51,
    "prefix": "",
    "note": "index"
   },
@@ -36,37 +36,37 @@ window.TA_MARKETS = {
   },
   {
    "label": "Gold",
-   "price": 3622.4,
-   "change": 0.42,
+   "price": 3634.3,
+   "change": 0.75,
    "prefix": "$",
    "note": "US$ / oz"
   },
   {
    "label": "Silver",
-   "price": 41.87,
-   "change": 1.27,
+   "price": 42.09,
+   "change": 1.8,
    "prefix": "$",
    "note": "US$ / oz"
   },
   {
    "label": "AUD/USD",
-   "price": 0.6502,
-   "change": -0.03,
+   "price": 0.6507,
+   "change": 0.04,
    "prefix": "",
    "note": "US$ per A$",
    "dp": 4
   },
   {
    "label": "Bitcoin",
-   "price": 47050.0,
-   "change": 3.9,
+   "price": 47239.0,
+   "change": 1.22,
    "prefix": "$",
    "note": "USD"
   },
   {
    "label": "Ether",
-   "price": 1513.56,
-   "change": 2.5,
+   "price": 1521.77,
+   "change": 0.34,
    "prefix": "$",
    "note": "USD"
   }

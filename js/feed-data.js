@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T19:48:43Z",
+ "updated": "2026-12-23T20:43:05Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "published": "2026-12-23T20:36:29Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/the-asx-shares-im-backing-for-decades-in-superannuation-starting-with-soul-patts/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The ASX shares I'm backing for decades in superannuation – starting with Soul Patts",
+   "summary": "These are currently my three biggest superannuation ASX investments.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/the-asx-shares-im-backing-for-decades-in-superannuation-starting-with-soul-patts/",
+   "published": "2026-12-23T20:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/judo-shares-are-a-great-value-bargain-id-buy-today/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Judo shares are a great value bargain I'd buy today",
+   "summary": "This looks a great time to buy Judo shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/judo-shares-are-a-great-value-bargain-id-buy-today/",
+   "published": "2026-12-23T20:25:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": 0.38,
+   "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "published": "2026-12-23T20:23:56Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/24/why-i-hope-my-childs-first-asx-share-buy-will-be-future-generation-global/",
    "type": "markets",
@@ -43,7 +107,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.06,
+   "change": 3.28,
    "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "source": "CNBC",
@@ -123,7 +187,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.9,
+   "change": 1.22,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -156,7 +220,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.9,
+   "change": 1.22,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -221,7 +285,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.06,
+   "change": 3.28,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -286,7 +350,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 2.05,
+   "change": 1.91,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -384,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.33,
+   "change": 0.23,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -416,7 +480,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.5,
+   "change": 0.34,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -433,7 +497,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": -0.19,
+   "change": -0.41,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -481,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.25,
+   "change": -0.12,
    "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
    "source": "CNBC",
@@ -547,7 +611,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.9,
+   "change": 1.22,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -564,7 +628,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.9,
+   "change": 1.22,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -597,7 +661,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.06,
+   "change": 3.28,
    "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
    "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
    "source": "CNBC",
@@ -839,7 +903,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 3.06,
+   "change": 3.28,
    "headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
    "summary": "Australian investors can now gain exposure to two of this year's biggest IPOs without buying US shares directly.",
    "source": "Motley Fool Australia",
@@ -903,7 +967,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.9,
+   "change": 1.22,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -968,7 +1032,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "IBM",
    "name": "IBM",
-   "change": -0.45,
+   "change": -0.49,
    "headline": "Cramer's lightning round: Buy IBM",
    "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
    "source": "CNBC",
@@ -1227,7 +1291,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": 0.37,
+   "change": 0.78,
    "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
    "summary": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
    "source": "CNBC",
@@ -1237,70 +1301,6 @@ window.TA_FEED = {
     "SBUX"
    ],
    "quote": "SBUX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/argo-and-this-other-asx-blue-chip-share-offer-large-dividend-yields-of-up-to-6/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Argo and this other ASX blue-chip share offer large dividend yields of up to 6%",
-   "summary": "Blue-chips can provide investors with stability and good dividend yields.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/argo-and-this-other-asx-blue-chip-share-offer-large-dividend-yields-of-up-to-6/",
-   "published": "2026-12-22T20:15:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 3.06,
-   "headline": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-   "published": "2026-12-22T19:45:25Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
-   "published": "2026-12-22T19:45:13Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/pro-medicus-shares-have-surged-46-in-a-month-heres-what-id-do-now/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": -3.62,
-   "headline": "Pro Medicus shares have surged 46% in a month. Here's what I'd do now",
-   "summary": "Here's what I think about the outlook for this ASX healthcare stock.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/pro-medicus-shares-have-surged-46-in-a-month-heres-what-id-do-now/",
-   "published": "2026-12-22T19:37:00Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
   }
  ]
 };
