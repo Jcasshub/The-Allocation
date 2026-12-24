@@ -2,10 +2,138 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-23T23:40:16Z",
+ "updated": "2026-12-24T00:59:31Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/24/cheap-as-peanuts-2-asx-shares-including-xero-tipped-to-grow-up-to-94-in-the-next-year/",
+   "type": "stock",
+   "ticker": "XRO",
+   "name": "Xero",
+   "change": -0.12,
+   "headline": "Cheap as peanuts? 2 ASX shares (including Xero) tipped to grow up to 94% in the next year",
+   "summary": "These stocks have significant return potential according to experts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/cheap-as-peanuts-2-asx-shares-including-xero-tipped-to-grow-up-to-94-in-the-next-year/",
+   "published": "2026-12-24T00:57:05Z",
+   "tags": [
+    "XRO"
+   ],
+   "quote": "XRO.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "published": "2026-12-24T00:40:47Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/pro-medicus-founders-cash-out-424-million-worth-of-shares/",
+   "type": "stock",
+   "ticker": "PME",
+   "name": "Pro Medicus",
+   "change": -0.38,
+   "headline": "Pro Medicus founders cash out $424 million worth of shares",
+   "summary": "The company says its pipeline remains strong after a solid first half.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/pro-medicus-founders-cash-out-424-million-worth-of-shares/",
+   "published": "2026-12-24T00:27:02Z",
+   "tags": [
+    "PME"
+   ],
+   "quote": "PME.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+   "summary": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "published": "2026-12-24T00:23:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "5 unsettling ways AI could change privacy forever",
+   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+   "published": "2026-12-24T00:20:48Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/should-you-buy-nextdc-and-wisetech-shares-for-2027-and-beyond/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 0.23,
+   "headline": "Should you buy NextDC and WiseTech shares for 2027 and beyond?",
+   "summary": "Let's see if these popular shares are worth buying and holding.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/should-you-buy-nextdc-and-wisetech-shares-for-2027-and-beyond/",
+   "published": "2026-12-24T00:18:17Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "published": "2026-12-23T23:58:09Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/24/would-i-be-happy-to-receive-cba-shares-for-christmas/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 0.56,
+   "headline": "Would I be happy to receive CBA shares for Christmas?",
+   "summary": "I would be looking at what this investment could deliver over the next 20 years rather than the next 12 months.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/24/would-i-be-happy-to-receive-cba-shares-for-christmas/",
+   "published": "2026-12-23T23:46:50Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/24/3-asx-shares-id-buy-for-christmas-and-hold-forever/",
    "type": "markets",
@@ -27,7 +155,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 5.55,
+   "change": 5.7,
    "headline": "How far could the Fortescue dividend tumble next year?",
    "summary": "The iron ore producer's payout is looking shaky.",
    "source": "Motley Fool Australia",
@@ -299,7 +427,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.93,
+   "change": -1.15,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -332,7 +460,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.93,
+   "change": -1.15,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -592,7 +720,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.47,
+   "change": -0.26,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -723,7 +851,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.93,
+   "change": -1.15,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -740,7 +868,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.93,
+   "change": -1.15,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -855,7 +983,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 0.75,
+   "change": 0.92,
    "headline": "Coles trumpets sales boost as losses mount for Woolworths",
    "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
    "source": "ABC News",
@@ -903,7 +1031,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.32,
+   "change": 0.04,
    "headline": "CSL is a great company, but I think Guzman Y Gomez shares are a better buy",
    "summary": "I think the Mexican restaurant business can deliver tastier returns than CSL.",
    "source": "Motley Fool Australia",
@@ -919,7 +1047,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.51,
+   "change": 0.81,
    "headline": "Could investing in Qantas shares today provide a surprisingly large dividend yield by 2035?",
    "summary": "The billions the airline is investing in new aircraft today could eventually be good news for income investors.",
    "source": "Motley Fool Australia",
@@ -935,7 +1063,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.68,
+   "change": 1.59,
    "headline": "3 big reasons I'd buy BHP shares in 2027",
    "summary": "Some of the investments this company is making today could be generating cash flows for decades to come.",
    "source": "Motley Fool Australia",
@@ -967,7 +1095,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.34,
+   "change": -0.12,
    "headline": "Xero and 2 other ASX shares tipped to climb 52% to 61% in 2027",
    "summary": "Here's what could drive each of these shares higher over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -999,7 +1127,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.76,
+   "change": 1.16,
    "headline": "Down 18%, are NAB shares the ASX's biggest bank bargain for 2027?",
    "summary": "Are NAB shares poised for a rebound?",
    "source": "Motley Fool Australia",
@@ -1047,7 +1175,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 0.75,
+   "change": 0.92,
    "headline": "Should I buy Coles shares after today's trading update?",
    "summary": "The supermarket giant is enjoying an unexpected sales boost, but there is more to consider before buying its shares.",
    "source": "Motley Fool Australia",
@@ -1079,7 +1207,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.93,
+   "change": -1.15,
    "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "source": "CNBC",
@@ -1112,7 +1240,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "change": 0.06,
+   "change": 0.32,
    "headline": "Woodside ships first gas from Scarborough project",
    "summary": "Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.",
    "source": "ABC News",
@@ -1168,136 +1296,6 @@ window.TA_FEED = {
    "published": "2026-12-22T23:53:23Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/4-asx-shares-that-could-be-takeover-targets-in-2027-including-nextdc/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": -0.07,
-   "headline": "4 ASX shares that could be takeover targets in 2027 (including NextDC)",
-   "summary": "It could be an interesting start to the year for these companies.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/4-asx-shares-that-could-be-takeover-targets-in-2027-including-nextdc/",
-   "published": "2026-12-22T23:29:24Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
-   "summary": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "published": "2026-12-22T23:23:21Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-   "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-   "published": "2026-12-22T23:12:44Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-   "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-   "published": "2026-12-22T23:02:28Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/could-woolworths-really-suspend-its-dividend-in-2027/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.57,
-   "headline": "Could Woolworths really suspend its dividend in 2027?",
-   "summary": "What would it take for management to give Woolworths investors a pay cut next year?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/could-woolworths-really-suspend-its-dividend-in-2027/",
-   "published": "2026-12-22T22:52:56Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/how-much-superannuation-do-i-need-to-generate-79989-in-passive-income/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How much superannuation do I need to generate $79,989 in passive income?",
-   "summary": "Find out what you'd need, and the ASX shares which could help get you there.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/how-much-superannuation-do-i-need-to-generate-79989-in-passive-income/",
-   "published": "2026-12-22T22:28:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Locals worried as seabed mining green-lit off WA's far northern coast",
-   "summary": "Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
-   "published": "2026-12-22T22:00:48Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/why-ive-invested-more-in-mff-capital-shares-than-in-every-car-ive-ever-owned/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why I've invested more in MFF Capital shares than in every car I've ever owned",
-   "summary": "This ASX share offers me everything I’m looking for.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/why-ive-invested-more-in-mff-capital-shares-than-in-every-car-ive-ever-owned/",
-   "published": "2026-12-22T22:00:00Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
