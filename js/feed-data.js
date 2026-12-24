@@ -2,16 +2,48 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T10:54:20Z",
+ "updated": "2026-12-24T11:48:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "type": "stock",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": -0.25,
+   "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "summary": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "published": "2026-12-24T11:39:58Z",
+   "tags": [
+    "META"
+   ],
+   "quote": "META"
+  },
+  {
+   "id": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "US Treasury finalizes rules for state oversight of stablecoins",
+   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+   "published": "2026-12-24T10:56:22Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.2,
+   "change": 2.21,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -689,7 +721,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.2,
+   "change": 2.21,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -722,7 +754,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.2,
+   "change": 2.21,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -982,7 +1014,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 3.4,
+   "change": 2.72,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1113,7 +1145,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.2,
+   "change": 2.21,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -1130,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.2,
+   "change": 2.21,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1271,38 +1303,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/would-i-sell-woolworths-shares-and-buy-the-betashares-cybersecurity-etf/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Would I sell Woolworths shares and buy the BetaShares Cybersecurity ETF?",
-   "summary": "Should Woolies investors just cut their losses?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/would-i-sell-woolworths-shares-and-buy-the-betashares-cybersecurity-etf/",
-   "published": "2026-12-23T03:34:01Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/csl-is-a-great-company-but-i-think-guzman-y-gomez-shares-are-a-better-buy/",
-   "type": "stock",
-   "ticker": "CSL",
-   "name": "CSL",
-   "change": 0.38,
-   "headline": "CSL is a great company, but I think Guzman Y Gomez shares are a better buy",
-   "summary": "I think the Mexican restaurant business can deliver tastier returns than CSL.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/csl-is-a-great-company-but-i-think-guzman-y-gomez-shares-are-a-better-buy/",
-   "published": "2026-12-23T02:28:50Z",
-   "tags": [
-    "CSL"
-   ],
-   "quote": "CSL.AX"
   }
  ]
 };
