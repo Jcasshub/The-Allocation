@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T02:53:49Z",
+ "updated": "2026-12-24T03:52:38Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+   "type": "stock",
+   "ticker": "QAN",
+   "name": "Qantas",
+   "change": 0.2,
+   "headline": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
+   "summary": "Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+   "published": "2026-12-24T03:13:01Z",
+   "tags": [
+    "QAN"
+   ],
+   "quote": "QAN.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+   "published": "2026-12-24T02:53:07Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054",
    "type": "markets",
@@ -76,7 +108,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.9,
+   "change": 1.04,
    "headline": "How big could the NAB dividend be in 10 years?",
    "summary": "I think there are good reasons to believe the next decade could look different for the bank's income investors.",
    "source": "Motley Fool Australia",
@@ -124,7 +156,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": 0.45,
+   "change": 0.93,
    "headline": "Why I'd buy Rio Tinto shares before the end of 2026",
    "summary": "There are several reasons why this mining giant would be on my shopping list heading into the new year.",
    "source": "Motley Fool Australia",
@@ -140,7 +172,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.4,
+   "change": -0.84,
    "headline": "Cheap as peanuts? 2 ASX shares (including Xero) tipped to grow up to 94% in the next year",
    "summary": "These stocks have significant return potential according to experts.",
    "source": "Motley Fool Australia",
@@ -172,7 +204,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 0.5,
+   "change": 0.84,
    "headline": "Pro Medicus founders cash out $424 million worth of shares",
    "summary": "The company says its pipeline remains strong after a solid first half.",
    "source": "Motley Fool Australia",
@@ -220,7 +252,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 0.71,
+   "change": -0.37,
    "headline": "Should you buy NextDC and WiseTech shares for 2027 and beyond?",
    "summary": "Let's see if these popular shares are worth buying and holding.",
    "source": "Motley Fool Australia",
@@ -252,7 +284,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CBA",
    "name": "Commonwealth Bank",
-   "change": 0.44,
+   "change": 0.39,
    "headline": "Would I be happy to receive CBA shares for Christmas?",
    "summary": "I would be looking at what this investment could deliver over the next 20 years rather than the next 12 months.",
    "source": "Motley Fool Australia",
@@ -284,7 +316,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": 6.14,
+   "change": 6.51,
    "headline": "How far could the Fortescue dividend tumble next year?",
    "summary": "The iron ore producer's payout is looking shaky.",
    "source": "Motley Fool Australia",
@@ -371,6 +403,23 @@ window.TA_FEED = {
    "url": "https://www.fool.com.au/2026/12/24/5-things-to-watch-on-the-asx-200-on-thursday-24-december-2026/",
    "published": "2026-12-23T20:45:46Z",
    "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "ASX rose after strong results on Wall Street — as it happened",
+   "summary": "The Aussie share market made solid gains during Christmas Eve trading, led by Basic Materials and the Retail sectors, while the price of oil hovered around $US90 a barrel.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+   "published": "2026-12-23T20:42:37Z",
+   "tags": [
+    "Energy",
     "Markets"
    ],
    "quote": null
@@ -556,7 +605,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.08,
+   "change": 0.02,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -589,7 +638,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.08,
+   "change": 0.02,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -849,7 +898,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.75,
+   "change": 0.55,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -980,7 +1029,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.08,
+   "change": 0.02,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -997,7 +1046,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.08,
+   "change": 0.02,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1112,7 +1161,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COL",
    "name": "Coles",
-   "change": 0.69,
+   "change": 1.12,
    "headline": "Coles trumpets sales boost as losses mount for Woolworths",
    "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
    "source": "ABC News",
@@ -1160,7 +1209,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": -0.01,
+   "change": 0.38,
    "headline": "CSL is a great company, but I think Guzman Y Gomez shares are a better buy",
    "summary": "I think the Mexican restaurant business can deliver tastier returns than CSL.",
    "source": "Motley Fool Australia",
@@ -1176,7 +1225,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "QAN",
    "name": "Qantas",
-   "change": 0.35,
+   "change": 0.2,
    "headline": "Could investing in Qantas shares today provide a surprisingly large dividend yield by 2035?",
    "summary": "The billions the airline is investing in new aircraft today could eventually be good news for income investors.",
    "source": "Motley Fool Australia",
@@ -1192,7 +1241,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BHP",
    "name": "BHP Group",
-   "change": 1.59,
+   "change": 1.47,
    "headline": "3 big reasons I'd buy BHP shares in 2027",
    "summary": "Some of the investments this company is making today could be generating cash flows for decades to come.",
    "source": "Motley Fool Australia",
@@ -1224,7 +1273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": -0.4,
+   "change": -0.84,
    "headline": "Xero and 2 other ASX shares tipped to climb 52% to 61% in 2027",
    "summary": "Here's what could drive each of these shares higher over the next 12 months.",
    "source": "Motley Fool Australia",
@@ -1248,54 +1297,6 @@ window.TA_FEED = {
    "published": "2026-12-23T00:55:18Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/down-18-are-nab-shares-the-asxs-biggest-bank-bargain-for-2027/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": 0.9,
-   "headline": "Down 18%, are NAB shares the ASX's biggest bank bargain for 2027?",
-   "summary": "Are NAB shares poised for a rebound?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/down-18-are-nab-shares-the-asxs-biggest-bank-bargain-for-2027/",
-   "published": "2026-12-23T00:47:35Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/should-i-buy-ndq-for-exposure-to-spacex-nvidia-and-anthropic/",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 4.36,
-   "headline": "Should I buy NDQ for exposure to SpaceX, Nvidia, and Anthropic?",
-   "summary": "Australian investors can now gain exposure to two of this year's biggest IPOs without buying US shares directly.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/should-i-buy-ndq-for-exposure-to-spacex-nvidia-and-anthropic/",
-   "published": "2026-12-23T00:43:59Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/codan-shares-hit-a-new-record-as-another-acquisition-announced/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Codan shares hit a new record as another acquisition announced",
-   "summary": "The company is building out its defence division.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/codan-shares-hit-a-new-record-as-another-acquisition-announced/",
-   "published": "2026-12-23T00:23:15Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
