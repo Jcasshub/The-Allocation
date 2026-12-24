@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T12:56:38Z",
+ "updated": "2026-12-24T14:00:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/25/forget-term-deposits-id-park-my-christmas-cash-here-to-claim-a-2027-advantage/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Forget term deposits, I'd park my Christmas cash here to claim a 2027 advantage",
+   "summary": "Liquidity is a superpower in a shifting market.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/25/forget-term-deposits-id-park-my-christmas-cash-here-to-claim-a-2027-advantage/",
+   "published": "2026-12-24T13:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stocks making the biggest moves premarket: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
+   "published": "2026-12-24T13:01:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
    "type": "crypto",
@@ -59,7 +91,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.58,
+   "change": 3.6,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -737,7 +769,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.58,
+   "change": 3.6,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -770,7 +802,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.58,
+   "change": 3.6,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -1030,7 +1062,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.98,
+   "change": 3.97,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1161,7 +1193,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.58,
+   "change": 3.6,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -1178,7 +1210,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 2.58,
+   "change": 3.6,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1270,39 +1302,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "WA to buy back multi-billion-dollar freight rail network from private hands",
-   "summary": "Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
-   "published": "2026-12-23T05:00:09Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
-   "type": "stock",
-   "ticker": "COL",
-   "name": "Coles",
-   "change": 1.12,
-   "headline": "Coles trumpets sales boost as losses mount for Woolworths",
-   "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
-   "published": "2026-12-23T04:43:13Z",
-   "tags": [
-    "COL"
-   ],
-   "quote": "COL.AX"
   }
  ]
 };
