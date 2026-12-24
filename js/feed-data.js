@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T14:52:17Z",
+ "updated": "2026-12-24T15:50:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+   "summary": "Kelly Evans breaks down the long-term return story for Williams Sonoma. Investors tell her they are sticking with it despite a down year.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+   "published": "2026-12-24T15:05:11Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
    "type": "markets",
@@ -72,6 +88,22 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-24T13:25:01Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
    "type": "markets",
    "ticker": "MKTS",
@@ -108,7 +140,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 1.25,
+   "change": 1.22,
    "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "summary": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands.",
    "source": "CNBC",
@@ -140,7 +172,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.98,
+   "change": 5.89,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -690,7 +722,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.49,
+   "change": 0.71,
    "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
    "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
    "source": "CNBC",
@@ -738,7 +770,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.42,
+   "change": 1.02,
    "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "source": "CNBC",
@@ -818,7 +850,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.98,
+   "change": 5.89,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -851,7 +883,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.98,
+   "change": 5.89,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -916,7 +948,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.42,
+   "change": 1.02,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -981,7 +1013,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 0.69,
+   "change": 1.15,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -1079,7 +1111,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.28,
+   "change": 0.65,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -1111,7 +1143,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.23,
+   "change": 5.29,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1128,7 +1160,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 1.25,
+   "change": 1.22,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -1176,7 +1208,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.22,
+   "change": 0.25,
    "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
    "source": "CNBC",
@@ -1242,7 +1274,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.98,
+   "change": 5.89,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -1259,7 +1291,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 4.98,
+   "change": 5.89,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1270,38 +1302,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Passenger rail for Mount Barker 'pie in the sky', says transport minister",
-   "summary": "Citing a \"$30 billion plus\" price tag, SA Transport Minister Joe Szakacs has ruled out an extension of the metropolitan rail network to Mount Barker.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
-   "published": "2026-12-23T07:26:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": 1.42,
-   "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "published": "2026-12-23T06:00:01Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
   }
  ]
 };
