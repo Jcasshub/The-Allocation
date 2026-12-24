@@ -2,10 +2,75 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T15:50:25Z",
+ "updated": "2026-12-24T16:50:30Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "type": "stock",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": 0.94,
+   "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "published": "2026-12-24T16:44:04Z",
+   "tags": [
+    "META"
+   ],
+   "quote": "META"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "type": "stock",
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "change": 0.65,
+   "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "published": "2026-12-24T16:34:28Z",
+   "tags": [
+    "ABNB"
+   ],
+   "quote": "ABNB"
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 6.3,
+   "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+   "published": "2026-12-24T16:26:00Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+   "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+   "published": "2026-12-24T16:05:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
    "type": "markets",
@@ -140,7 +205,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 1.22,
+   "change": 0.94,
    "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "summary": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands.",
    "source": "CNBC",
@@ -172,7 +237,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.89,
+   "change": 6.3,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -722,7 +787,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.71,
+   "change": 0.56,
    "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
    "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
    "source": "CNBC",
@@ -770,7 +835,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.02,
+   "change": 1.07,
    "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "source": "CNBC",
@@ -850,7 +915,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.89,
+   "change": 6.3,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -883,7 +948,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.89,
+   "change": 6.3,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -948,7 +1013,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 1.02,
+   "change": 1.07,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -1013,7 +1078,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 1.15,
+   "change": 0.88,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -1111,7 +1176,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.65,
+   "change": 0.63,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -1143,7 +1208,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 5.29,
+   "change": 5.01,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1160,7 +1225,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 1.22,
+   "change": 0.94,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -1208,7 +1273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": 0.25,
+   "change": 0.16,
    "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
    "source": "CNBC",
@@ -1231,74 +1296,6 @@ window.TA_FEED = {
    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
    "published": "2026-12-23T10:44:56Z",
    "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Treasury yields are little changed ahead of PCE inflation data",
-   "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "published": "2026-12-23T10:06:04Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "published": "2026-12-23T09:44:20Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.89,
-   "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
-   "published": "2026-12-23T09:38:14Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 5.89,
-   "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
-   "published": "2026-12-23T09:00:17Z",
-   "tags": [
-    "BTC",
     "Crypto"
    ],
    "quote": null
