@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T17:43:59Z",
+ "updated": "2026-12-24T18:49:20Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Collapse of Victorian energy company referred to federal police",
+   "summary": "Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+   "published": "2026-12-24T18:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+   "published": "2026-12-24T18:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
    "type": "crypto",
@@ -27,7 +59,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 0.75,
+   "change": 0.91,
    "headline": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -43,7 +75,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ABNB",
    "name": "Airbnb",
-   "change": 0.55,
+   "change": 0.56,
    "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
    "source": "CNBC",
@@ -59,7 +91,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.09,
+   "change": 3.61,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -221,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 0.75,
+   "change": 0.91,
    "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "summary": "A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands.",
    "source": "CNBC",
@@ -253,7 +285,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.09,
+   "change": 3.61,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -803,7 +835,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.52,
+   "change": 0.44,
    "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
    "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
    "source": "CNBC",
@@ -851,7 +883,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.47,
+   "change": 0.72,
    "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
    "source": "CNBC",
@@ -931,7 +963,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.09,
+   "change": 3.61,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -964,7 +996,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 6.09,
+   "change": 3.61,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -1029,7 +1061,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.47,
+   "change": 0.72,
    "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
    "source": "CNBC",
@@ -1094,7 +1126,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "DIS",
    "name": "Disney",
-   "change": 0.76,
+   "change": 0.99,
    "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
    "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
    "source": "CNBC",
@@ -1192,7 +1224,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AAPL",
    "name": "Apple",
-   "change": 0.7,
+   "change": 0.95,
    "headline": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
    "summary": "Here are the biggest calls on Wall Street on Wednesday.",
    "source": "CNBC",
@@ -1224,7 +1256,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.53,
+   "change": 2.1,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1241,7 +1273,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": 0.75,
+   "change": 0.91,
    "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
    "source": "CNBC",
@@ -1267,38 +1299,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "How to survive a merry little crypto interrogation this Christmas",
-   "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
-   "published": "2026-12-23T11:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": 0.02,
-   "headline": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
-   "summary": "New York City lawmakers last week adopted a separate law targeted at reining in Amazon's use of subcontracted couriers to deliver packages.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html",
-   "published": "2026-12-23T10:59:15Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
   }
  ]
 };
