@@ -2,10 +2,44 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T05:52:22Z",
+ "updated": "2026-12-24T07:02:56Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "published": "2026-12-24T06:07:43Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Shoppers flock for seafood, last-minute presents on Christmas Eve",
+   "summary": "Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042",
+   "published": "2026-12-24T06:03:18Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
    "type": "crypto",
@@ -638,7 +672,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.78,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -671,7 +705,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.78,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -931,7 +965,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.52,
+   "change": 1.08,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1062,7 +1096,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.78,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -1079,7 +1113,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.37,
+   "change": 0.78,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1268,38 +1302,6 @@ window.TA_FEED = {
     "QAN"
    ],
    "quote": "QAN.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/3-big-reasons-id-buy-bhp-shares-in-2027-2/",
-   "type": "stock",
-   "ticker": "BHP",
-   "name": "BHP Group",
-   "change": 1.47,
-   "headline": "3 big reasons I'd buy BHP shares in 2027",
-   "summary": "Some of the investments this company is making today could be generating cash flows for decades to come.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/3-big-reasons-id-buy-bhp-shares-in-2027-2/",
-   "published": "2026-12-23T01:56:34Z",
-   "tags": [
-    "BHP"
-   ],
-   "quote": "BHP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/how-much-passive-income-could-i-generate-by-investing-100-a-week-into-asx-shares-until-2040/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How much passive income could I generate by investing $100 a week into ASX shares until 2040?",
-   "summary": "Here's how you could make the share market your own personal ATM.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/how-much-passive-income-could-i-generate-by-investing-100-a-week-into-asx-shares-until-2040/",
-   "published": "2026-12-23T01:55:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
