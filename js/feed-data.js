@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-24T03:52:38Z",
+ "updated": "2026-12-24T04:55:09Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+   "published": "2026-12-24T04:27:05Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA",
+   "summary": "After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748",
+   "published": "2026-12-24T04:24:05Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
    "type": "stock",
@@ -605,7 +638,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.02,
+   "change": 0.05,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -638,7 +671,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.02,
+   "change": 0.05,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -898,7 +931,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.55,
+   "change": 0.61,
    "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
    "source": "Cointelegraph",
@@ -1029,7 +1062,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.02,
+   "change": 0.05,
    "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
    "source": "Cointelegraph",
@@ -1046,7 +1079,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.02,
+   "change": 0.05,
    "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
    "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
    "source": "Cointelegraph",
@@ -1265,38 +1298,6 @@ window.TA_FEED = {
    "published": "2026-12-23T01:55:00Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/23/xero-and-2-other-asx-shares-tipped-to-climb-52-to-61-in-2027/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": -0.84,
-   "headline": "Xero and 2 other ASX shares tipped to climb 52% to 61% in 2027",
-   "summary": "Here's what could drive each of these shares higher over the next 12 months.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/23/xero-and-2-other-asx-shares-tipped-to-climb-52-to-61-in-2027/",
-   "published": "2026-12-23T00:56:21Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
-   "published": "2026-12-23T00:55:18Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
