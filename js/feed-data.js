@@ -2,10 +2,44 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-25T08:14:02Z",
+ "updated": "2026-12-25T09:49:55Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 4.44,
+   "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+   "published": "2026-12-25T09:42:25Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 4.44,
+   "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+   "published": "2026-12-25T08:44:07Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
    "type": "markets",
@@ -171,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.88,
+   "change": 4.44,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -365,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.88,
+   "change": 4.44,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1043,7 +1077,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.88,
+   "change": 4.44,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -1076,7 +1110,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.88,
+   "change": 4.44,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -1263,38 +1297,6 @@ window.TA_FEED = {
    "published": "2026-12-23T13:33:26Z",
    "tags": [
     "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-   "published": "2026-12-23T13:15:02Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-   "published": "2026-12-23T12:59:40Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
