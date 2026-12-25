@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-25T15:44:12Z",
+ "updated": "2026-12-25T16:44:46Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.71,
+   "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+   "published": "2026-12-25T16:04:58Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
    "type": "stock",
@@ -44,7 +61,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -61,7 +78,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -238,7 +255,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -432,7 +449,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1110,7 +1127,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "source": "CNBC",
@@ -1143,7 +1160,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.01,
+   "change": -0.71,
    "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
@@ -1284,22 +1301,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
-   "type": "stock",
-   "ticker": "DIS",
-   "name": "Disney",
-   "change": 0.99,
-   "headline": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
-   "summary": "The analysts pointed to the entertainment company's theme parks, movie releases and more to explain their bullish calls.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
-   "published": "2026-12-23T14:15:06Z",
-   "tags": [
-    "DIS"
-   ],
-   "quote": "DIS"
   }
  ]
 };

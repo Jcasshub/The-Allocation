@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_MARKETS = {
- "updated": "2026-12-25T15:44:12Z",
+ "updated": "2026-12-25T16:44:46Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
@@ -58,15 +58,15 @@ window.TA_MARKETS = {
   },
   {
    "label": "Bitcoin",
-   "price": 49292.0,
-   "change": -0.01,
+   "price": 49366.0,
+   "change": -0.71,
    "prefix": "$",
    "note": "USD"
   },
   {
    "label": "Ether",
-   "price": 1568.14,
-   "change": -0.6,
+   "price": 1574.31,
+   "change": -0.36,
    "prefix": "$",
    "note": "USD"
   }
