@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-26T13:45:45Z",
+ "updated": "2026-12-26T14:37:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+   "type": "stock",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "change": 0.44,
+   "headline": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+   "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+   "published": "2026-12-26T13:56:32Z",
+   "tags": [
+    "GS"
+   ],
+   "quote": "GS"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "type": "stock",
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "change": 0.41,
+   "headline": "Buffett's children remain in control at Berkshire... for now",
+   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "published": "2026-12-26T13:52:10Z",
+   "tags": [
+    "BRK.B"
+   ],
+   "quote": "BRK-B"
+  },
   {
    "id": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
    "type": "crypto",
@@ -92,7 +124,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.66,
+   "change": -0.1,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -175,7 +207,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -208,7 +240,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -258,7 +290,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -275,7 +307,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -468,7 +500,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -662,7 +694,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.69,
+   "change": -0.1,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1270,38 +1302,6 @@ window.TA_FEED = {
     "NVDA"
    ],
    "quote": "NVDA"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Renters' personal information at risk of being hackers' paradise",
-   "summary": "Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
-   "published": "2026-12-23T18:34:58Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "published": "2026-12-23T18:14:15Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
