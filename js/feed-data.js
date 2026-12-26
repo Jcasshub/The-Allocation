@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-26T07:55:59Z",
+ "updated": "2026-12-26T08:45:08Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.19,
+   "headline": "Breaking: Telstra investigating NSW and ACT mobile user issue",
+   "summary": "Telstra says it is aware of an issue affecting \"4G/5G mobile data in NSW and ACT\".",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+   "published": "2026-12-26T08:37:57Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
    "type": "markets",
@@ -60,7 +76,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.99,
+   "change": -1.42,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -143,7 +159,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -176,7 +192,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -226,7 +242,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -243,7 +259,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -436,7 +452,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -630,7 +646,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.78,
+   "change": -1.58,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1284,22 +1300,6 @@ window.TA_FEED = {
    "published": "2026-12-23T18:09:00Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
-   "published": "2026-12-23T18:08:28Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
