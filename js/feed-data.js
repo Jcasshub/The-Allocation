@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-26T21:35:37Z",
+ "updated": "2026-12-26T22:36:24Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
@@ -75,7 +75,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -221,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.94,
+   "change": -1.35,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -304,7 +304,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -337,7 +337,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -387,7 +387,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -404,7 +404,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -597,7 +597,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -791,7 +791,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.17,
+   "change": -1.61,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1190,70 +1190,6 @@ window.TA_FEED = {
     "FMG"
    ],
    "quote": "FMG.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/many-self-managed-superannuation-funds-underperform-are-they-worth-the-effort/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Many self-managed superannuation funds underperform. Are they worth the effort?",
-   "summary": "Managing your own money can be enticing, but might not be a good idea.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/many-self-managed-superannuation-funds-underperform-are-they-worth-the-effort/",
-   "published": "2026-12-23T22:36:24Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/missed-the-2025-rare-earths-rally-2027-could-be-your-second-chance/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Missed the 2025 rare earths rally? 2027 could be your second chance",
-   "summary": "ASX rare earths stocks doubled in 2025. The exact same setup could be brewing for the new year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/missed-the-2025-rare-earths-rally-2027-could-be-your-second-chance/",
-   "published": "2026-12-23T22:29:43Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Australia's new lobster rival in China is growing fast",
-   "summary": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
-   "published": "2026-12-23T22:00:44Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/3-top-asx-dividend-shares-id-buy-for-yields-above-6/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "3 top ASX dividend shares I'd buy for yields above 6%",
-   "summary": "Big yields could be on the way for buyers of these shares.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/3-top-asx-dividend-shares-id-buy-for-yields-above-6/",
-   "published": "2026-12-23T21:41:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
