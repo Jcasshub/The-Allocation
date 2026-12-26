@@ -2,10 +2,42 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-26T20:37:24Z",
+ "updated": "2026-12-26T21:35:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/27/3-reasons-sonic-healthcare-is-a-top-asx-dividend-stock-for-retirees-in-2027/",
+   "type": "stock",
+   "ticker": "SHL",
+   "name": "Sonic Healthcare",
+   "change": 0.21,
+   "headline": "3 reasons Sonic Healthcare is a top ASX dividend stock for retirees in 2027",
+   "summary": "This business can deliver healthy dividends.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/27/3-reasons-sonic-healthcare-is-a-top-asx-dividend-stock-for-retirees-in-2027/",
+   "published": "2026-12-26T21:30:00Z",
+   "tags": [
+    "SHL"
+   ],
+   "quote": "SHL.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+   "summary": "The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+   "published": "2026-12-26T21:10:42Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/27/my-2027-passive-income-plan-why-im-backing-l1-global-long-short-fund-and-2-other-asx-dividend-shares/",
    "type": "markets",
@@ -43,7 +75,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -189,7 +221,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.32,
+   "change": -0.94,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -272,7 +304,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -305,7 +337,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -355,7 +387,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -372,7 +404,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -565,7 +597,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -759,7 +791,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.19,
+   "change": -1.17,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1219,39 +1251,6 @@ window.TA_FEED = {
    "url": "https://www.fool.com.au/2026/12/24/3-top-asx-dividend-shares-id-buy-for-yields-above-6/",
    "published": "2026-12-23T21:41:49Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/5-things-to-watch-on-the-asx-200-on-thursday-24-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Thursday",
-   "summary": "It looks set to be a good finish to the shortened week.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/5-things-to-watch-on-the-asx-200-on-thursday-24-december-2026/",
-   "published": "2026-12-23T20:45:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-   "type": "markets",
-   "ticker": "OIL",
-   "name": "Energy",
-   "change": null,
-   "headline": "ASX rose after strong results on Wall Street — as it happened",
-   "summary": "The Aussie share market made solid gains during Christmas Eve trading, led by Basic Materials and the Retail sectors, while the price of oil hovered around $US90 a barrel.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-   "published": "2026-12-23T20:42:37Z",
-   "tags": [
-    "Energy",
     "Markets"
    ],
    "quote": null
