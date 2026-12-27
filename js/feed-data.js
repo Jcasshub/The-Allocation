@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-27T15:36:41Z",
+ "updated": "2026-12-27T16:38:47Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
@@ -43,7 +43,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -140,7 +140,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -286,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.44,
+   "change": 1.33,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -369,7 +369,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -402,7 +402,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -468,7 +468,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -485,7 +485,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.22,
+   "change": 1.21,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -656,55 +656,6 @@ window.TA_FEED = {
     "META"
    ],
    "quote": "META"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "type": "stock",
-   "ticker": "ABNB",
-   "name": "Airbnb",
-   "change": 0.56,
-   "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "published": "2026-12-24T16:34:28Z",
-   "tags": [
-    "ABNB"
-   ],
-   "quote": "ABNB"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.22,
-   "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-   "published": "2026-12-24T16:26:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-   "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-   "published": "2026-12-24T16:05:04Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
