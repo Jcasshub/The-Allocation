@@ -2,10 +2,27 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-27T18:43:49Z",
+ "updated": "2026-12-27T19:39:51Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
+   "summary": "From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+   "published": "2026-12-27T19:00:19Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/28/save-cash-in-the-offset-or-invest-in-shares-heres-what-im-doing/",
    "type": "markets",
@@ -91,7 +108,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -188,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -334,7 +351,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.43,
+   "change": 1.87,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -417,7 +434,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -450,7 +467,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -516,7 +533,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -533,7 +550,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.99,
+   "change": 1.49,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -620,22 +637,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "published": "2026-12-24T21:23:37Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/25/10-asx-shares-i-would-want-as-christmas-presents/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "10 ASX shares I would want as Christmas presents",
-   "summary": "There are good reasons why these shares made my list this year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/25/10-asx-shares-i-would-want-as-christmas-presents/",
-   "published": "2026-12-24T19:30:00Z",
    "tags": [
     "Markets"
    ],
