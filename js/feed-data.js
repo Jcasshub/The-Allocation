@@ -2,16 +2,48 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-27T13:48:08Z",
+ "updated": "2026-12-27T14:37:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "published": "2026-12-27T14:17:41Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "The West is building walls. Build your plan B first",
+   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+   "published": "2026-12-27T14:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -108,7 +140,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -254,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.12,
+   "change": 1.22,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -337,7 +369,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -370,7 +402,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -378,6 +410,22 @@ window.TA_FEED = {
    "published": "2026-12-25T16:04:58Z",
    "tags": [
     "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-25T13:33:38Z",
+   "tags": [
     "Crypto"
    ],
    "quote": null
@@ -420,7 +468,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -437,7 +485,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -630,7 +678,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.22,
+   "change": 0.98,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -687,38 +735,6 @@ window.TA_FEED = {
    "published": "2026-12-24T14:42:00Z",
    "tags": [
     "Energy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Our top 10 things to watch in the stock market Thursday",
-   "summary": "Wall Street looks to keep its December rebound going.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "published": "2026-12-24T14:27:06Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
-   "summary": "Josh and Sean look at the technical set-up in Estee Lauder companies.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
-   "published": "2026-12-24T14:04:31Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
