@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-26T23:34:13Z",
+ "updated": "2026-12-27T00:58:48Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
@@ -91,7 +91,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -237,7 +237,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.73,
+   "change": -0.62,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -320,7 +320,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -353,7 +353,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -403,7 +403,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
@@ -420,7 +420,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
@@ -613,7 +613,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
    "source": "Cointelegraph",
@@ -807,7 +807,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.31,
+   "change": -1.21,
    "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
    "source": "Cointelegraph",
@@ -1046,150 +1046,6 @@ window.TA_FEED = {
     "RIO"
    ],
    "quote": "RIO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/cheap-as-peanuts-2-asx-shares-including-xero-tipped-to-grow-up-to-94-in-the-next-year/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": -0.84,
-   "headline": "Cheap as peanuts? 2 ASX shares (including Xero) tipped to grow up to 94% in the next year",
-   "summary": "These stocks have significant return potential according to experts.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/cheap-as-peanuts-2-asx-shares-including-xero-tipped-to-grow-up-to-94-in-the-next-year/",
-   "published": "2026-12-24T00:57:05Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "published": "2026-12-24T00:40:47Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/pro-medicus-founders-cash-out-424-million-worth-of-shares/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": 0.84,
-   "headline": "Pro Medicus founders cash out $424 million worth of shares",
-   "summary": "The company says its pipeline remains strong after a solid first half.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/pro-medicus-founders-cash-out-424-million-worth-of-shares/",
-   "published": "2026-12-24T00:27:02Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-   "summary": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "published": "2026-12-24T00:23:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "5 unsettling ways AI could change privacy forever",
-   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
-   "published": "2026-12-24T00:20:48Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/should-you-buy-nextdc-and-wisetech-shares-for-2027-and-beyond/",
-   "type": "stock",
-   "ticker": "NXT",
-   "name": "NextDC",
-   "change": -0.37,
-   "headline": "Should you buy NextDC and WiseTech shares for 2027 and beyond?",
-   "summary": "Let's see if these popular shares are worth buying and holding.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/should-you-buy-nextdc-and-wisetech-shares-for-2027-and-beyond/",
-   "published": "2026-12-24T00:18:17Z",
-   "tags": [
-    "NXT"
-   ],
-   "quote": "NXT.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-   "published": "2026-12-23T23:58:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/would-i-be-happy-to-receive-cba-shares-for-christmas/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 0.39,
-   "headline": "Would I be happy to receive CBA shares for Christmas?",
-   "summary": "I would be looking at what this investment could deliver over the next 20 years rather than the next 12 months.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/would-i-be-happy-to-receive-cba-shares-for-christmas/",
-   "published": "2026-12-23T23:46:50Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/24/3-asx-shares-id-buy-for-christmas-and-hold-forever/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "3 ASX shares I'd buy for Christmas and hold forever",
-   "summary": "I would be looking for businesses that could still be growing their earnings when Christmas 2046 comes around.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/24/3-asx-shares-id-buy-for-christmas-and-hold-forever/",
-   "published": "2026-12-23T23:36:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
