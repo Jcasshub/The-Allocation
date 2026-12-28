@@ -2,10 +2,156 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T21:41:22Z",
+ "updated": "2026-12-28T22:44:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/29/leading-brokers-name-3-asx-shares-to-buy-today-with-20-to-80-upside/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Leading brokers name 3 ASX shares to buy today (with 20% to 80% upside)",
+   "summary": "Brokers believe that now could be the time to buy these shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/leading-brokers-name-3-asx-shares-to-buy-today-with-20-to-80-upside/",
+   "published": "2026-12-28T22:38:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/vanguard-reveals-asx-etf-dividends-for-vas-vhy-vgs-and-31-others/",
+   "type": "etf",
+   "ticker": "VAS",
+   "name": "Vanguard Australian Shares ETF",
+   "change": 0.72,
+   "headline": "Vanguard reveals ASX ETF dividends for VAS, VHY, VGS, and 31 others",
+   "summary": "Vanguard has announced the next distributions for 34 ASX ETFs, including VAS, VHY, and VGS.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/vanguard-reveals-asx-etf-dividends-for-vas-vhy-vgs-and-31-others/",
+   "published": "2026-12-28T22:28:06Z",
+   "tags": [
+    "VAS",
+    "ETFs"
+   ],
+   "quote": "VAS.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/is-2027-the-year-telix-pharmaceuticals-shares-reach-their-potential/",
+   "type": "stock",
+   "ticker": "TLX",
+   "name": "Telix Pharmaceuticals",
+   "change": -1.2,
+   "headline": "Is 2027 the year Telix Pharmaceuticals shares reach their potential?",
+   "summary": "A big merger should boost revenue significantly.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/is-2027-the-year-telix-pharmaceuticals-shares-reach-their-potential/",
+   "published": "2026-12-28T22:20:43Z",
+   "tags": [
+    "TLX"
+   ],
+   "quote": "TLX.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/should-the-average-australian-homeowner-pay-down-the-mortgage-or-buy-asx-shares-in-2027/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Should the average Australian homeowner pay down the mortgage or buy ASX shares in 2027?",
+   "summary": "Here's exactly how I'd allocate my spare cash in the current high interest rate environment.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/should-the-average-australian-homeowner-pay-down-the-mortgage-or-buy-asx-shares-in-2027/",
+   "published": "2026-12-28T22:16:56Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/2-asx-stocks-highly-recommended-to-buy-experts-2/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX stocks highly recommended to buy: Experts",
+   "summary": "Some ASX stocks are widely liked by many experts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/2-asx-stocks-highly-recommended-to-buy-experts-2/",
+   "published": "2026-12-28T22:10:46Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/washington-h-soul-pattinson-the-asx-dividend-share-im-about-to-buy-more-of/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Washington H. Soul Pattinson: The ASX dividend share I'm about to buy more of",
+   "summary": "Over a long-term investment horizon Soul Patts looks good to me.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/washington-h-soul-pattinson-the-asx-dividend-share-im-about-to-buy-more-of/",
+   "published": "2026-12-28T22:05:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/3-of-the-best-asx-dividend-shares-to-buy-in-2027-for-income-including-nab/",
+   "type": "stock",
+   "ticker": "NAB",
+   "name": "National Australia Bank",
+   "change": 1.04,
+   "headline": "3 of the best ASX dividend shares to buy in 2027 for income (including NAB)",
+   "summary": "Let's see what makes these shares stand out.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/3-of-the-best-asx-dividend-shares-to-buy-in-2027-for-income-including-nab/",
+   "published": "2026-12-28T22:02:00Z",
+   "tags": [
+    "NAB"
+   ],
+   "quote": "NAB.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/whats-next-for-the-asx-in-2027-my-market-predictions-and-sectors-to-buy/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "What's next for the ASX in 2027? My market predictions and sectors to buy",
+   "summary": "What could happen to stocks next year?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/whats-next-for-the-asx-in-2027-my-market-predictions-and-sectors-to-buy/",
+   "published": "2026-12-28T21:56:56Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/why-i-think-nick-scali-shares-could-be-one-of-the-best-asx-200-buys-for-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why I think Nick Scali shares could be one of the best ASX 200 buys for 2027",
+   "summary": "Sit down, get comfortable and hear why I think Nick Scali shares are a bargain…",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/why-i-think-nick-scali-shares-could-be-one-of-the-best-asx-200-buys-for-2027/",
+   "published": "2026-12-28T21:48:45Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
    "type": "crypto",
@@ -59,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.42,
+   "change": -1.4,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -124,7 +270,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.42,
+   "change": -1.4,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -141,7 +287,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -254,7 +400,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -335,7 +481,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -564,7 +710,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -710,7 +856,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -777,7 +923,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -940,7 +1086,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -1037,7 +1183,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.63,
+   "change": -1.51,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -1159,39 +1305,6 @@ window.TA_FEED = {
    "published": "2026-12-26T05:45:50Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/26/how-id-turn-10000-into-100000-with-asx-shares-starting-in-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How I'd turn $10,000 into $100,000 with ASX shares starting in 2027",
-   "summary": "It might not take as long as you expect to build this sort of wealth.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/26/how-id-turn-10000-into-100000-with-asx-shares-starting-in-2027/",
-   "published": "2026-12-25T23:47:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.42,
-   "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
-   "published": "2026-12-25T21:50:46Z",
-   "tags": [
-    "ETH",
-    "Crypto"
    ],
    "quote": null
   }
