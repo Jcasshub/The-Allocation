@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T09:02:02Z",
+ "updated": "2026-12-28T10:00:17Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
@@ -124,7 +124,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -191,7 +191,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -354,7 +354,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -451,7 +451,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -597,7 +597,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.96,
+   "change": -3.62,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -680,7 +680,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -713,7 +713,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.04,
+   "change": -2.77,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -773,23 +773,6 @@ window.TA_FEED = {
     "ANZ"
    ],
    "quote": "ANZ.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -3.04,
-   "headline": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-   "published": "2026-12-25T09:42:25Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
