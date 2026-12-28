@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T14:08:28Z",
+ "updated": "2026-12-28T15:51:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
+   "type": "stock",
+   "ticker": "DIS",
+   "name": "Disney",
+   "change": -0.79,
+   "headline": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
+   "summary": "Wolfe Research screened stocks poised to benefit from stock repurchases in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
+   "published": "2026-12-28T14:45:27Z",
+   "tags": [
+    "DIS"
+   ],
+   "quote": "DIS"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Our top 10 things to watch in the stock market Monday",
+   "summary": "Stock futures are pointing to a lower open after the U.S. launched an airstrike against Cuba.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "published": "2026-12-28T14:33:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -2.5,
+   "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+   "published": "2026-12-28T14:17:03Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
    "type": "crypto",
@@ -17,6 +66,22 @@ window.TA_FEED = {
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
    "published": "2026-12-28T13:48:41Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-28T13:30:05Z",
    "tags": [
     "Crypto"
    ],
@@ -77,7 +142,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BAC",
    "name": "Bank of America",
-   "change": 1.19,
+   "change": -0.73,
    "headline": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
    "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
    "source": "CNBC",
@@ -93,7 +158,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.72,
+   "change": -1.55,
    "headline": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -153,6 +218,23 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Oil futures stabilize after spike following U.S. strike on Cuba",
+   "summary": "Oil prices shrugged off the Cuba strike as the U.S. said it is not planning further attacks, Saxo Bank analyst Ole Hansen said.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+   "published": "2026-12-28T11:53:08Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
    "type": "crypto",
    "ticker": "CRYPTO",
@@ -190,7 +272,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -320,7 +402,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": 0.72,
+   "change": -1.55,
    "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
    "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
    "source": "CNBC",
@@ -336,7 +418,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -403,7 +485,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -566,7 +648,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -663,7 +745,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -696,7 +778,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GS",
    "name": "Goldman Sachs",
-   "change": 0.44,
+   "change": -0.47,
    "headline": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
    "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
    "source": "CNBC",
@@ -712,7 +794,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "BRK.B",
    "name": "Berkshire Hathaway",
-   "change": 0.41,
+   "change": 0.44,
    "headline": "Buffett's children remain in control at Berkshire... for now",
    "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
    "source": "CNBC",
@@ -809,7 +891,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -2.85,
+   "change": -3.41,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -826,7 +908,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "IVV",
    "name": "iShares Core S&P 500 ETF",
-   "change": 0.78,
+   "change": -0.52,
    "headline": "3 top reasons why the iShares S&P 500 ETF (IVV) is such a great buy",
    "summary": "This fund offers a lot of positives.",
    "source": "Motley Fool Australia",
@@ -892,7 +974,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -925,7 +1007,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.27,
+   "change": -2.5,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
