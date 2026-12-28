@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T10:00:17Z",
+ "updated": "2026-12-28T10:55:41Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -3.2,
+   "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+   "published": "2026-12-28T10:36:35Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+   "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
+   "published": "2026-12-28T10:02:14Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
    "type": "crypto",
@@ -124,7 +157,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -191,7 +224,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -354,7 +387,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -451,7 +484,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -597,7 +630,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.62,
+   "change": -3.69,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -680,7 +713,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -713,7 +746,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.77,
+   "change": -3.2,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
