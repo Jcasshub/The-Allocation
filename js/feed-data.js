@@ -2,16 +2,49 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T10:55:41Z",
+ "updated": "2026-12-28T11:50:52Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+   "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+   "published": "2026-12-28T11:39:47Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+   "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "published": "2026-12-28T11:00:01Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -157,7 +190,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -224,7 +257,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -387,7 +420,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -484,7 +517,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
    "summary": "Gold and Bitcoin are not for me because of one factor.",
    "source": "Motley Fool Australia",
@@ -630,7 +663,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.69,
+   "change": -3.93,
    "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
@@ -713,7 +746,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
@@ -746,7 +779,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.2,
+   "change": -3.45,
    "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
@@ -790,22 +823,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": "COIN"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/25/if-i-invest-10000-in-anz-shares-how-much-passive-income-will-i-receive-in-2027-2/",
-   "type": "stock",
-   "ticker": "ANZ",
-   "name": "ANZ",
-   "change": 1.12,
-   "headline": "If I invest $10,000 in ANZ shares, how much passive income will I receive in 2027?",
-   "summary": "How much can ANZ shareholders bank on in dividends?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/25/if-i-invest-10000-in-anz-shares-how-much-passive-income-will-i-receive-in-2027-2/",
-   "published": "2026-12-25T11:30:00Z",
-   "tags": [
-    "ANZ"
-   ],
-   "quote": "ANZ.AX"
   }
  ]
 };
