@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T12:56:00Z",
+ "updated": "2026-12-29T13:59:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -0.61,
+   "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+   "published": "2026-12-29T13:46:45Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -3.58,
+   "headline": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+   "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+   "published": "2026-12-29T13:40:11Z",
+   "tags": [
+    "COIN"
+   ],
+   "quote": "COIN"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+   "type": "stock",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "change": -3.58,
+   "headline": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-29T13:07:23Z",
+   "tags": [
+    "COIN"
+   ],
+   "quote": "COIN"
+  },
   {
    "id": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
    "type": "markets",
@@ -23,11 +72,27 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers",
+   "published": "2026-12-29T12:51:46Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -60,7 +125,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -175,7 +240,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -404,7 +469,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.9,
+   "change": 0.37,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -711,7 +776,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.9,
+   "change": 0.37,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -776,7 +841,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.9,
+   "change": 0.37,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -793,7 +858,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -906,7 +971,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -987,7 +1052,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -1216,7 +1281,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.13,
+   "change": -0.61,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -1241,71 +1306,6 @@ window.TA_FEED = {
    "published": "2026-12-28T10:02:14Z",
    "tags": [
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "China warns of crypto mining malware targeting AI developers",
-   "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
-   "published": "2026-12-28T08:33:45Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Airnorth cancels multiple flights as engineers take protected action",
-   "summary": "Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
-   "published": "2026-12-28T07:46:59Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "published": "2026-12-28T06:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "David Jones shoppers snap up bargains as several stores open for last time",
-   "summary": "Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
-   "published": "2026-12-28T05:20:38Z",
-   "tags": [
-    "Economy",
-    "Markets"
    ],
    "quote": null
   }
