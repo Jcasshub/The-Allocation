@@ -2,10 +2,92 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T21:43:00Z",
+ "updated": "2026-12-29T22:38:21Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/30/should-i-buy-telstra-or-westpac-shares-for-2027/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.19,
+   "headline": "Should I buy Telstra or Westpac shares for 2027?",
+   "summary": "Both blue chips have their strengths, but one has a business model that I think could be better suited to the year ahead.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/should-i-buy-telstra-or-westpac-shares-for-2027/",
+   "published": "2026-12-29T22:37:16Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": -1.26,
+   "headline": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+   "published": "2026-12-29T22:12:43Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
+   "published": "2026-12-29T22:09:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/own-a300-wire-or-garp-global-x-announces-next-asx-etf-dividends/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Own A300, WIRE, or GARP? Global X announces next ASX ETF dividends",
+   "summary": "These ASX ETFs go ex-div on 4 January. Global X will pay investors on 20 January.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/own-a300-wire-or-garp-global-x-announces-next-asx-etf-dividends/",
+   "published": "2026-12-29T22:07:55Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+   "type": "crypto",
+   "ticker": "SOL",
+   "name": "Solana",
+   "change": 0.08,
+   "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
+   "published": "2026-12-29T21:59:45Z",
+   "tags": [
+    "SOL",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/30/fortescue-shares-are-down-36-could-pilbara-data-centres-spark-a-comeback/",
    "type": "stock",
@@ -156,7 +238,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.61,
+   "change": -1.44,
    "headline": "Ethereum to pause attester slashing amid AI security concerns",
    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
    "source": "Cointelegraph",
@@ -317,7 +399,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
    "source": "Cointelegraph",
@@ -382,7 +464,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
    "source": "Cointelegraph",
@@ -544,7 +626,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -641,7 +723,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -674,7 +756,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -789,7 +871,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.56,
+   "change": -1.26,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -1018,7 +1100,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.61,
+   "change": -1.44,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -1223,86 +1305,6 @@ window.TA_FEED = {
     "Markets"
    ],
    "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/3-of-the-best-asx-dividend-shares-to-buy-in-2027-for-income-including-nab/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": 0.64,
-   "headline": "3 of the best ASX dividend shares to buy in 2027 for income (including NAB)",
-   "summary": "Let's see what makes these shares stand out.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/3-of-the-best-asx-dividend-shares-to-buy-in-2027-for-income-including-nab/",
-   "published": "2026-12-28T22:02:00Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/whats-next-for-the-asx-in-2027-my-market-predictions-and-sectors-to-buy/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "What's next for the ASX in 2027? My market predictions and sectors to buy",
-   "summary": "What could happen to stocks next year?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/whats-next-for-the-asx-in-2027-my-market-predictions-and-sectors-to-buy/",
-   "published": "2026-12-28T21:56:56Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/why-i-think-nick-scali-shares-could-be-one-of-the-best-asx-200-buys-for-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Why I think Nick Scali shares could be one of the best ASX 200 buys for 2027",
-   "summary": "Sit down, get comfortable and hear why I think Nick Scali shares are a bargain…",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/why-i-think-nick-scali-shares-could-be-one-of-the-best-asx-200-buys-for-2027/",
-   "published": "2026-12-28T21:48:45Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-   "published": "2026-12-28T21:14:45Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/the-10-most-shorted-asx-shares-including-zip-and-nextdc/",
-   "type": "stock",
-   "ticker": "ZIP",
-   "name": "Zip Co",
-   "change": 3.99,
-   "headline": "The 10 most shorted ASX shares (including Zip and NextDC)",
-   "summary": "Short sellers are betting against these shares this week. Let's find out why.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/the-10-most-shorted-asx-shares-including-zip-and-nextdc/",
-   "published": "2026-12-28T21:05:01Z",
-   "tags": [
-    "ZIP"
-   ],
-   "quote": "ZIP.AX"
   }
  ]
 };
