@@ -2,10 +2,107 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T19:52:39Z",
+ "updated": "2026-12-29T20:46:47Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/30/how-a-500-gift-of-wesfarmers-shares-could-grow-to-almost-700000/",
+   "type": "stock",
+   "ticker": "WES",
+   "name": "Wesfarmers",
+   "change": 1.29,
+   "headline": "How a $500 gift of Wesfarmers shares could grow to almost $700,000",
+   "summary": "Start investing early and watch your money grow.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/how-a-500-gift-of-wesfarmers-shares-could-grow-to-almost-700000/",
+   "published": "2026-12-29T20:45:00Z",
+   "tags": [
+    "WES"
+   ],
+   "quote": "WES.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/the-2026-superannuation-results-are-in-did-your-fund-win-or-fall-behind/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 2026 Superannuation results are in: Did your fund win or fall behind?",
+   "summary": "Did your super fund beat the 2026 average or quietly cost you thousands?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/the-2026-superannuation-results-are-in-did-your-fund-win-or-fall-behind/",
+   "published": "2026-12-29T20:43:12Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": -1.2,
+   "headline": "Ethereum to pause attester slashing amid AI security concerns",
+   "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+   "published": "2026-12-29T20:35:54Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Wednesday",
+   "summary": "Another positive session is expected for Australian investors today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/",
+   "published": "2026-12-29T20:31:39Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/2-asx-blue-chip-shares-offer-large-dividend-yields-of-up-to-11-3-including-telstra/",
+   "type": "stock",
+   "ticker": "TLS",
+   "name": "Telstra",
+   "change": 0.19,
+   "headline": "2 ASX blue-chip shares offer large dividend yields of up to 11.3% (including Telstra)",
+   "summary": "These reliable businesses have a record of dividend growth.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/2-asx-blue-chip-shares-offer-large-dividend-yields-of-up-to-11-3-including-telstra/",
+   "published": "2026-12-29T20:30:00Z",
+   "tags": [
+    "TLS"
+   ],
+   "quote": "TLS.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/which-asx-200-bank-stocks-are-a-buy-for-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Which ASX 200 bank stocks are a buy for 2027?",
+   "summary": "Find out what analysts expect from the shares next year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/which-asx-200-bank-stocks-are-a-buy-for-2027/",
+   "published": "2026-12-29T20:00:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/30/santos-and-woodside-shares-had-a-stellar-2026-can-they-do-it-again/",
    "type": "stock",
@@ -27,7 +124,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -4.28,
+   "change": -4.59,
    "headline": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -107,7 +204,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
    "source": "Cointelegraph",
@@ -156,7 +253,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.16,
+   "change": -0.05,
    "headline": "Amazon shares are doing something unusual",
    "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
    "source": "CNBC",
@@ -172,7 +269,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
    "source": "Cointelegraph",
@@ -206,7 +303,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.5,
+   "change": -1.38,
    "headline": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -222,7 +319,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.5,
+   "change": -1.38,
    "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
    "source": "CNBC",
@@ -318,7 +415,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": 0.35,
+   "change": 0.02,
    "headline": "Starbucks to test new food items in 2027 as turnaround gains steam",
    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
    "source": "CNBC",
@@ -334,7 +431,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -351,7 +448,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.58,
+   "change": -2.18,
    "headline": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
    "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
    "source": "CNBC",
@@ -383,7 +480,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.58,
+   "change": -2.18,
    "headline": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -431,7 +528,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -448,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.16,
+   "change": -0.05,
    "headline": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
    "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
    "source": "CNBC",
@@ -464,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -579,7 +676,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -613,7 +710,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.58,
+   "change": -2.18,
    "headline": "Coinbase hacker probed crypto exchanges for 19 months before attack",
    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
    "source": "Cointelegraph",
@@ -742,7 +839,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "IVV",
    "name": "iShares Core S&P 500 ETF",
-   "change": -0.36,
+   "change": -0.33,
    "headline": "Own ASX IVV or other iShares ETFs? Here's your next dividend",
    "summary": "BlackRock is the latest ASX ETF provider to announce its next lot of distributions.",
    "source": "Motley Fool Australia",
@@ -808,7 +905,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.38,
+   "change": -1.2,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -1115,7 +1212,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.38,
+   "change": -1.2,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -1180,7 +1277,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.38,
+   "change": -1.2,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -1197,7 +1294,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.62,
+   "change": -1.41,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -1206,102 +1303,6 @@ window.TA_FEED = {
    "tags": [
     "BTC",
     "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-   "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "published": "2026-12-28T19:13:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/star-entertainment-shares-hit-a-12-month-high-as-bruce-mathieson-keeps-buying/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Star Entertainment shares hit a 12-month high as Bruce Mathieson keeps buying",
-   "summary": "A turnaround at the gambling company is gaining pace.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/star-entertainment-shares-hit-a-12-month-high-as-bruce-mathieson-keeps-buying/",
-   "published": "2026-12-28T19:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The housing market is still struggling, but prices keep rising. Here's why",
-   "summary": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "published": "2026-12-28T18:35:11Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-   "summary": "Investors expect that the companies most able to navigate the new regulatory landscape will be the hyperscalers.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
-   "published": "2026-12-28T18:09:53Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-   "type": "stock",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": -1.4,
-   "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-   "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-   "published": "2026-12-28T16:59:21Z",
-   "tags": [
-    "NVDA"
-   ],
-   "quote": "NVDA"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-   "published": "2026-12-28T16:54:21Z",
-   "tags": [
-    "Markets"
    ],
    "quote": null
   }
