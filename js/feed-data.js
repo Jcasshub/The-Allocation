@@ -2,10 +2,123 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T20:46:47Z",
+ "updated": "2026-12-29T21:43:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/30/fortescue-shares-are-down-36-could-pilbara-data-centres-spark-a-comeback/",
+   "type": "stock",
+   "ticker": "FMG",
+   "name": "Fortescue",
+   "change": -3.33,
+   "headline": "Fortescue shares are down 36%. Could Pilbara data centres spark a comeback?",
+   "summary": "Could a new pivot be on the cards for Fortescue?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/fortescue-shares-are-down-36-could-pilbara-data-centres-spark-a-comeback/",
+   "published": "2026-12-29T21:41:00Z",
+   "tags": [
+    "FMG"
+   ],
+   "quote": "FMG.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+   "published": "2026-12-29T21:25:13Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/im-50-there-are-the-3-asx-blue-chips-i-want-to-buy-and-hold-until-im-60/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "I'm 50. There are the 3 ASX blue chips I want to buy and hold until I'm 60",
+   "summary": "Stability and good returns can co-exist.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/im-50-there-are-the-3-asx-blue-chips-i-want-to-buy-and-hold-until-im-60/",
+   "published": "2026-12-29T21:06:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Sharks make oil rigs home, complicating infrastructure removal plans",
+   "summary": "Scientists find evidence that offshore energy infrastructure could be providing important habitat for breeding and safety for marine life.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
+   "published": "2026-12-29T21:01:40Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/the-50-capital-gains-tax-discount-ends-in-july-what-asx-investors-need-to-know/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The 50% capital gains tax discount ends in July. What ASX investors need to know",
+   "summary": "The tax changes are important to get your head around.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/the-50-capital-gains-tax-discount-ends-in-july-what-asx-investors-need-to-know/",
+   "published": "2026-12-29T20:59:55Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/30/my-best-betashares-etfs-to-buy-in-2027/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "My best Betashares ETFs to buy in 2027",
+   "summary": "Let's see what makes these ETFs stand out ahead of the new year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/30/my-best-betashares-etfs-to-buy-in-2027/",
+   "published": "2026-12-29T20:59:16Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+   "type": "stock",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": -1.59,
+   "headline": "Gemini AI code stolen by hacker, Google says",
+   "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+   "published": "2026-12-29T20:47:01Z",
+   "tags": [
+    "GOOGL"
+   ],
+   "quote": "GOOGL"
+  },
   {
    "id": "https://www.fool.com.au/2026/12/30/how-a-500-gift-of-wesfarmers-shares-could-grow-to-almost-700000/",
    "type": "stock",
@@ -43,7 +156,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.2,
+   "change": -1.61,
    "headline": "Ethereum to pause attester slashing amid AI security concerns",
    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
    "source": "Cointelegraph",
@@ -124,7 +237,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MU",
    "name": "Micron",
-   "change": -4.59,
+   "change": -4.54,
    "headline": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "source": "CNBC",
@@ -204,7 +317,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
    "source": "Cointelegraph",
@@ -253,7 +366,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.05,
+   "change": -0.02,
    "headline": "Amazon shares are doing something unusual",
    "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
    "source": "CNBC",
@@ -269,7 +382,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
    "source": "Cointelegraph",
@@ -303,7 +416,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.38,
+   "change": -1.59,
    "headline": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "source": "CNBC",
@@ -319,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.38,
+   "change": -1.59,
    "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
    "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
    "source": "CNBC",
@@ -415,7 +528,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "SBUX",
    "name": "Starbucks",
-   "change": 0.02,
+   "change": -0.07,
    "headline": "Starbucks to test new food items in 2027 as turnaround gains steam",
    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
    "source": "CNBC",
@@ -431,7 +544,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -448,7 +561,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.18,
+   "change": -1.71,
    "headline": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
    "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
    "source": "CNBC",
@@ -480,7 +593,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.18,
+   "change": -1.71,
    "headline": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
    "summary": "Follow along as CNBC highlights the biggest moves of the day.",
    "source": "CNBC",
@@ -528,7 +641,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -545,7 +658,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": -0.05,
+   "change": -0.02,
    "headline": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
    "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
    "source": "CNBC",
@@ -561,7 +674,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -676,7 +789,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -1.41,
+   "change": -1.56,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -710,7 +823,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -2.18,
+   "change": -1.71,
    "headline": "Coinbase hacker probed crypto exchanges for 19 months before attack",
    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
    "source": "Cointelegraph",
@@ -905,7 +1018,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.2,
+   "change": -1.61,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -1190,121 +1303,6 @@ window.TA_FEED = {
     "ZIP"
    ],
    "quote": "ZIP.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/3-asx-shares-i-wish-id-bought-at-christmas-2025-including-codan/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "3 ASX shares I wish I'd bought at Christmas 2025 (including Codan)",
-   "summary": "These businesses have performed for shareholders.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/3-asx-shares-i-wish-id-bought-at-christmas-2025-including-codan/",
-   "published": "2026-12-28T21:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.2,
-   "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-   "published": "2026-12-28T20:56:12Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/5-things-to-watch-on-the-asx-200-on-tuesday-29-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "5 things to watch on the ASX 200 on Tuesday",
-   "summary": "Here's what to expect on the local market after the Christmas break.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/5-things-to-watch-on-the-asx-200-on-tuesday-29-december-2026/",
-   "published": "2026-12-28T20:53:29Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-   "published": "2026-12-28T20:02:19Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/5000-buys-3875-shares-of-future-generation-australia-an-impressively-reliable-asx-dividend-stock/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "$5,000 buys 3,875 shares of Future Generation Australia, an impressively reliable ASX dividend stock",
-   "summary": "Here’s why Future Generation Australia is a great option for dividends…",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/5000-buys-3875-shares-of-future-generation-australia-an-impressively-reliable-asx-dividend-stock/",
-   "published": "2026-12-28T20:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.2,
-   "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
-   "published": "2026-12-28T19:40:06Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -1.41,
-   "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
-   "published": "2026-12-28T19:17:10Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
