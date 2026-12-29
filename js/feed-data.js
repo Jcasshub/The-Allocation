@@ -2,10 +2,26 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T09:53:54Z",
+ "updated": "2026-12-29T10:53:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+   "published": "2026-12-29T10:35:56Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
    "type": "crypto",
@@ -77,7 +93,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -306,7 +322,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.41,
+   "change": 0.99,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -613,7 +629,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.41,
+   "change": 0.99,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -678,7 +694,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.41,
+   "change": 0.99,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -695,7 +711,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -808,7 +824,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -889,7 +905,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -1118,7 +1134,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -1264,7 +1280,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.66,
+   "change": 0.23,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -1289,22 +1305,6 @@ window.TA_FEED = {
    "published": "2026-12-28T02:29:02Z",
    "tags": [
     "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The card or cash dilemma in the cyber attack world",
-   "summary": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
-   "published": "2026-12-28T02:16:35Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
