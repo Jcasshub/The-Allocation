@@ -2,16 +2,112 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T01:48:57Z",
+ "updated": "2026-12-29T04:03:37Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Nathan Tinkler returns to coal industry, takes over mine with $315m debt",
+   "summary": "Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356",
+   "published": "2026-12-29T03:58:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/would-i-buy-droneshield-shares-if-i-couldnt-sell-them-for-five-years/",
+   "type": "stock",
+   "ticker": "DRO",
+   "name": "DroneShield",
+   "change": 6.51,
+   "headline": "Would I buy DroneShield shares if I couldn't sell them for five years?",
+   "summary": "A lot could change in the counter-drone industry between now and 2031.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/would-i-buy-droneshield-shares-if-i-couldnt-sell-them-for-five-years/",
+   "published": "2026-12-29T02:57:26Z",
+   "tags": [
+    "DRO"
+   ],
+   "quote": "DRO.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/buy-hold-sell-infratil-new-hope-northern-star-shares/",
+   "type": "stock",
+   "ticker": "NST",
+   "name": "Northern Star",
+   "change": -0.39,
+   "headline": "Buy, hold, sell: Infratil, New Hope, Northern Star shares",
+   "summary": "Here are some new year's tips from the experts.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/buy-hold-sell-infratil-new-hope-northern-star-shares/",
+   "published": "2026-12-29T02:54:31Z",
+   "tags": [
+    "NST"
+   ],
+   "quote": "NST.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/could-investing-1000-a-month-in-the-vanguard-v500-etf-make-me-a-millionaire/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "Could investing $1,000 a month in the Vanguard V500 ETF make me a millionaire?",
+   "summary": "I think becoming a millionaire through investing could be more achievable than many people realise.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/could-investing-1000-a-month-in-the-vanguard-v500-etf-make-me-a-millionaire/",
+   "published": "2026-12-29T02:48:18Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/woolworths-rebounds-5-with-heavy-discounts-is-this-the-start-of-a-strong-2027-rally/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 1.18,
+   "headline": "Woolworths rebounds 5% with heavy discounts. Is this the start of a strong 2027 rally?",
+   "summary": "Is the worst over for the ASX supermarket giant?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/woolworths-rebounds-5-with-heavy-discounts-is-this-the-start-of-a-strong-2027-rally/",
+   "published": "2026-12-29T02:22:49Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-including-siteminder/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 top ASX shares to buy and hold for the next decade (including Siteminder)",
+   "summary": "These investments have a very exciting future.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-including-siteminder/",
+   "published": "2026-12-29T01:58:40Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/29/the-anz-chair-is-buying-shares-but-im-staying-away/",
    "type": "stock",
    "ticker": "ANZ",
    "name": "ANZ",
-   "change": 0.33,
+   "change": 0.25,
    "headline": "The ANZ chair is buying shares, but I'm staying away",
    "summary": "It might be the best of the banks, but I'm still wary.",
    "source": "Motley Fool Australia",
@@ -93,7 +189,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.67,
+   "change": 1.15,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -110,7 +206,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NXT",
    "name": "NextDC",
-   "change": 0.68,
+   "change": 1.2,
    "headline": "NextDC rejects attempt to gain control of the company on the cheap",
    "summary": "The company says a proposal from major shareholders is not a good deal.",
    "source": "Motley Fool Australia",
@@ -126,7 +222,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RMD",
    "name": "ResMed",
-   "change": -0.01,
+   "change": 0.05,
    "headline": "Why ResMed shares are my high-conviction pick for 2027",
    "summary": "If I were narrowing down my shopping list for 2027, this healthcare giant would be close to the top.",
    "source": "Motley Fool Australia",
@@ -174,7 +270,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RHC",
    "name": "Ramsay Health Care",
-   "change": 0.6,
+   "change": 0.89,
    "headline": "Ramsay Health Care's big comeback explained",
    "summary": "The company's shares have had a good run in 2026.",
    "source": "Motley Fool Australia",
@@ -222,7 +318,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.41,
+   "change": 0.46,
    "headline": "Vanguard reveals ASX ETF dividends for VAS, VHY, VGS, and 31 others",
    "summary": "Vanguard has announced the next distributions for 34 ASX ETFs, including VAS, VHY, and VGS.",
    "source": "Motley Fool Australia",
@@ -239,7 +335,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -0.3,
+   "change": 0.57,
    "headline": "Is 2027 the year Telix Pharmaceuticals shares reach their potential?",
    "summary": "A big merger should boost revenue significantly.",
    "source": "Motley Fool Australia",
@@ -368,7 +464,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": 2.81,
+   "change": 4.03,
    "headline": "The 10 most shorted ASX shares (including Zip and NextDC)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -400,7 +496,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.67,
+   "change": 1.15,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -465,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 0.67,
+   "change": 1.15,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -482,7 +578,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -595,7 +691,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -676,7 +772,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -905,7 +1001,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -1051,7 +1147,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -1118,7 +1214,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.39,
+   "change": 1.18,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -1168,7 +1264,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": 0.75,
+   "change": 0.96,
    "headline": "5 ASX 200 shares to buy and hold forever (including Macquarie)",
    "summary": "There are good reasons to be positive on these shares for the long term.",
    "source": "Motley Fool Australia",
@@ -1207,103 +1303,6 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/28/save-cash-in-the-offset-or-invest-in-shares-heres-what-im-doing/",
    "published": "2026-12-27T18:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "The $10B question: Where is crypto safe after 2026?",
-   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-   "published": "2026-12-27T18:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/28/my-2027-asx-etf-game-plan-the-top-funds-im-buying-next-including-qual-etf/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "My 2027 ASX ETF game plan: The top funds I'm buying next (including QUAL ETF)",
-   "summary": "These ASX ETFs are exactly the type of investments I want to own.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/28/my-2027-asx-etf-game-plan-the-top-funds-im-buying-next-including-qual-etf/",
-   "published": "2026-12-27T17:30:00Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-   "published": "2026-12-27T14:17:41Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "The West is building walls. Build your plan B first",
-   "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
-   "published": "2026-12-27T14:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.39,
-   "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
-   "published": "2026-12-27T12:00:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/27/top-brokers-name-3-asx-shares-to-buy-next-week-27-december-2026/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Top brokers name 3 ASX shares to buy next week",
-   "summary": "Brokers gave buy ratings to these ASX shares last week. Why are they bullish?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/27/top-brokers-name-3-asx-shares-to-buy-next-week-27-december-2026/",
-   "published": "2026-12-26T22:47:05Z",
    "tags": [
     "Markets"
    ],
