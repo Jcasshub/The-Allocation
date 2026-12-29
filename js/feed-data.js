@@ -2,10 +2,157 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-28T23:42:24Z",
+ "updated": "2026-12-29T01:48:57Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2026/12/29/the-anz-chair-is-buying-shares-but-im-staying-away/",
+   "type": "stock",
+   "ticker": "ANZ",
+   "name": "ANZ",
+   "change": 0.33,
+   "headline": "The ANZ chair is buying shares, but I'm staying away",
+   "summary": "It might be the best of the banks, but I'm still wary.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/the-anz-chair-is-buying-shares-but-im-staying-away/",
+   "published": "2026-12-29T01:43:49Z",
+   "tags": [
+    "ANZ"
+   ],
+   "quote": "ANZ.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/own-asx-ivv-or-other-ishares-etfs-heres-your-next-dividend/",
+   "type": "etf",
+   "ticker": "IVV",
+   "name": "iShares Core S&P 500 ETF",
+   "change": -0.21,
+   "headline": "Own ASX IVV or other iShares ETFs? Here's your next dividend",
+   "summary": "BlackRock is the latest ASX ETF provider to announce its next lot of distributions.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/own-asx-ivv-or-other-ishares-etfs-heres-your-next-dividend/",
+   "published": "2026-12-29T01:31:30Z",
+   "tags": [
+    "IVV",
+    "ETFs"
+   ],
+   "quote": "IVV"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/could-the-cba-share-price-outperform-the-asx-200-in-2027/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": 1.17,
+   "headline": "Could the CBA share price outperform the ASX 200 in 2027?",
+   "summary": "I think investor sentiment towards Australia's largest bank could play a big role in determining the outcome.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/could-the-cba-share-price-outperform-the-asx-200-in-2027/",
+   "published": "2026-12-29T00:58:43Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/do-us-strikes-on-cuba-impact-asx-shares/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Do US strikes on Cuba impact ASX shares?",
+   "summary": "Why the market shrugged it off with the ASX 200 opening higher today.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/do-us-strikes-on-cuba-impact-asx-shares/",
+   "published": "2026-12-29T00:41:32Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "published": "2026-12-29T00:21:14Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 0.67,
+   "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+   "published": "2026-12-29T00:20:45Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/nextdc-rejects-attempt-to-gain-control-of-the-company-on-the-cheap/",
+   "type": "stock",
+   "ticker": "NXT",
+   "name": "NextDC",
+   "change": 0.68,
+   "headline": "NextDC rejects attempt to gain control of the company on the cheap",
+   "summary": "The company says a proposal from major shareholders is not a good deal.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/nextdc-rejects-attempt-to-gain-control-of-the-company-on-the-cheap/",
+   "published": "2026-12-29T00:12:18Z",
+   "tags": [
+    "NXT"
+   ],
+   "quote": "NXT.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/why-resmed-shares-are-my-high-conviction-pick-for-2027/",
+   "type": "stock",
+   "ticker": "RMD",
+   "name": "ResMed",
+   "change": -0.01,
+   "headline": "Why ResMed shares are my high-conviction pick for 2027",
+   "summary": "If I were narrowing down my shopping list for 2027, this healthcare giant would be close to the top.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/why-resmed-shares-are-my-high-conviction-pick-for-2027/",
+   "published": "2026-12-28T23:53:49Z",
+   "tags": [
+    "RMD"
+   ],
+   "quote": "RMD.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/29/heres-a-strong-asx-share-portfolio-for-beginner-investors-in-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Here's a strong ASX share portfolio for beginner investors in 2027",
+   "summary": "How would I go about building a portfolio if it were my first year of investing?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/29/heres-a-strong-asx-share-portfolio-for-beginner-investors-in-2027/",
+   "published": "2026-12-28T23:43:53Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
    "type": "markets",
@@ -27,7 +174,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RHC",
    "name": "Ramsay Health Care",
-   "change": 0.77,
+   "change": 0.6,
    "headline": "Ramsay Health Care's big comeback explained",
    "summary": "The company's shares have had a good run in 2026.",
    "source": "Motley Fool Australia",
@@ -75,7 +222,7 @@ window.TA_FEED = {
    "type": "etf",
    "ticker": "VAS",
    "name": "Vanguard Australian Shares ETF",
-   "change": 0.82,
+   "change": 0.41,
    "headline": "Vanguard reveals ASX ETF dividends for VAS, VHY, VGS, and 31 others",
    "summary": "Vanguard has announced the next distributions for 34 ASX ETFs, including VAS, VHY, and VGS.",
    "source": "Motley Fool Australia",
@@ -92,7 +239,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLX",
    "name": "Telix Pharmaceuticals",
-   "change": -0.08,
+   "change": -0.3,
    "headline": "Is 2027 the year Telix Pharmaceuticals shares reach their potential?",
    "summary": "A big merger should boost revenue significantly.",
    "source": "Motley Fool Australia",
@@ -157,7 +304,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.89,
+   "change": 0.45,
    "headline": "3 of the best ASX dividend shares to buy in 2027 for income (including NAB)",
    "summary": "Let's see what makes these shares stand out.",
    "source": "Motley Fool Australia",
@@ -221,7 +368,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ZIP",
    "name": "Zip Co",
-   "change": -0.09,
+   "change": 2.81,
    "headline": "The 10 most shorted ASX shares (including Zip and NextDC)",
    "summary": "Short sellers are betting against these shares this week. Let's find out why.",
    "source": "Motley Fool Australia",
@@ -253,7 +400,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.01,
+   "change": 0.67,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -318,7 +465,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.01,
+   "change": 0.67,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -335,7 +482,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -448,7 +595,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -529,7 +676,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -758,7 +905,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -904,7 +1051,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
@@ -971,7 +1118,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
@@ -1021,7 +1168,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MQG",
    "name": "Macquarie Group",
-   "change": 0.88,
+   "change": 0.75,
    "headline": "5 ASX 200 shares to buy and hold forever (including Macquarie)",
    "summary": "There are good reasons to be positive on these shares for the long term.",
    "source": "Motley Fool Australia",
@@ -1134,7 +1281,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.27,
+   "change": 0.39,
    "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
@@ -1159,151 +1306,6 @@ window.TA_FEED = {
    "published": "2026-12-26T22:47:05Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/27/3-reasons-sonic-healthcare-is-a-top-asx-dividend-stock-for-retirees-in-2027/",
-   "type": "stock",
-   "ticker": "SHL",
-   "name": "Sonic Healthcare",
-   "change": 0.34,
-   "headline": "3 reasons Sonic Healthcare is a top ASX dividend stock for retirees in 2027",
-   "summary": "This business can deliver healthy dividends.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/27/3-reasons-sonic-healthcare-is-a-top-asx-dividend-stock-for-retirees-in-2027/",
-   "published": "2026-12-26T21:30:00Z",
-   "tags": [
-    "SHL"
-   ],
-   "quote": "SHL.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Liam Neeson's recent film raises question of cost versus profit for Australia",
-   "summary": "The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
-   "published": "2026-12-26T21:10:42Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/27/my-2027-passive-income-plan-why-im-backing-l1-global-long-short-fund-and-2-other-asx-dividend-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "My 2027 passive income plan: Why I'm backing L1 Global Long Short Fund and 2 other ASX dividend shares",
-   "summary": "These are my top picks for my own dividends in 2027.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/27/my-2027-passive-income-plan-why-im-backing-l1-global-long-short-fund-and-2-other-asx-dividend-shares/",
-   "published": "2026-12-26T19:30:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "'My heart sank': Family loses $7k in Booking.com scam",
-   "summary": "As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
-   "published": "2026-12-26T18:42:33Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/27/the-1-reason-why-ill-always-choose-asx-shares-over-gold-and-bitcoin/",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -0.27,
-   "headline": "The 1 reason why I'll always choose ASX shares over gold and Bitcoin",
-   "summary": "Gold and Bitcoin are not for me because of one factor.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/27/the-1-reason-why-ill-always-choose-asx-shares-over-gold-and-bitcoin/",
-   "published": "2026-12-26T18:30:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-   "published": "2026-12-26T18:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-   "type": "stock",
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "change": -0.22,
-   "headline": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-   "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-   "published": "2026-12-26T13:56:32Z",
-   "tags": [
-    "GS"
-   ],
-   "quote": "GS"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "type": "stock",
-   "ticker": "BRK.B",
-   "name": "Berkshire Hathaway",
-   "change": 0.23,
-   "headline": "Buffett's children remain in control at Berkshire... for now",
-   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "published": "2026-12-26T13:52:10Z",
-   "tags": [
-    "BRK.B"
-   ],
-   "quote": "BRK-B"
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
-   "published": "2026-12-26T12:00:00Z",
-   "tags": [
-    "Crypto"
    ],
    "quote": null
   }
