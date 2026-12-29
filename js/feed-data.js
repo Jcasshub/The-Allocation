@@ -2,10 +2,43 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-29T11:46:58Z",
+ "updated": "2026-12-29T12:56:00Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+   "summary": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+   "published": "2026-12-29T12:53:48Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 0.13,
+   "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+   "published": "2026-12-29T12:11:54Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
    "type": "stock",
@@ -27,7 +60,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -142,7 +175,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -371,7 +404,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.11,
+   "change": 0.9,
    "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
@@ -678,7 +711,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.11,
+   "change": 0.9,
    "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
@@ -743,7 +776,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.11,
+   "change": 0.9,
    "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
@@ -760,7 +793,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
@@ -873,7 +906,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
@@ -954,7 +987,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
@@ -1183,7 +1216,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.27,
+   "change": 0.13,
    "headline": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
    "source": "Cointelegraph",
@@ -1272,38 +1305,6 @@ window.TA_FEED = {
    "published": "2026-12-28T05:20:38Z",
    "tags": [
     "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
-   "published": "2026-12-28T04:50:19Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Chinese company’s legal fight over Darwin port heads to Washington DC",
-   "summary": "A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
-   "published": "2026-12-28T04:09:01Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
