@@ -2,10 +2,74 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-30T05:54:14Z",
+ "updated": "2026-12-30T07:05:20Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Scitech-like attraction could revive $400m Carillon City project, says Lord Mayor",
+   "summary": "The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
+   "published": "2026-12-30T06:46:46Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "published": "2026-12-30T06:44:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "type": "stock",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "change": -2.08,
+   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "published": "2026-12-30T06:23:11Z",
+   "tags": [
+    "ORCL"
+   ],
+   "quote": "ORCL"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "published": "2026-12-30T06:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
    "type": "stock",
@@ -254,7 +318,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
    "source": "Cointelegraph",
@@ -303,7 +367,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.07,
+   "change": -0.11,
    "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
    "source": "Cointelegraph",
@@ -465,7 +529,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.38,
+   "change": -0.26,
    "headline": "Ethereum to pause attester slashing amid AI security concerns",
    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
    "source": "Cointelegraph",
@@ -626,7 +690,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
    "source": "Cointelegraph",
@@ -691,7 +755,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
    "source": "Cointelegraph",
@@ -853,7 +917,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -950,7 +1014,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -983,7 +1047,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -1098,7 +1162,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.88,
+   "change": -0.72,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -1235,71 +1299,6 @@ window.TA_FEED = {
    "source": "Motley Fool Australia",
    "url": "https://www.fool.com.au/2026/12/29/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-including-siteminder/",
    "published": "2026-12-29T01:58:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/the-anz-chair-is-buying-shares-but-im-staying-away/",
-   "type": "stock",
-   "ticker": "ANZ",
-   "name": "ANZ",
-   "change": 0.5,
-   "headline": "The ANZ chair is buying shares, but I'm staying away",
-   "summary": "It might be the best of the banks, but I'm still wary.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/the-anz-chair-is-buying-shares-but-im-staying-away/",
-   "published": "2026-12-29T01:43:49Z",
-   "tags": [
-    "ANZ"
-   ],
-   "quote": "ANZ.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/own-asx-ivv-or-other-ishares-etfs-heres-your-next-dividend/",
-   "type": "etf",
-   "ticker": "IVV",
-   "name": "iShares Core S&P 500 ETF",
-   "change": -0.33,
-   "headline": "Own ASX IVV or other iShares ETFs? Here's your next dividend",
-   "summary": "BlackRock is the latest ASX ETF provider to announce its next lot of distributions.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/own-asx-ivv-or-other-ishares-etfs-heres-your-next-dividend/",
-   "published": "2026-12-29T01:31:30Z",
-   "tags": [
-    "IVV",
-    "ETFs"
-   ],
-   "quote": "IVV"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/could-the-cba-share-price-outperform-the-asx-200-in-2027/",
-   "type": "stock",
-   "ticker": "CBA",
-   "name": "Commonwealth Bank",
-   "change": 0.06,
-   "headline": "Could the CBA share price outperform the ASX 200 in 2027?",
-   "summary": "I think investor sentiment towards Australia's largest bank could play a big role in determining the outcome.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/could-the-cba-share-price-outperform-the-asx-200-in-2027/",
-   "published": "2026-12-29T00:58:43Z",
-   "tags": [
-    "CBA"
-   ],
-   "quote": "CBA.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/do-us-strikes-on-cuba-impact-asx-shares/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Do US strikes on Cuba impact ASX shares?",
-   "summary": "Why the market shrugged it off with the ASX 200 opening higher today.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/do-us-strikes-on-cuba-impact-asx-shares/",
-   "published": "2026-12-29T00:41:32Z",
    "tags": [
     "Markets"
    ],
