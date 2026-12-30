@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-30T07:05:20Z",
+ "updated": "2026-12-30T08:12:50Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+   "published": "2026-12-30T08:09:35Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "published": "2026-12-30T07:49:43Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "published": "2026-12-30T07:44:17Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
    "type": "markets",
@@ -318,7 +367,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
    "source": "Cointelegraph",
@@ -367,7 +416,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": -0.11,
+   "change": 0.6,
    "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
    "source": "Cointelegraph",
@@ -529,7 +578,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -0.26,
+   "change": 1.26,
    "headline": "Ethereum to pause attester slashing amid AI security concerns",
    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
    "source": "Cointelegraph",
@@ -690,7 +739,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
    "source": "Cointelegraph",
@@ -755,7 +804,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
    "source": "Cointelegraph",
@@ -917,7 +966,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
    "source": "Cointelegraph",
@@ -1014,7 +1063,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
    "source": "Cointelegraph",
@@ -1047,7 +1096,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "source": "Cointelegraph",
@@ -1162,7 +1211,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -0.72,
+   "change": 0.12,
    "headline": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
    "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
    "source": "Cointelegraph",
@@ -1255,54 +1304,6 @@ window.TA_FEED = {
     "NST"
    ],
    "quote": "NST.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/could-investing-1000-a-month-in-the-vanguard-v500-etf-make-me-a-millionaire/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Could investing $1,000 a month in the Vanguard V500 ETF make me a millionaire?",
-   "summary": "I think becoming a millionaire through investing could be more achievable than many people realise.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/could-investing-1000-a-month-in-the-vanguard-v500-etf-make-me-a-millionaire/",
-   "published": "2026-12-29T02:48:18Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/woolworths-rebounds-5-with-heavy-discounts-is-this-the-start-of-a-strong-2027-rally/",
-   "type": "stock",
-   "ticker": "WOW",
-   "name": "Woolworths",
-   "change": 0.7,
-   "headline": "Woolworths rebounds 5% with heavy discounts. Is this the start of a strong 2027 rally?",
-   "summary": "Is the worst over for the ASX supermarket giant?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/woolworths-rebounds-5-with-heavy-discounts-is-this-the-start-of-a-strong-2027-rally/",
-   "published": "2026-12-29T02:22:49Z",
-   "tags": [
-    "WOW"
-   ],
-   "quote": "WOW.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/29/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-including-siteminder/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "2 top ASX shares to buy and hold for the next decade (including Siteminder)",
-   "summary": "These investments have a very exciting future.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/29/2-top-asx-shares-to-buy-and-hold-for-the-next-decade-including-siteminder/",
-   "published": "2026-12-29T01:58:40Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
   }
  ]
 };
