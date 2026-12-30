@@ -2,16 +2,257 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-30T20:33:33Z",
+ "updated": "2026-12-30T23:31:08Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+   "summary": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "published": "2026-12-30T23:30:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "published": "2026-12-30T23:13:14Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/how-much-dividend-income-could-i-make-from-coles-shares-in-10-years/",
+   "type": "stock",
+   "ticker": "COL",
+   "name": "Coles",
+   "change": 0.2,
+   "headline": "How much dividend income could I make from Coles shares in 10 years?",
+   "summary": "I think a decade of modest dividend growth could make quite a difference to this investment.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/how-much-dividend-income-could-i-make-from-coles-shares-in-10-years/",
+   "published": "2026-12-30T23:10:09Z",
+   "tags": [
+    "COL"
+   ],
+   "quote": "COL.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/why-hub24-was-my-worst-call-of-2026-and-why-im-still-holding-my-best-2/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Why Hub24 was my worst call of 2026, and why I'm still holding my best 2",
+   "summary": "Even good businesses have bad years on the market.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/why-hub24-was-my-worst-call-of-2026-and-why-im-still-holding-my-best-2/",
+   "published": "2026-12-30T22:50:10Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/top-brokers-name-3-asx-shares-to-buy-including-resmed/",
+   "type": "stock",
+   "ticker": "RMD",
+   "name": "ResMed",
+   "change": -0.35,
+   "headline": "Top brokers name 3 ASX shares to buy (including ResMed)",
+   "summary": "Here's what brokers are recommending as buys this week.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/top-brokers-name-3-asx-shares-to-buy-including-resmed/",
+   "published": "2026-12-30T22:46:24Z",
+   "tags": [
+    "RMD"
+   ],
+   "quote": "RMD.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/key-dates-for-asx-investors-in-2027/",
+   "type": "markets",
+   "ticker": "RATES",
+   "name": "Rates",
+   "change": null,
+   "headline": "Key dates for ASX investors in 2027",
+   "summary": "Major tax changes are on the way, and what about interest rates?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/key-dates-for-asx-investors-in-2027/",
+   "published": "2026-12-30T22:28:49Z",
+   "tags": [
+    "Rates",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Here’s what happened in crypto today",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "published": "2026-12-30T22:19:54Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/woolworths-announces-first-major-step-after-cyberattack-is-the-rebound-underway/",
+   "type": "stock",
+   "ticker": "WOW",
+   "name": "Woolworths",
+   "change": 1.21,
+   "headline": "Woolworths announces first major step after cyberattack. Is the rebound underway?",
+   "summary": "Woolworths shares have shown promising momentum over the past few trading days.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/woolworths-announces-first-major-step-after-cyberattack-is-the-rebound-underway/",
+   "published": "2026-12-30T22:13:58Z",
+   "tags": [
+    "WOW"
+   ],
+   "quote": "WOW.AX"
+  },
+  {
+   "id": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report",
+   "published": "2026-12-30T22:11:27Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/is-the-bhp-share-price-a-buy-at-58-2/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": -1.22,
+   "headline": "Is the BHP share price a buy at $58?",
+   "summary": "My answer would depend on how long I planned to own the shares.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/is-the-bhp-share-price-a-buy-at-58-2/",
+   "published": "2026-12-30T22:08:01Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/2-asx-shares-with-dividend-yields-above-7-including-propel/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2 ASX shares with dividend yields above 7% (including Propel)",
+   "summary": "Big dividend yields mean big cash payments for shareholders.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/2-asx-shares-with-dividend-yields-above-7-including-propel/",
+   "published": "2026-12-30T21:50:43Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Fed officials float larger rate hikes as inflation progress stalls",
+   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+   "published": "2026-12-30T21:46:13Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/if-i-invest-10000-in-wesfarmers-shares-how-much-passive-income-will-i-receive-in-2027-2/",
+   "type": "stock",
+   "ticker": "WES",
+   "name": "Wesfarmers",
+   "change": -0.57,
+   "headline": "If I invest $10,000 in Wesfarmers shares, how much passive income will I receive in 2027?",
+   "summary": "Is Wesfarmers a good option for dividends in 2027?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/if-i-invest-10000-in-wesfarmers-shares-how-much-passive-income-will-i-receive-in-2027-2/",
+   "published": "2026-12-30T21:30:00Z",
+   "tags": [
+    "WES"
+   ],
+   "quote": "WES.AX"
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "'$450 for a box of groceries': Remote communities face cost-of-living stress",
+   "summary": "A federal government grocery subsidy scheme has made some items more affordable in remote NT communities, but residents struggling to afford food say it needs to include more items and greater discounts.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202",
+   "published": "2026-12-30T21:07:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2026/12/31/5-things-to-watch-on-the-asx-200-on-thursday-31-december-2026/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "5 things to watch on the ASX 200 on Thursday",
+   "summary": "It looks set to be a subdued finish to the year for Aussie investors.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/5-things-to-watch-on-the-asx-200-on-thursday-31-december-2026/",
+   "published": "2026-12-30T20:44:18Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2026/12/31/want-to-start-investing-the-vgs-etf-could-be-a-great-choice/",
    "type": "etf",
    "ticker": "VGS",
    "name": "Vanguard International Shares ETF",
-   "change": 0.08,
+   "change": -0.56,
    "headline": "Want to start investing? The VGS ETF could be a great choice",
    "summary": "ETFs make it easy to invest and Vanguard have a great starting idea.",
    "source": "Motley Fool Australia",
@@ -60,7 +301,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.5,
+   "change": -3.22,
    "headline": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
    "summary": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
    "source": "CNBC",
@@ -141,7 +382,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CPU",
    "name": "Computershare",
-   "change": 0.99,
+   "change": -0.08,
    "headline": "Can \"boring\" do it again in 2027? The case for Computershare, QBE and APA Group",
    "summary": "You don't need to be exciting to deliver strong returns.",
    "source": "Motley Fool Australia",
@@ -174,7 +415,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.03,
+   "change": 2.89,
    "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
    "source": "Cointelegraph",
@@ -191,7 +432,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "PME",
    "name": "Pro Medicus",
-   "change": 0.41,
+   "change": -0.14,
    "headline": "My 3 best-performing ASX shares of 2026 (including Pro Medicus): Key investing lessons from a standout year",
    "summary": "These stocks have been great performers.",
    "source": "Motley Fool Australia",
@@ -223,7 +464,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.26,
+   "change": -1.23,
    "headline": "Google says the Gemini hack was material. It hasn’t said why",
    "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
    "source": "CNBC",
@@ -304,7 +545,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "STO",
    "name": "Santos",
-   "change": 1.14,
+   "change": -0.36,
    "headline": "The ASX shares Australians couldn't stop Googling in 2026 (including Santos)",
    "summary": "Big companies and bad news created the most interest this year.",
    "source": "Motley Fool Australia",
@@ -320,7 +561,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.95,
+   "change": 3.46,
    "headline": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
    "source": "Cointelegraph",
@@ -337,7 +578,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.95,
+   "change": 3.46,
    "headline": "Bitcoin price tests $49K as markets brace for Fed minutes",
    "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
    "source": "Cointelegraph",
@@ -386,7 +627,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.5,
+   "change": -3.22,
    "headline": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
    "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
    "source": "Cointelegraph",
@@ -403,7 +644,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.95,
+   "change": 3.46,
    "headline": "Would Bitcoin survive a zombie apocalypse? Big Questions",
    "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
    "source": "Cointelegraph",
@@ -420,7 +661,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.95,
+   "change": 3.46,
    "headline": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
    "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
    "source": "Cointelegraph",
@@ -534,7 +775,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "ORCL",
    "name": "Oracle",
-   "change": -1.83,
+   "change": -1.6,
    "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
    "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
    "source": "CNBC",
@@ -566,7 +807,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.5,
+   "change": -3.22,
    "headline": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
    "source": "Cointelegraph",
@@ -583,7 +824,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": -0.35,
+   "change": 0.07,
    "headline": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
    "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
    "source": "Cointelegraph",
@@ -632,7 +873,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "RIO",
    "name": "Rio Tinto",
-   "change": -0.17,
+   "change": -1.19,
    "headline": "Is the Rio Tinto share price good value or expensive?",
    "summary": "I think there is a good reason to question whether its historical valuation is still appropriate.",
    "source": "Motley Fool Australia",
@@ -648,7 +889,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "XRO",
    "name": "Xero",
-   "change": 0.25,
+   "change": 0.46,
    "headline": "Why I think Xero shares are one of the best buy and hold investments",
    "summary": "I think investors could be overlooking just how much more profitable this business could become.",
    "source": "Motley Fool Australia",
@@ -696,7 +937,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "NAB",
    "name": "National Australia Bank",
-   "change": 0.17,
+   "change": -1.16,
    "headline": "3 key reasons to buy NAB shares",
    "summary": "There is more to like about this banking giant than its dividend yield.",
    "source": "Motley Fool Australia",
@@ -729,7 +970,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.75,
+   "change": -0.19,
    "headline": "How many Telstra shares would I need to get my entire mobile phone bill back in dividends?",
    "summary": "Nobody likes paying their phone bill.",
    "source": "Motley Fool Australia",
@@ -777,7 +1018,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "CSL",
    "name": "CSL",
-   "change": 0.78,
+   "change": -0.03,
    "headline": "Could CSL shares outperform the ASX 200 in 2027?",
    "summary": "After a remarkable recovery from their June lows, let's see if there's still enough upside on offer.",
    "source": "Motley Fool Australia",
@@ -793,7 +1034,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.75,
+   "change": -0.19,
    "headline": "Should I buy Telstra or Westpac shares for 2027?",
    "summary": "Both blue chips have their strengths, but one has a business model that I think could be better suited to the year ahead.",
    "source": "Motley Fool Australia",
@@ -809,7 +1050,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 0.95,
+   "change": 3.46,
    "headline": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
    "source": "Cointelegraph",
@@ -858,7 +1099,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "SOL",
    "name": "Solana",
-   "change": 0.04,
+   "change": 0.96,
    "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
    "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
    "source": "Cointelegraph",
@@ -875,7 +1116,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "FMG",
    "name": "Fortescue",
-   "change": -1.22,
+   "change": -1.78,
    "headline": "Fortescue shares are down 36%. Could Pilbara data centres spark a comeback?",
    "summary": "Could a new pivot be on the cards for Fortescue?",
    "source": "Motley Fool Australia",
@@ -972,7 +1213,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.26,
+   "change": -1.23,
    "headline": "Gemini AI code stolen by hacker, Google says",
    "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
    "source": "ABC News",
@@ -988,7 +1229,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "WES",
    "name": "Wesfarmers",
-   "change": 0.2,
+   "change": -0.57,
    "headline": "How a $500 gift of Wesfarmers shares could grow to almost $700,000",
    "summary": "Start investing early and watch your money grow.",
    "source": "Motley Fool Australia",
@@ -1020,7 +1261,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.03,
+   "change": 2.89,
    "headline": "Ethereum to pause attester slashing amid AI security concerns",
    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
    "source": "Cointelegraph",
@@ -1053,7 +1294,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "TLS",
    "name": "Telstra",
-   "change": 0.75,
+   "change": -0.19,
    "headline": "2 ASX blue-chip shares offer large dividend yields of up to 11.3% (including Telstra)",
    "summary": "These reliable businesses have a record of dividend growth.",
    "source": "Motley Fool Australia",
@@ -1063,249 +1304,6 @@ window.TA_FEED = {
     "TLS"
    ],
    "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/which-asx-200-bank-stocks-are-a-buy-for-2027/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Which ASX 200 bank stocks are a buy for 2027?",
-   "summary": "Find out what analysts expect from the shares next year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/which-asx-200-bank-stocks-are-a-buy-for-2027/",
-   "published": "2026-12-29T20:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/santos-and-woodside-shares-had-a-stellar-2026-can-they-do-it-again/",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": 1.14,
-   "headline": "Santos and Woodside shares had a stellar 2026. Can they do it again?",
-   "summary": "Our major energy companies have delivered for shareholders this year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/santos-and-woodside-shares-had-a-stellar-2026-can-they-do-it-again/",
-   "published": "2026-12-29T19:30:00Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-   "type": "stock",
-   "ticker": "MU",
-   "name": "Micron",
-   "change": -1.84,
-   "headline": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-   "published": "2026-12-29T19:27:36Z",
-   "tags": [
-    "MU"
-   ],
-   "quote": "MU"
-  },
-  {
-   "id": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
-   "published": "2026-12-29T19:07:10Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/if-i-won-the-lottery-and-could-only-buy-one-asx-share-itd-be-soul-patts/",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "If I won the lottery and could only buy one ASX share, it'd be Soul Patts",
-   "summary": "Winning the lottery could unlock plenty of returns for me.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/if-i-won-the-lottery-and-could-only-buy-one-asx-share-itd-be-soul-patts/",
-   "published": "2026-12-29T19:00:00Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "published": "2026-12-29T18:28:32Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "I'm buying Ferrari stock for a competitive edge few companies can match",
-   "summary": "Ferrari's limited production and loyal customer base give the luxury automaker a competitive edge and position it for long-term growth. Investor Sarat Sethi is buying.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
-   "published": "2026-12-29T17:58:57Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.95,
-   "headline": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
-   "published": "2026-12-29T17:41:49Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
-   "summary": "The U.S. Court of Appeals for the Federal Circuit overturned a Delaware federal court's decision that the law did not apply to Moderna",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
-   "published": "2026-12-29T17:05:27Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-   "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-   "published": "2026-12-29T16:56:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-   "type": "stock",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": -0.96,
-   "headline": "Amazon shares are doing something unusual",
-   "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-   "published": "2026-12-29T16:55:33Z",
-   "tags": [
-    "AMZN"
-   ],
-   "quote": "AMZN"
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 0.95,
-   "headline": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
-   "published": "2026-12-29T16:52:31Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
-   "type": "markets",
-   "ticker": "FX",
-   "name": "Currencies",
-   "change": null,
-   "headline": "Where can you borrow up to $500 fast?",
-   "summary": "Most lenders have loan limits in the thousands but we've scouted banks, credit unions, cash advance apps and other options for small-dollar loans.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
-   "published": "2026-12-29T16:25:00Z",
-   "tags": [
-    "Currencies",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -1.26,
-   "headline": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-   "published": "2026-12-29T16:16:00Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -1.26,
-   "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "published": "2026-12-29T16:11:44Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
   }
  ]
 };
