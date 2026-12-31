@@ -2,10 +2,207 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-31T06:03:43Z",
+ "updated": "2026-12-31T14:21:33Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "type": "stock",
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": -2.84,
+   "headline": "Nike: Just buy it — for less, says Mike Khouw",
+   "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "published": "2026-12-31T13:28:05Z",
+   "tags": [
+    "NKE"
+   ],
+   "quote": "NKE"
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "published": "2026-12-31T13:11:15Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "published": "2026-12-31T13:02:21Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+   "published": "2026-12-31T12:40:29Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "published": "2026-12-31T12:31:34Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+   "published": "2026-12-31T12:30:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "published": "2026-12-31T12:27:24Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "You may qualify for more student loan assistance at work in 2027. Here's how",
+   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "published": "2026-12-31T12:00:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/us-stocks-outperformed-in-2026-will-they-dominate-in-2027-.html",
+   "type": "markets",
+   "ticker": "FX",
+   "name": "Currencies",
+   "change": null,
+   "headline": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
+   "summary": "U.S. stocks should continue to outperform their non-U.S. counterparts in 2027, largely due to a strengthening dollar, according to DataTrek Research.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/us-stocks-outperformed-in-2026-will-they-dominate-in-2027-.html",
+   "published": "2026-12-31T11:45:01Z",
+   "tags": [
+    "Currencies",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.67,
+   "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
+   "published": "2026-12-31T10:25:50Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 3.67,
+   "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+   "published": "2026-12-31T08:38:29Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+   "summary": "Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+   "published": "2026-12-31T06:30:30Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "type": "markets",
@@ -27,7 +224,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -92,7 +289,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -125,7 +322,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -142,7 +339,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.67,
+   "change": 1.42,
    "headline": "Northern Star knocked back Gold Fields' takeover. In 2027 management has to prove it was right",
    "summary": "Refusing to talk to the bidder was a high-stakes move.",
    "source": "Motley Fool Australia",
@@ -207,7 +404,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 0.67,
+   "change": 1.42,
    "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
    "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
    "source": "CNBC",
@@ -708,7 +905,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 4.85,
+   "change": 2.97,
    "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
    "source": "Cointelegraph",
@@ -854,7 +1051,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
    "source": "Cointelegraph",
@@ -871,7 +1068,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Bitcoin price tests $49K as markets brace for Fed minutes",
    "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
    "source": "Cointelegraph",
@@ -937,7 +1134,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Would Bitcoin survive a zombie apocalypse? Big Questions",
    "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
    "source": "Cointelegraph",
@@ -954,7 +1151,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 5.42,
+   "change": 3.67,
    "headline": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
    "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
    "source": "Cointelegraph",
@@ -1111,200 +1308,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": "COIN"
-  },
-  {
-   "id": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
-   "type": "stock",
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "change": 0.07,
-   "headline": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
-   "published": "2026-12-30T01:54:18Z",
-   "tags": [
-    "MSFT",
-    "Crypto"
-   ],
-   "quote": "MSFT"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
-   "summary": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
-   "published": "2026-12-30T01:51:16Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "published": "2026-12-30T01:46:12Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/is-the-rio-tinto-share-price-good-value-or-expensive/",
-   "type": "stock",
-   "ticker": "RIO",
-   "name": "Rio Tinto",
-   "change": 0.69,
-   "headline": "Is the Rio Tinto share price good value or expensive?",
-   "summary": "I think there is a good reason to question whether its historical valuation is still appropriate.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/is-the-rio-tinto-share-price-good-value-or-expensive/",
-   "published": "2026-12-30T01:10:49Z",
-   "tags": [
-    "RIO"
-   ],
-   "quote": "RIO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/why-i-think-xero-shares-are-one-of-the-best-buy-and-hold-investments/",
-   "type": "stock",
-   "ticker": "XRO",
-   "name": "Xero",
-   "change": 0.36,
-   "headline": "Why I think Xero shares are one of the best buy and hold investments",
-   "summary": "I think investors could be overlooking just how much more profitable this business could become.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/why-i-think-xero-shares-are-one-of-the-best-buy-and-hold-investments/",
-   "published": "2026-12-30T00:46:10Z",
-   "tags": [
-    "XRO"
-   ],
-   "quote": "XRO.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/should-i-buy-woodside-shares-or-the-dhhf-etf/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "Should I buy Woodside shares or the DHHF ETF?",
-   "summary": "Is the energy giant or this ETF a better choice?",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/should-i-buy-woodside-shares-or-the-dhhf-etf/",
-   "published": "2026-12-30T00:38:43Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "published": "2026-12-29T23:59:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/3-key-reasons-to-buy-nab-shares/",
-   "type": "stock",
-   "ticker": "NAB",
-   "name": "National Australia Bank",
-   "change": -1.52,
-   "headline": "3 key reasons to buy NAB shares",
-   "summary": "There is more to like about this banking giant than its dividend yield.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/3-key-reasons-to-buy-nab-shares/",
-   "published": "2026-12-29T23:46:34Z",
-   "tags": [
-    "NAB"
-   ],
-   "quote": "NAB.AX"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "published": "2026-12-29T23:29:24Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/how-many-telstra-shares-would-i-need-to-get-my-entire-mobile-phone-bill-back-in-dividends/",
-   "type": "stock",
-   "ticker": "TLS",
-   "name": "Telstra",
-   "change": -1.68,
-   "headline": "How many Telstra shares would I need to get my entire mobile phone bill back in dividends?",
-   "summary": "Nobody likes paying their phone bill.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/how-many-telstra-shares-would-i-need-to-get-my-entire-mobile-phone-bill-back-in-dividends/",
-   "published": "2026-12-29T23:27:43Z",
-   "tags": [
-    "TLS"
-   ],
-   "quote": "TLS.AX"
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/30/3-reasons-why-i-think-the-vanguard-veu-etf-is-a-compelling-buy/",
-   "type": "etf",
-   "ticker": "ETFs",
-   "name": "ETFs",
-   "change": null,
-   "headline": "3 reasons why I think the Vanguard VEU ETF is a compelling buy",
-   "summary": "This Vanguard ETF could provide exactly what Aussies are looking for.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/30/3-reasons-why-i-think-the-vanguard-veu-etf-is-a-compelling-buy/",
-   "published": "2026-12-29T23:23:09Z",
-   "tags": [
-    "ETFs"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "21Shares to shutter 9 US crypto ETFs in January",
-   "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-   "published": "2026-12-29T23:02:40Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
   }
  ]
 };
