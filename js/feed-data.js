@@ -2,16 +2,194 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-31T14:21:33Z",
+ "updated": "2026-12-31T21:19:58Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Kalshi held in contempt for violating Washington state gambling law injunction",
+   "summary": "The case marks the first time a prediction markets operator has been sanctioned for violating an injunction to enforce state gambling laws",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+   "published": "2026-12-31T20:36:46Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2027/01/01/the-10-best-asx-shares-to-buy-in-2027-including-csl/",
+   "type": "stock",
+   "ticker": "CSL",
+   "name": "CSL",
+   "change": -0.46,
+   "headline": "The 10 best ASX shares to buy in 2027 (including CSL)",
+   "summary": "Let's see why these shares make my coveted list for the new year.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/01/the-10-best-asx-shares-to-buy-in-2027-including-csl/",
+   "published": "2026-12-31T19:30:00Z",
+   "tags": [
+    "CSL"
+   ],
+   "quote": "CSL.AX"
+  },
+  {
+   "id": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+   "published": "2026-12-31T19:29:07Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
+   "summary": "Niles Investment Management founder Dan Niles recommends investors buy some three-month T-bills and pick up shares of Google, Apple, Amazon and Meta.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
+   "published": "2026-12-31T18:48:04Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2027/01/01/4-asx-all-ords-shares-upgraded-to-strong-buy-consensus-status-for-the-new-year/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "4 ASX All Ords shares upgraded to 'strong buy' consensus status for the new year",
+   "summary": "Looking for new year's investment inspiration? Here are some expert tips.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/01/4-asx-all-ords-shares-upgraded-to-strong-buy-consensus-status-for-the-new-year/",
+   "published": "2026-12-31T18:30:00Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+   "published": "2026-12-31T18:06:35Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
+   "published": "2026-12-31T18:00:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "published": "2026-12-31T17:37:44Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": 1.78,
+   "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+   "published": "2026-12-31T17:32:01Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Energy investing outlook for 2027: Four themes to watch",
+   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "published": "2026-12-31T17:02:05Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "type": "crypto",
+   "ticker": "ETH",
+   "name": "Ether",
+   "change": 1.93,
+   "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "published": "2026-12-31T16:59:29Z",
+   "tags": [
+    "ETH",
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
    "type": "stock",
    "ticker": "NKE",
    "name": "Nike",
-   "change": -2.84,
+   "change": -0.09,
    "headline": "Nike: Just buy it — for less, says Mike Khouw",
    "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
    "source": "CNBC",
@@ -158,7 +336,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
@@ -175,7 +353,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
@@ -224,7 +402,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -289,7 +467,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -322,7 +500,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -339,7 +517,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.42,
+   "change": 1.45,
    "headline": "Northern Star knocked back Gold Fields' takeover. In 2027 management has to prove it was right",
    "summary": "Refusing to talk to the bidder was a high-stakes move.",
    "source": "Motley Fool Australia",
@@ -388,7 +566,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.23,
+   "change": -0.28,
    "headline": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
    "summary": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
    "source": "CNBC",
@@ -404,7 +582,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.42,
+   "change": 1.45,
    "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
    "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
    "source": "CNBC",
@@ -791,7 +969,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.22,
+   "change": 1.24,
    "headline": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
    "summary": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
    "source": "CNBC",
@@ -905,7 +1083,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 2.97,
+   "change": 1.93,
    "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
    "source": "Cointelegraph",
@@ -954,7 +1132,7 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": -1.23,
+   "change": -0.28,
    "headline": "Google says the Gemini hack was material. It hasn’t said why",
    "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
    "source": "CNBC",
@@ -1051,7 +1229,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
    "source": "Cointelegraph",
@@ -1068,7 +1246,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 3.67,
+   "change": 1.78,
    "headline": "Bitcoin price tests $49K as markets brace for Fed minutes",
    "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
    "source": "Cointelegraph",
@@ -1117,192 +1295,12 @@ window.TA_FEED = {
    "type": "stock",
    "ticker": "COIN",
    "name": "Coinbase",
-   "change": -3.22,
+   "change": 1.24,
    "headline": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
    "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
    "source": "Cointelegraph",
    "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
    "published": "2026-12-30T13:07:52Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.67,
-   "headline": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
-   "published": "2026-12-30T13:03:00Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 3.67,
-   "headline": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-   "published": "2026-12-30T11:44:23Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Three ways crypto could deepen its ties with Wall Street in 2027",
-   "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
-   "published": "2026-12-30T11:00:00Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "What EU crypto users need to know about the Jan. 1 tax deadline",
-   "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
-   "published": "2026-12-30T08:09:35Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "published": "2026-12-30T07:49:43Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
-   "published": "2026-12-30T07:44:17Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Scitech-like attraction could revive $400m Carillon City project, says Lord Mayor",
-   "summary": "The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
-   "published": "2026-12-30T06:46:46Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "published": "2026-12-30T06:44:35Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "type": "stock",
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "change": -1.6,
-   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "published": "2026-12-30T06:23:11Z",
-   "tags": [
-    "ORCL"
-   ],
-   "quote": "ORCL"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "published": "2026-12-30T06:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": -3.22,
-   "headline": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
-   "published": "2026-12-30T03:58:16Z",
    "tags": [
     "COIN",
     "Crypto"
