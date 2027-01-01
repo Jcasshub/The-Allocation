@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2027-01-01T02:40:25Z",
+ "updated": "2027-01-01T10:55:12Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "China's BYD posts weakest sales growth in six years as competition intensifies",
+   "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "published": "2027-01-01T10:53:21Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "published": "2027-01-01T05:01:01Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "Taxpayers set to lose millions through ore stockpile sale",
+   "summary": "The Tasmanian government loaned the now-failed Liberty Bell Bay smelter $20 million, most of which was used to buy a shipment of manganese ore that was never used.",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834",
+   "published": "2027-01-01T03:53:50Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "type": "markets",
@@ -205,7 +253,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
    "source": "Cointelegraph",
@@ -238,7 +286,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.25,
+   "change": -1.03,
    "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
    "source": "Cointelegraph",
@@ -402,7 +450,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
@@ -419,7 +467,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
@@ -468,7 +516,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -533,7 +581,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -566,7 +614,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -3.26,
+   "change": -2.72,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -1149,7 +1197,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -3.25,
+   "change": -1.03,
    "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
    "source": "Cointelegraph",
@@ -1255,55 +1303,6 @@ window.TA_FEED = {
    "published": "2026-12-30T18:00:00Z",
    "tags": [
     "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-30T17:51:39Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/31/the-asx-shares-australians-couldnt-stop-googling-in-2026-including-santos/",
-   "type": "stock",
-   "ticker": "STO",
-   "name": "Santos",
-   "change": -1.12,
-   "headline": "The ASX shares Australians couldn't stop Googling in 2026 (including Santos)",
-   "summary": "Big companies and bad news created the most interest this year.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/31/the-asx-shares-australians-couldnt-stop-googling-in-2026-including-santos/",
-   "published": "2026-12-30T17:30:00Z",
-   "tags": [
-    "STO"
-   ],
-   "quote": "STO.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": -3.26,
-   "headline": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
-   "published": "2026-12-30T16:21:32Z",
-   "tags": [
-    "BTC",
-    "Crypto"
    ],
    "quote": null
   }
