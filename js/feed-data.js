@@ -2,10 +2,59 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2026-12-31T21:19:58Z",
+ "updated": "2027-01-01T02:40:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "type": "markets",
+   "ticker": "ECON",
+   "name": "Economy",
+   "change": null,
+   "headline": "Trump hikes Canada auto tariffs to 35%",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "published": "2026-12-31T23:22:08Z",
+   "tags": [
+    "Economy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2027/01/01/101-asx-etfs-going-ex-dividend-next-week/",
+   "type": "etf",
+   "ticker": "ETFs",
+   "name": "ETFs",
+   "change": null,
+   "headline": "101 ASX ETFs going ex-dividend next week",
+   "summary": "You must own the ASX ETF before its ex-dividend date to receive the upcoming payment.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/01/101-asx-etfs-going-ex-dividend-next-week/",
+   "published": "2026-12-31T22:30:00Z",
+   "tags": [
+    "ETFs"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+   "summary": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+   "published": "2026-12-31T21:03:49Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
    "type": "markets",
@@ -119,6 +168,23 @@ window.TA_FEED = {
    "quote": null
   },
   {
+   "id": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "type": "markets",
+   "ticker": "OIL",
+   "name": "Energy",
+   "change": null,
+   "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "published": "2026-12-31T17:45:33Z",
+   "tags": [
+    "Energy",
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
    "id": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
    "type": "markets",
    "ticker": "MKTS",
@@ -139,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
    "source": "Cointelegraph",
@@ -172,7 +238,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.93,
+   "change": -3.25,
    "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
    "source": "Cointelegraph",
@@ -336,7 +402,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
@@ -353,7 +419,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
@@ -402,7 +468,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -467,7 +533,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -500,7 +566,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -517,7 +583,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.45,
+   "change": 1.56,
    "headline": "Northern Star knocked back Gold Fields' takeover. In 2027 management has to prove it was right",
    "summary": "Refusing to talk to the bidder was a high-stakes move.",
    "source": "Motley Fool Australia",
@@ -582,7 +648,7 @@ window.TA_FEED = {
    "type": "metal",
    "ticker": "XAU",
    "name": "Gold",
-   "change": 1.45,
+   "change": 1.56,
    "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
    "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
    "source": "CNBC",
@@ -1083,7 +1149,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": 1.93,
+   "change": -3.25,
    "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
    "source": "Cointelegraph",
@@ -1229,7 +1295,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": 1.78,
+   "change": -3.26,
    "headline": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
    "source": "Cointelegraph",
@@ -1240,72 +1306,6 @@ window.TA_FEED = {
     "Crypto"
    ],
    "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-   "type": "crypto",
-   "ticker": "BTC",
-   "name": "Bitcoin",
-   "change": 1.78,
-   "headline": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-   "published": "2026-12-30T15:59:01Z",
-   "tags": [
-    "BTC",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Gucci bosses face backlash after leaked comments about 'milking' customers",
-   "summary": "The company's chief executive tells staff people who buy the brand's luxury bags are \"crazy\", prompting backlash from consumers.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
-   "published": "2026-12-30T14:26:09Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-   "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
-   "published": "2026-12-30T13:48:57Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": 1.24,
-   "headline": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-   "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
-   "published": "2026-12-30T13:07:52Z",
-   "tags": [
-    "COIN",
-    "Crypto"
-   ],
-   "quote": "COIN"
   }
  ]
 };
