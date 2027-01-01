@@ -2,10 +2,126 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2027-01-01T10:55:12Z",
+ "updated": "2027-01-01T18:49:49Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "type": "stock",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": -0.28,
+   "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "published": "2027-01-01T17:22:10Z",
+   "tags": [
+    "GOOGL"
+   ],
+   "quote": "GOOGL"
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Where crypto’s biggest predictions went wrong in 2026",
+   "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+   "published": "2027-01-01T17:13:39Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": null,
+   "headline": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+   "published": "2027-01-01T16:14:13Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "type": "metal",
+   "ticker": "XAU",
+   "name": "Gold",
+   "change": 1.56,
+   "headline": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "published": "2027-01-01T14:12:09Z",
+   "tags": [
+    "Gold",
+    "Metals"
+   ],
+   "quote": "GC=F"
+  },
+  {
+   "id": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": null,
+   "headline": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+   "published": "2027-01-01T13:33:03Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+   "type": "crypto",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "change": null,
+   "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+   "published": "2027-01-01T12:20:41Z",
+   "tags": [
+    "BTC",
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+   "published": "2027-01-01T11:43:13Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
    "type": "markets",
@@ -1188,120 +1304,6 @@ window.TA_FEED = {
    "published": "2026-12-30T19:17:46Z",
    "tags": [
     "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
-   "type": "crypto",
-   "ticker": "ETH",
-   "name": "Ether",
-   "change": -1.03,
-   "headline": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-   "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
-   "published": "2026-12-30T19:09:45Z",
-   "tags": [
-    "ETH",
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/31/my-3-best-performing-asx-shares-of-2026-including-pro-medicus-key-investing-lessons-from-a-standout-year/",
-   "type": "stock",
-   "ticker": "PME",
-   "name": "Pro Medicus",
-   "change": -0.58,
-   "headline": "My 3 best-performing ASX shares of 2026 (including Pro Medicus): Key investing lessons from a standout year",
-   "summary": "These stocks have been great performers.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/31/my-3-best-performing-asx-shares-of-2026-including-pro-medicus-key-investing-lessons-from-a-standout-year/",
-   "published": "2026-12-30T18:30:00Z",
-   "tags": [
-    "PME"
-   ],
-   "quote": "PME.AX"
-  },
-  {
-   "id": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Bittensor co-founder pledges to repay users after $39M hack",
-   "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
-   "published": "2026-12-30T18:25:50Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "type": "stock",
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": -0.28,
-   "headline": "Google says the Gemini hack was material. It hasn’t said why",
-   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "published": "2026-12-30T18:24:15Z",
-   "tags": [
-    "GOOGL"
-   ],
-   "quote": "GOOGL"
-  },
-  {
-   "id": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-   "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-   "published": "2026-12-30T18:14:38Z",
-   "tags": [
-    "Economy",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "The market is shifting away from growth stocks. Here's what to watch in 2027",
-   "summary": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
-   "published": "2026-12-30T18:00:01Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Is change on the way for our change? Not just yet, the Royal Australian Mint says",
-   "summary": "The Royal Australian Mint makes its biggest profit from coin-making in almost 10 years, even as the production costs of some low-value coins begin to exceed their face value.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
-   "published": "2026-12-30T18:00:00Z",
-   "tags": [
     "Markets"
    ],
    "quote": null
