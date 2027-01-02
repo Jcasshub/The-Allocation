@@ -2,10 +2,58 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2027-01-01T18:49:49Z",
+ "updated": "2027-01-02T00:37:25Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.fool.com.au/2027/01/02/how-to-find-the-best-asx-shares-to-buy-in-2027/",
+   "type": "markets",
+   "ticker": "MKTS",
+   "name": "Markets",
+   "change": null,
+   "headline": "How to find the best ASX shares to buy in 2027",
+   "summary": "Here's how I would identify opportunities in the share market.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/02/how-to-find-the-best-asx-shares-to-buy-in-2027/",
+   "published": "2027-01-01T23:50:08Z",
+   "tags": [
+    "Markets"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.fool.com.au/2027/01/02/how-much-did-investors-really-make-from-cba-shares-in-2026/",
+   "type": "stock",
+   "ticker": "CBA",
+   "name": "Commonwealth Bank",
+   "change": -1.55,
+   "headline": "How much did investors really make from CBA shares in 2026?",
+   "summary": "Was Australia's largest bank on form last year? Let's run the numbers and find out.",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/02/how-much-did-investors-really-make-from-cba-shares-in-2026/",
+   "published": "2027-01-01T22:53:31Z",
+   "tags": [
+    "CBA"
+   ],
+   "quote": "CBA.AX"
+  },
+  {
+   "id": "https://www.fool.com.au/2027/01/02/heres-how-much-10000-invested-in-bhp-shares-returned-in-2026/",
+   "type": "stock",
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "change": 1.03,
+   "headline": "Here's how much $10,000 invested in BHP shares returned in 2026",
+   "summary": "Was it a good idea to buy the mining giant's shares?",
+   "source": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2027/01/02/heres-how-much-10000-invested-in-bhp-shares-returned-in-2026/",
+   "published": "2027-01-01T22:43:12Z",
+   "tags": [
+    "BHP"
+   ],
+   "quote": "BHP.AX"
+  },
   {
    "id": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
    "type": "stock",
@@ -43,7 +91,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": null,
+   "change": -5.47,
    "headline": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
    "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
    "source": "Cointelegraph",
@@ -77,7 +125,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": null,
+   "change": -5.47,
    "headline": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
    "source": "Cointelegraph",
@@ -94,7 +142,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": null,
+   "change": -5.47,
    "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
    "source": "Cointelegraph",
@@ -369,7 +417,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
    "source": "Cointelegraph",
@@ -402,7 +450,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -1.03,
+   "change": -4.26,
    "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
    "source": "Cointelegraph",
@@ -566,7 +614,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
@@ -583,7 +631,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
@@ -632,7 +680,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -697,7 +745,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -730,7 +778,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -2.72,
+   "change": -5.47,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -1255,55 +1303,6 @@ window.TA_FEED = {
    "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
    "published": "2026-12-30T19:43:26Z",
    "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
-   "published": "2026-12-30T19:38:27Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.fool.com.au/2026/12/31/can-boring-do-it-again-in-2027-the-case-for-computershare-qbe-and-apa-group/",
-   "type": "stock",
-   "ticker": "CPU",
-   "name": "Computershare",
-   "change": -0.69,
-   "headline": "Can \"boring\" do it again in 2027? The case for Computershare, QBE and APA Group",
-   "summary": "You don't need to be exciting to deliver strong returns.",
-   "source": "Motley Fool Australia",
-   "url": "https://www.fool.com.au/2026/12/31/can-boring-do-it-again-in-2027-the-case-for-computershare-qbe-and-apa-group/",
-   "published": "2026-12-30T19:30:00Z",
-   "tags": [
-    "CPU"
-   ],
-   "quote": "CPU.AX"
-  },
-  {
-   "id": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884",
-   "type": "markets",
-   "ticker": "ECON",
-   "name": "Economy",
-   "change": null,
-   "headline": "Iran's winter of rolling shutdowns leaves many with 'no hope'",
-   "summary": "A worsening energy crisis, exacerbated by the ongoing war, is paralysing Iran's economy and forcing the closure of public institutions.",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884",
-   "published": "2026-12-30T19:17:46Z",
-   "tags": [
-    "Economy",
     "Markets"
    ],
    "quote": null

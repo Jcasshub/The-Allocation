@@ -2,7 +2,7 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_SYMBOLS = {
- "updated": "2027-01-01T18:49:49Z",
+ "updated": "2027-01-02T00:37:25Z",
  "sample": false,
  "credits": "Prices from Yahoo Finance and CoinGecko",
  "items": [
@@ -1915,105 +1915,165 @@ window.TA_SYMBOLS = {
    "n": "Bitcoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 46658.0,
+   "c": -5.47,
+   "v": 19467508533,
+   "mc": 939241484126
   },
   {
    "t": "ETH",
    "n": "Ether",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 1530.67,
+   "c": -4.26,
+   "v": 6762655923,
+   "mc": 187390151934
   },
   {
    "t": "SOL",
    "n": "Solana",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 57.43,
+   "c": -4.12,
+   "v": 1762789376,
+   "mc": 34300098885
   },
   {
    "t": "XRP",
    "n": "XRP",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.7195,
+   "c": -2.91,
+   "v": 807684715,
+   "mc": 45888752772
   },
   {
    "t": "ADA",
    "n": "Cardano",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.1204,
+   "c": -3.18,
+   "v": 311098079,
+   "mc": 4528038075
   },
   {
    "t": "DOGE",
    "n": "Dogecoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.0434,
+   "c": -5.84,
+   "v": 328619742,
+   "mc": 6822454156
   },
   {
    "t": "BNB",
    "n": "BNB",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 443.23,
+   "c": -4.42,
+   "v": 451655137,
+   "mc": 58269826583
   },
   {
    "t": "DOT",
    "n": "Polkadot",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.5023,
+   "c": -3.63,
+   "v": 54314730,
+   "mc": 863122790
   },
   {
    "t": "AVAX",
    "n": "Avalanche",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 5.31,
+   "c": -3.85,
+   "v": 120639088,
+   "mc": 2375352773
   },
   {
    "t": "LTC",
    "n": "Litecoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 38.54,
+   "c": -3.38,
+   "v": 147183459,
+   "mc": 3004620573
   },
   {
    "t": "LINK",
    "n": "Chainlink",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 7.11,
+   "c": -4.03,
+   "v": 177557669,
+   "mc": 5531219670
   },
   {
    "t": "TRX",
    "n": "Tron",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.2846,
+   "c": -0.41,
+   "v": 270463081,
+   "mc": 27071994655
   },
   {
    "t": "TON",
    "n": "Toncoin",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.6733,
+   "c": -2.86,
+   "v": 22709401,
+   "mc": 1824213319
   },
   {
    "t": "HYPE",
    "n": "Hyperliquid",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 68.83,
+   "c": -1.85,
+   "v": 599634662,
+   "mc": 16194729800
   },
   {
    "t": "SUI",
    "n": "Sui",
    "k": "crypto",
    "x": "Crypto",
-   "cur": "US$"
+   "cur": "US$",
+   "p": 0.5269,
+   "c": -4.76,
+   "v": 188328195,
+   "mc": 2204018407
   },
   {
    "t": "XAG",
