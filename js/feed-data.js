@@ -2,10 +2,90 @@
 // Written automatically every hour by scripts/update_data.py (GitHub Actions).
 // Do not edit by hand: changes are overwritten on the next run.
 window.TA_FEED = {
- "updated": "2027-01-02T07:40:19Z",
+ "updated": "2027-01-02T15:16:02Z",
  "sample": false,
  "credits": "Headlines from CNBC, ABC News, Motley Fool, CoinDesk and Cointelegraph",
  "posts": [
+  {
+   "id": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "type": "stock",
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": 0.63,
+   "headline": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+   "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "published": "2027-01-02T14:44:45Z",
+   "tags": [
+    "TSLA"
+   ],
+   "quote": "TSLA"
+  },
+  {
+   "id": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+   "summary": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction",
+   "published": "2027-01-02T13:38:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "type": "stock",
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "change": -0.74,
+   "headline": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "summary": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "published": "2027-01-02T13:24:12Z",
+   "tags": [
+    "BRK.B"
+   ],
+   "quote": "BRK-B"
+  },
+  {
+   "id": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+   "published": "2027-01-02T08:51:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
+  {
+   "id": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
+   "type": "crypto",
+   "ticker": "CRYPTO",
+   "name": "Crypto market",
+   "change": null,
+   "headline": "China proposes AI law requiring companies to keep systems under control",
+   "summary": "The proposed framework combines safety duties with support for AI development.",
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
+   "published": "2027-01-02T07:31:00Z",
+   "tags": [
+    "Crypto"
+   ],
+   "quote": null
+  },
   {
    "id": "https://www.fool.com.au/2027/01/02/how-to-find-the-best-asx-shares-to-buy-in-2027/",
    "type": "markets",
@@ -91,7 +171,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
    "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
    "source": "Cointelegraph",
@@ -125,7 +205,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
    "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
    "source": "Cointelegraph",
@@ -142,7 +222,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
    "source": "Cointelegraph",
@@ -417,7 +497,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
    "source": "Cointelegraph",
@@ -450,7 +530,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "ETH",
    "name": "Ether",
-   "change": -4.56,
+   "change": -6.31,
    "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
    "source": "Cointelegraph",
@@ -614,7 +694,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
@@ -631,7 +711,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
@@ -680,7 +760,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
@@ -745,7 +825,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "ASX shares, gold, silver or Bitcoin: Which won 2026?",
    "summary": "It wasn't the best year for investors.",
    "source": "Motley Fool Australia",
@@ -778,7 +858,7 @@ window.TA_FEED = {
    "type": "crypto",
    "ticker": "BTC",
    "name": "Bitcoin",
-   "change": -5.05,
+   "change": -4.55,
    "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
@@ -1221,87 +1301,6 @@ window.TA_FEED = {
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
    "published": "2026-12-30T20:26:13Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
-   "type": "crypto",
-   "ticker": "CRYPTO",
-   "name": "Crypto market",
-   "change": null,
-   "headline": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-   "source": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
-   "published": "2026-12-30T20:04:25Z",
-   "tags": [
-    "Crypto"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
-   "type": "stock",
-   "ticker": "COIN",
-   "name": "Coinbase",
-   "change": 1.24,
-   "headline": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
-   "summary": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
-   "published": "2026-12-30T19:58:18Z",
-   "tags": [
-    "COIN"
-   ],
-   "quote": "COIN"
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Prediction market traders are split on rate outlook for 2027",
-   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "published": "2026-12-30T19:47:49Z",
-   "tags": [
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "type": "markets",
-   "ticker": "RATES",
-   "name": "Rates",
-   "change": null,
-   "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "published": "2026-12-30T19:43:41Z",
-   "tags": [
-    "Rates",
-    "Markets"
-   ],
-   "quote": null
-  },
-  {
-   "id": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-   "type": "markets",
-   "ticker": "MKTS",
-   "name": "Markets",
-   "change": null,
-   "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-   "published": "2026-12-30T19:43:26Z",
    "tags": [
     "Markets"
    ],
